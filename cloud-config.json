@@ -4,6 +4,7 @@
   "catalogUrls": [
     "https://api.github.com/repos/w653268468-byte/automotive-regulations/contents/catalog.json",
     "https://api.github.com/repos/w653268468-byte/automotive-regulations/contents/catalog-fmcsa-1.json",
-    "https://api.github.com/repos/w653268468-byte/automotive-regulations/contents/catalog-phmsa-1.json https://api.github.com/repos/w653268468-byte/automotive-regulations/contents/catalog-epa-1.json"
+    "https://api.github.com/repos/w653268468-byte/automotive-regulations/contents/catalog-phmsa-1.json https://api.github.com/repos/w653268468-byte/automotive-regulations/contents/catalog-epa-1.json",
+    "https://api.github.com/repos/w653268468-byte/automotive-regulations/contents/catalog-fr-1.json https://api.github.com/repos/w653268468-byte/automotive-regulations/contents/catalog-fr-2.json"
   ]
 }
