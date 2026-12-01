@@ -499,6 +499,50 @@
       "商用车",
       "摩托车"
     ]
+  },
+  {
+    "id": "sg-construction",
+    "country": "新加坡",
+    "topic": "安全",
+    "code": "RTA 1961 R9",
+    "title": "机动车结构与使用规则",
+    "url": "https://sso.agc.gov.sg/SL/RTA1961-R9",
+    "source": "Singapore Statutes Online",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ]
+  },
+  {
+    "id": "nz-clean",
+    "country": "新西兰",
+    "topic": "经济性",
+    "code": "Clean Vehicle Standard Regulations 2022",
+    "title": "清洁车辆标准条例",
+    "url": "https://www.legislation.govt.nz/regulation/public/2022/0285/latest/whole.html",
+    "source": "New Zealand Legislation",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "es-rd750",
+    "country": "西班牙",
+    "topic": "认证",
+    "code": "RD 750/2010",
+    "title": "机动车及挂车型式认证程序",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9994",
+    "source": "Boletín Oficial del Estado",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ]
   }
 ]
 
