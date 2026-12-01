@@ -4,24 +4,29 @@ $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 $configPath = Join-Path $root 'cloud-config.json'
 $config = Get-Content -LiteralPath $configPath -Raw -Encoding UTF8 | ConvertFrom-Json
+function Convert-JsonEntries($json) {
+  $parsed = ConvertFrom-Json -InputObject $json
+  foreach($entry in $parsed) { Write-Output $entry }
+}
 function Get-CloudCatalog($url) {
   $separator = if ($url.Contains('?')) {'&'} else {'?'}
   $requestUrl = $url + $separator + 'v=' + [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
   $response = Invoke-RestMethod -Uri $requestUrl -TimeoutSec 20 -Headers @{'User-Agent'='AutomotiveRegulationsDesktop';'Cache-Control'='no-cache'}
   if ($response.content -and $response.encoding -eq 'base64') {
     $json = [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($response.content -replace '\s','')))
-    return @(ConvertFrom-Json -InputObject $json)
+    Convert-JsonEntries $json
+    return
   }
-  return @($response)
+  foreach($entry in $response) { Write-Output $entry }
 }
 if ($config.catalogUrl) {
   try { $items = @(Get-CloudCatalog $config.catalogUrl) }
   catch { [System.Windows.Forms.MessageBox]::Show("云端目录连接失败：$($_.Exception.Message)",'连接失败')|Out-Null; exit 1 }
 } else {
-  $items = @(Get-Content -LiteralPath (Join-Path $root 'catalog.json') -Raw -Encoding UTF8 | ConvertFrom-Json)
+  $items = @(Convert-JsonEntries (Get-Content -LiteralPath (Join-Path $root 'catalog.json') -Raw -Encoding UTF8))
 }
 try { $sources = @(Get-CloudCatalog $config.sourcesUrl) }
-catch { $sources = @(Get-Content -LiteralPath (Join-Path $root 'sources.json') -Raw -Encoding UTF8 | ConvertFrom-Json) }
+catch { $sources = @(Convert-JsonEntries (Get-Content -LiteralPath (Join-Path $root 'sources.json') -Raw -Encoding UTF8)) }
 
 $form = New-Object System.Windows.Forms.Form
 $form.Text = '汽车行业法规检索 · 桌面版'
