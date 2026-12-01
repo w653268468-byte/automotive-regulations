@@ -1,0 +1,1039 @@
+[
+  {
+    "id": "eu-cellar-32017R1151",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2017/1151",
+    "celex": "32017R1151",
+    "title": "Corrigendum of 12 August 2017 – DE",
+    "url": "https://publications.europa.eu/resource/cellar/7d1c640d-62d8-11e7-b2f2-01aa75ed71a1.0006.02/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2017/1151/corrigendum/2017-08-12/oj"
+  },
+  {
+    "id": "eu-cellar-32018R1832",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2018/1832",
+    "celex": "32018R1832",
+    "title": "Corrigendum of 7 May 2019 – DE",
+    "url": "https://publications.europa.eu/resource/cellar/8d9a7226-f21e-11e8-9982-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2018/1832/corrigendum/2019-05-07/oj"
+  },
+  {
+    "id": "eu-cellar-32018R0858",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2018/858",
+    "celex": "32018R0858",
+    "title": "Corrigendum of 9 March 2020 – ES",
+    "url": "https://publications.europa.eu/resource/cellar/d828c80f-6f9d-11e8-9483-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2018/858/corrigendum/2020-03-09/oj"
+  },
+  {
+    "id": "eu-cellar-32019R0129",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2019/129",
+    "celex": "32019R0129",
+    "title": "Regulation (EU) 2019/129 of the European Parliament and of the Council of 16 January 2019 amending Regulation (EU) No 168/2013 as regards the application of the Euro 5 step to the type-approval of two- or three-wheel vehicles and quadricycles",
+    "url": "https://publications.europa.eu/resource/cellar/9b7bd2ea-252d-11e9-8d04-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/two-and-three-wheel-vehicles-and-quadricycles_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2019/129/oj"
+  },
+  {
+    "id": "eu-cellar-32019R1939",
+    "country": "欧盟",
+    "topic": "排放与经济性",
+    "code": "EU 2019/1939",
+    "celex": "32019R1939",
+    "title": "Commission Regulation (EU) 2019/1939 of 7 November 2019 amending Regulation (EU) No 582/2011 as regards Auxiliary Emission Strategies (AES), access to vehicle OBD information and vehicle repair and maintenance information, measurement of emissions during cold engine start periods and use of portable emissions measurement systems (PEMS) to measure p",
+    "url": "https://publications.europa.eu/resource/cellar/b91836c3-0f55-11ea-8c1f-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2019/1939/oj"
+  },
+  {
+    "id": "eu-cellar-32019R2144",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2019/2144",
+    "celex": "32019R2144",
+    "title": "Regulation (EU) 2019/2144 of the European Parliament and of the Council of 27 November 2019 on type-approval requirements for motor vehicles and their trailers, and systems, components and separate technical units intended for such vehicles, as regards their general safety and the protection of vehicle occupants and vulnerable road users, amending ",
+    "url": "https://publications.europa.eu/resource/cellar/bfd5eba8-2058-11ea-95ab-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2019/2144/oj"
+  },
+  {
+    "id": "eu-cellar-32019R0543",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2019/543",
+    "celex": "32019R0543",
+    "title": "Commission Regulation (EU) 2019/543 of 3 April 2019 amending Annex IV to Regulation (EC) No 661/2009 of the European Parliament and of the Council and Annexes I, III and IV to Directive 2007/46/EC of the European Parliament and of the Council as regards updating the references to and including certain Regulations of the United Nations Economic Comm",
+    "url": "https://publications.europa.eu/resource/cellar/f77a3f82-56a4-11e9-a8ed-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2019/543/oj"
+  },
+  {
+    "id": "eu-cellar-32019R0839",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2019/839",
+    "celex": "32019R0839",
+    "title": "Commission Delegated Regulation (EU) 2019/839 of 7 March 2019 amending Regulation (EU) No 540/2014 of the European Parliament and of the Council on the sound level of motor vehicles and of replacement silencing systems",
+    "url": "https://publications.europa.eu/resource/cellar/30b7c7eb-7df9-11e9-9f05-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2019/839/oj"
+  },
+  {
+    "id": "eu-cellar-32020R1181",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2020/1181",
+    "celex": "32020R1181",
+    "title": "Commission Regulation (EU) 2020/1181 of 7 August 2020 correcting certain language versions of Directive 2007/46/EC of the European Parliament and of the Council establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles (Framework Directive), cor",
+    "url": "https://publications.europa.eu/resource/cellar/9c4857df-dc5c-11ea-adf7-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2020/1181/oj"
+  },
+  {
+    "id": "eu-cellar-32020R1694",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2020/1694",
+    "celex": "32020R1694",
+    "title": "Regulation (EU) 2020/1694 of the European Parliament and of the Council of 11 November 2020 amending Regulation (EU) No 168/2013 as regards specific measures on L-category end-of-series vehicles in response to the COVID-19 pandemic",
+    "url": "https://publications.europa.eu/resource/cellar/afac708a-257f-11eb-9d7e-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/two-and-three-wheel-vehicles-and-quadricycles_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2020/1694/oj"
+  },
+  {
+    "id": "eu-cellar-32020R1812",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2020/1812",
+    "celex": "32020R1812",
+    "title": "Commission Implementing Regulation (EU) 2020/1812 of 1 December 2020 laying down rules on the online data exchange and the notification of EU type-approvals under Regulation (EU) 2018/858 of the European Parliament and of the Council Corrigendum of 25 March 2021 - DA, EN, FR, RO, SK",
+    "url": "https://publications.europa.eu/resource/cellar/55da8411-3464-11eb-b27b-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_impl/2020/1812/oj"
+  },
+  {
+    "id": "eu-cellar-32020R0239",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2020/239",
+    "celex": "32020R0239",
+    "title": "Commission Implementing Regulation (EU) 2020/239 of 20 February 2020 amending Implementing Regulation (EU) No 901/2014 about the adaptation of the templates for type-approval procedures for two- or three-wheel vehicles and quadricycles to the environmental steps Euro 5 and Euro 5+ requirements",
+    "url": "https://publications.europa.eu/resource/cellar/a7da69e9-547f-11ea-aece-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/two-and-three-wheel-vehicles-and-quadricycles_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_impl/2020/239/oj"
+  },
+  {
+    "id": "eu-cellar-32020R0049",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2020/49",
+    "celex": "32020R0049",
+    "title": "Commission Regulation (EU) 2020/49 of 21 January 2020 correcting the German language version of Regulation (EU) 2017/1151",
+    "url": "https://publications.europa.eu/resource/cellar/e1cbc7fc-3ce4-11ea-ba6e-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2020/49/oj"
+  },
+  {
+    "id": "eu-cellar-32020R0683",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2020/683",
+    "celex": "32020R0683",
+    "title": "Commission Implementing Regulation (EU) 2020/683 of 15 April 2020 implementing Regulation (EU) 2018/858 of the European Parliament and of the Council with regards to the administrative requirements for the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such",
+    "url": "https://publications.europa.eu/resource/cellar/1f9190ab-9f1e-11ea-9d2d-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_impl/2020/683/oj"
+  },
+  {
+    "id": "eu-cellar-32021R1243",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2021/1243",
+    "celex": "32021R1243",
+    "title": "Commission Delegated Regulation (EU) 2021/1243 of 19 April 2021 supplementing Regulation (EU) 2019/2144 of the European Parliament and of the Council by laying down detailed rules concerning the alcohol interlock installation facilitation in motor vehicles and amending Annex II to that Regulation",
+    "url": "https://publications.europa.eu/resource/cellar/7088be06-f0d2-11eb-a71c-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2021/1243/oj"
+  },
+  {
+    "id": "eu-cellar-32021R1244",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2021/1244",
+    "celex": "32021R1244",
+    "title": "Commission Delegated Regulation (EU) 2021/1244 of 20 May 2021 amending Annex X to Regulation (EU) 2018/858 of the European Parliament and of the Council as regards the standardised access to vehicle onboard diagnostics information and repair and maintenance information, and the requirements and procedures for access to vehicle security information",
+    "url": "https://publications.europa.eu/resource/cellar/ae769fc9-f0d2-11eb-a71c-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2021/1244/oj"
+  },
+  {
+    "id": "eu-cellar-32021R0133",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2021/133",
+    "celex": "32021R0133",
+    "title": "Commission Implementing Regulation (EU) 2021/133 of 4 February 2021 implementing Regulation (EU) 2018/858 of the European Parliament and of the Council as regards the basic format, structure and the means of exchange of the data of the certificate of conformity in electronic format Corrigendum of 1 March 2022 - PL",
+    "url": "https://publications.europa.eu/resource/cellar/30acd430-678b-11eb-aeb5-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_impl/2021/133/oj"
+  },
+  {
+    "id": "eu-cellar-32021R1341",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2021/1341",
+    "celex": "32021R1341",
+    "title": "Commission Delegated Regulation (EU) 2021/1341 of 23 April 2021 supplementing Regulation (EU) 2019/2144 of the European Parliament and of the Council by laying down detailed rules concerning the specific test procedures and technical requirements for the type-approval of motor vehicles with regard to their driver drowsiness and attention warning sy",
+    "url": "https://publications.europa.eu/resource/cellar/093873ae-fe2d-11eb-b520-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2021/1341/oj"
+  },
+  {
+    "id": "eu-cellar-32021R1445",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2021/1445",
+    "celex": "32021R1445",
+    "title": "Commission Delegated Regulation (EU) 2021/1445 of 23 June 2021 amending Annexes II and VII to Regulation (EU) 2018/858 of the European Parliament and of the Council",
+    "url": "https://publications.europa.eu/resource/cellar/420f1075-0eac-11ec-b771-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2021/1445/oj"
+  },
+  {
+    "id": "eu-cellar-32021R1958",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2021/1958",
+    "celex": "32021R1958",
+    "title": "Corrigendum of 31 March 2025 - HU",
+    "url": "https://publications.europa.eu/resource/cellar/54843325-4748-11ec-91ac-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2021/1958/corrigendum/2025-03-31/oj"
+  },
+  {
+    "id": "eu-cellar-32021R0535",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2021/535",
+    "celex": "32021R0535",
+    "title": "Commission Implementing Regulation (EU) 2021/535 of 31 March 2021 laying down rules for the application of Regulation (EU) 2019/2144 of the European Parliament and of the Council as regards uniform procedures and technical specifications for the type-approval of vehicles, and of systems, components and separate technical units intended for such veh",
+    "url": "https://publications.europa.eu/resource/cellar/c1a3e03d-967e-11eb-b85c-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_impl/2021/535/oj"
+  },
+  {
+    "id": "eu-cellar-32021R0646",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2021/646",
+    "celex": "32021R0646",
+    "title": "Commission Implementing Regulation (EU) 2021/646 of 19 April 2021 laying down rules for the application of Regulation (EU) 2019/2144 of the European Parliament and of the Council as regards uniform procedures and technical specifications for the type-approval of motor vehicles with regard to their emergency lane-keeping systems (ELKS) Corrigendum o",
+    "url": "https://publications.europa.eu/resource/cellar/a22128b4-a180-11eb-b85c-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_impl/2021/646/oj"
+  },
+  {
+    "id": "eu-cellar-32022R1177",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2022/1177",
+    "celex": "32022R1177",
+    "title": "Commission Implementing Regulation (EU) 2022/1177 of 7 July 2022 amending Implementing Regulation (EU) 2020/683 by introducing and updating, in the templates for the information document and certificate of conformity in paper format, the entries as regards certain safety systems, and adjusting the numbering system for the approval certificates for ",
+    "url": "https://publications.europa.eu/resource/cellar/2d81d318-fe59-11ec-b94a-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_impl/2022/1177/oj"
+  },
+  {
+    "id": "eu-cellar-32022R1209",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2022/1209",
+    "celex": "32022R1209",
+    "title": "Commission Delegated Regulation (EU) 2022/1209 of 5 May 2022 supplementing Regulation (EU) 2018/858 of the European Parliament and of the Council as regards the procedure for the imposition of administrative fines and the methods for their calculation and collection",
+    "url": "https://publications.europa.eu/resource/cellar/fd005d23-0336-11ed-acce-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2022/1209/oj"
+  },
+  {
+    "id": "eu-cellar-32022R1362",
+    "country": "欧盟",
+    "topic": "排放与经济性",
+    "code": "EU 2022/1362",
+    "celex": "32022R1362",
+    "title": "Commission Implementing Regulation (EU) 2022/1362 of 1 August 2022 implementing Regulation (EC) No 595/2009 of the European Parliament and of the Council as regards the performance of heavy-duty trailers with regard to their influence on the CO2 emissions, fuel consumption, energy consumption and zero emission driving range of motor vehicles and am",
+    "url": "https://publications.europa.eu/resource/cellar/0d11ae61-145d-11ed-8fa0-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_impl/2022/1362/oj"
+  },
+  {
+    "id": "eu-cellar-32022R1379",
+    "country": "欧盟",
+    "topic": "排放与经济性",
+    "code": "EU 2022/1379",
+    "celex": "32022R1379",
+    "title": "Commission Regulation (EU) 2022/1379 of 5 July 2022 amending Regulation (EU) 2017/2400 as regards the determination of the CO2 emissions and fuel consumption of medium and heavy lorries and heavy buses and to introduce electric vehicles and other new technologies",
+    "url": "https://publications.europa.eu/resource/cellar/9c738549-19d8-11ed-8fa0-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2022/1379/oj"
+  },
+  {
+    "id": "eu-cellar-32022R1398",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2022/1398",
+    "celex": "32022R1398",
+    "title": "Commission Delegated Regulation (EU) 2022/1398 of 8 June 2022 amending Regulation (EU) 2019/2144 of the European Parliament and of the Council to take into account technical progress and regulatory developments concerning amendments to Vehicle Regulations adopted in the context of the United Nations Economic Commission for Europe",
+    "url": "https://publications.europa.eu/resource/cellar/3a59eab4-1d00-11ed-8fa0-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2022/1398/oj"
+  },
+  {
+    "id": "eu-cellar-32022R1426",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2022/1426",
+    "celex": "32022R1426",
+    "title": "Commission Implementing Regulation (EU) 2022/1426 of 5 August 2022 laying down rules for the application of Regulation (EU) 2019/2144 of the European Parliament and of the Council as regards uniform procedures and technical specifications for the type-approval of the automated driving system (ADS) of fully automated vehicles Corrigendum of 22 Septe",
+    "url": "https://publications.europa.eu/resource/cellar/94bfefa8-24e9-11ed-8fa0-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_impl/2022/1426/oj"
+  },
+  {
+    "id": "eu-cellar-32022R0163",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2022/163",
+    "celex": "32022R0163",
+    "title": "Commission Implementing Regulation (EU) 2022/163 of 7 February 2022 laying down rules on the application of Regulation (EU) 2018/858 of the European Parliament and of the Council as regards functional requirements for market surveillance of vehicles, systems, components and separate technical units",
+    "url": "https://publications.europa.eu/resource/cellar/f20061b7-8882-11ec-8c40-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_impl/2022/163/oj"
+  },
+  {
+    "id": "eu-cellar-32022R0195",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2022/195",
+    "celex": "32022R0195",
+    "title": "Commission Implementing Regulation (EU) 2022/195 of 11 February 2022 amending and correcting Implementing Regulation (EU) 2020/683 as regards the information document, the vehicle approval certificates, the test result sheet and the certificates of conformity in paper format Corrigendum of 17 March 2022 – EN",
+    "url": "https://publications.europa.eu/resource/cellar/06ec09f4-8d38-11ec-8c40-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_impl/2022/195/oj"
+  },
+  {
+    "id": "eu-cellar-32022R2236",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2022/2236",
+    "celex": "32022R2236",
+    "title": "Corrigendum of 24 November 2022 – All languages",
+    "url": "https://publications.europa.eu/resource/cellar/643a1e06-6551-11ed-9f85-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2022/2236/corrigendum/2022-11-24/oj"
+  },
+  {
+    "id": "eu-cellar-32022R2383",
+    "country": "欧盟",
+    "topic": "排放与经济性",
+    "code": "EU 2022/2383",
+    "celex": "32022R2383",
+    "title": "Commission Regulation (EU) 2022/2383 of 6 December 2022 amending Regulation (EU) No 582/2011 as regards the emissions type-approval of heavy duty vehicles using pure biodiesel",
+    "url": "https://publications.europa.eu/resource/cellar/ea691383-75d2-11ed-9887-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2022/2383/oj"
+  },
+  {
+    "id": "eu-cellar-32022R0545",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2022/545",
+    "celex": "32022R0545",
+    "title": "Commission Delegated Regulation (EU) 2022/545 of 26 January 2022 supplementing Regulation (EU) 2019/2144 of the European Parliament and of the Council by laying down detailed rules concerning the specific test procedures and technical requirements for the type-approval of motor vehicles with regard to their event data recorder and for the type-appr",
+    "url": "https://publications.europa.eu/resource/cellar/e121764d-b545-11ec-b6f4-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2022/545/oj"
+  },
+  {
+    "id": "eu-cellar-32022R0799",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2022/799",
+    "celex": "32022R0799",
+    "title": "Commission Implementing Regulation (EU) 2022/799 of 20 May 2022 correcting the Greek language version of Implementing Regulation (EU) 2020/683 implementing Regulation (EU) 2018/858 of the European Parliament and of the Council with regards to the administrative requirements for the approval and market surveillance of motor vehicles and their traile",
+    "url": "https://publications.europa.eu/resource/cellar/b78e787f-da32-11ec-a95f-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_impl/2022/799/oj"
+  },
+  {
+    "id": "eu-cellar-32023R1675",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2023/1675",
+    "celex": "32023R1675",
+    "title": "Commission Delegated Regulation (EU) 2023/1675 of 26 June 2023 correcting certain language versions of Delegated Regulation (EU) 2021/1958 supplementing Regulation (EU) 2019/2144 of the European Parliament and of the Council by laying down detailed rules concerning the specific test procedures and technical requirements for the type-approval of mot",
+    "url": "https://publications.europa.eu/resource/cellar/3bb807d3-4894-11ee-aeff-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2023/1675/oj"
+  },
+  {
+    "id": "eu-cellar-32023R2590",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2023/2590",
+    "celex": "32023R2590",
+    "title": "Commission Delegated Regulation (EU) 2023/2590 of 13 July 2023 supplementing Regulation (EU) 2019/2144 of the European Parliament and of the Council by laying down detailed rules concerning the specific test procedures and technical requirements for the type-approval of certain motor vehicles with regard to their advanced driver distraction warning",
+    "url": "https://publications.europa.eu/resource/cellar/50365839-88de-11ee-99ba-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2023/2590/oj"
+  },
+  {
+    "id": "eu-cellar-32023R0443",
+    "country": "欧盟",
+    "topic": "排放与经济性",
+    "code": "EU 2023/443",
+    "celex": "32023R0443",
+    "title": "Commission Regulation (EU) 2023/443 of 8 February 2023 amending Regulation (EU) 2017/1151 as regards the emission type approval procedures for light passenger and commercial vehicles Corrigendum of 10 August 2023 - IT",
+    "url": "https://publications.europa.eu/resource/cellar/1c0c12c7-b89e-11ed-8912-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2023/443/oj"
+  },
+  {
+    "id": "eu-cellar-32024R1061",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2024/1061",
+    "celex": "32024R1061",
+    "title": "Commission Implementing Regulation (EU) 2024/1061 of 10 April 2024 laying down rules for the application of Regulation (EU) 2018/858 of the European Parliament and of the Council as regards the secure exchange of data of the certificate of conformity in electronic format and read-only access to the certificate of conformity, and amending Commission",
+    "url": "https://publications.europa.eu/resource/cellar/c15c7ea1-f79b-11ee-a251-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_impl/2024/1061/oj"
+  },
+  {
+    "id": "eu-cellar-32024R1180",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2024/1180",
+    "celex": "32024R1180",
+    "title": "Commission Delegated Regulation (EU) 2024/1180 of 14 February 2024 amending Regulation (EU) 2015/758 of the European Parliament and of the Council as regards the standards relating to eCall",
+    "url": "https://publications.europa.eu/resource/cellar/2583b2a7-fde5-11ee-a251-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2024/1180/oj"
+  },
+  {
+    "id": "eu-cellar-32024R1257",
+    "country": "欧盟",
+    "topic": "排放与经济性",
+    "code": "EU 2024/1257",
+    "celex": "32024R1257",
+    "title": "Regulation (EU) 2024/1257 of the European Parliament and of the Council of 24 April 2024 on type-approval of motor vehicles and engines and of systems, components and separate technical units intended for such vehicles, with respect to their emissions and battery durability (Euro 7), amending Regulation (EU) 2018/858 of the European Parliament and ",
+    "url": "https://publications.europa.eu/resource/cellar/d56bd07b-0cd3-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2024/1257/oj"
+  },
+  {
+    "id": "eu-cellar-32024R1721",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2024/1721",
+    "celex": "32024R1721",
+    "title": "Commission Implementing Regulation (EU) 2024/1721 of 19 June 2024 laying down rules for the application of Regulation (EU) 2019/2144 of the European Parliament and of the Council as regards templates for the approval of the intelligent speed assistance system, the driver drowsiness and attention warning system, the event data recorder, the alcohol ",
+    "url": "https://publications.europa.eu/resource/cellar/961f0e67-2e9f-11ef-a61b-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_impl/2024/1721/oj"
+  },
+  {
+    "id": "eu-cellar-32024R2220",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2024/2220",
+    "celex": "32024R2220",
+    "title": "Commission Delegated Regulation (EU) 2024/2220 of 26 July 2024 supplementing Regulation (EU) 2019/2144 of the European Parliament and of the Council by laying down detailed rules concerning the specific test procedures and technical requirements for the type-approval of heavy-duty motor vehicles with regard to their event data recorder and for the ",
+    "url": "https://publications.europa.eu/resource/cellar/4de794b5-8056-11ef-a67d-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2024/2220/oj"
+  },
+  {
+    "id": "eu-cellar-32024R2838",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2024/2838",
+    "celex": "32024R2838",
+    "title": "Regulation (EU) 2024/2838 of the European Parliament and of the Council of 23 October 2024 amending Regulations (EU) No 1379/2013, (EU) No 167/2013 and (EU) No 168/2013 as regards certain reporting requirements",
+    "url": "https://publications.europa.eu/resource/cellar/059595ae-9ca9-11ef-85f0-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/two-and-three-wheel-vehicles-and-quadricycles_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2024/2838/oj"
+  },
+  {
+    "id": "eu-cellar-32024R2847",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2024/2847",
+    "celex": "32024R2847",
+    "title": "Regulation (EU) 2024/2847 of the European Parliament and of the Council of 23 October 2024 on horizontal cybersecurity requirements for products with digital elements and amending Regulations (EU) No 168/2013 and (EU) No 2019/1020 and Directive (EU) 2020/1828 (Cyber Resilience Act)",
+    "url": "https://publications.europa.eu/resource/cellar/21b7d4eb-a6e2-11ef-85f0-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/two-and-three-wheel-vehicles-and-quadricycles_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj"
+  },
+  {
+    "id": "eu-cellar-32024R0883",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2024/883",
+    "celex": "32024R0883",
+    "title": "Commission Implementing Regulation (EU) 2024/883 of 21 March 2024 amending Implementing Regulation (EU) 2021/535 as regards the second rear registration plate space for trailers and the mass of energy storage systems and correcting that Regulation",
+    "url": "https://publications.europa.eu/resource/cellar/b0c5b952-e7ec-11ee-9ea8-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_impl/2024/883/oj"
+  },
+  {
+    "id": "eu-cellar-32025R1122",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2025/1122",
+    "celex": "32025R1122",
+    "title": "Commission Delegated Regulation (EU) 2025/1122 of 5 June 2025 amending Regulation (EU) 2019/2144 of the European Parliament and of the Council to take into account regulatory developments concerning amendments to UN Regulations Nos 25, 34, 79, 100, 117, 127 and 152, and the new UN Regulations Nos 167, 169 and 171 adopted by the World Forum for Harm",
+    "url": "https://publications.europa.eu/resource/cellar/969772e1-771d-11f0-9af8-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2025/1122/oj"
+  },
+  {
+    "id": "eu-cellar-32025R1455",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2025/1455",
+    "celex": "32025R1455",
+    "title": "Commission Delegated Regulation (EU) 2025/1455 of 23 July 2025 amending Delegated Regulation (EU) No 44/2014 as regards laying down technical requirements and testing procedures regarding the protection of L-category vehicles against cyberattacks",
+    "url": "https://publications.europa.eu/resource/cellar/56c0f4f9-b468-11f0-b37f-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/two-and-three-wheel-vehicles-and-quadricycles_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2025/1455/oj"
+  },
+  {
+    "id": "eu-cellar-32025R1535",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2025/1535",
+    "celex": "32025R1535",
+    "title": "Commission Delegated Regulation (EU) 2025/1535 of 29 July 2025 supplementing Regulation (EU) 2024/2847 of the European Parliament and of the Council with regard to an exclusion from the application of that Regulation for certain products with digital elements falling within the scope of Regulation (EU) No 168/2013 of the European Parliament and of ",
+    "url": "https://publications.europa.eu/resource/cellar/5dd0aa6c-b468-11f0-b37f-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/two-and-three-wheel-vehicles-and-quadricycles_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2025/1535/oj"
+  },
+  {
+    "id": "eu-cellar-32025R1706",
+    "country": "欧盟",
+    "topic": "排放与经济性",
+    "code": "EU 2025/1706",
+    "celex": "32025R1706",
+    "title": "Commission Implementing Regulation (EU) 2025/1706 of 25 July 2025 laying down rules, procedures and testing methodologies for the application of Regulation (EU) 2024/1257 as regards exhaust and evaporative emission type-approval of vehicles of categories M1 and N1 and amending Implementing Regulation (EU) 2020/683",
+    "url": "https://publications.europa.eu/resource/cellar/e6c21227-89f0-11f0-9af8-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_impl/2025/1706/oj"
+  },
+  {
+    "id": "eu-cellar-32025R1707",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2025/1707",
+    "celex": "32025R1707",
+    "title": "Commission Implementing Regulation (EU) 2025/1707 of 25 July 2025 laying down rules for the application of Regulation (EU) 2024/1257 of the European Parliament and of the Council as regards specific methods, requirements and tests, including compliance thresholds, for OBFCM devices and OBM systems, characteristics and performance of driver warning ",
+    "url": "https://publications.europa.eu/resource/cellar/d5b8cdbf-89f0-11f0-9af8-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_impl/2025/1707/oj"
+  },
+  {
+    "id": "eu-cellar-32025R1871",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2025/1871",
+    "celex": "32025R1871",
+    "title": "Commission Delegated Regulation (EU) 2025/1871 of 23 July 2025 amending Regulation (EU) 2015/758 of the European Parliament and of the Council as regards the standards relating to eCall and amending Delegated Regulation (EU) 2017/79 as regards the technical requirements and test procedures for approval of motor vehicles equipped with 112-based eCal",
+    "url": "https://publications.europa.eu/resource/cellar/4a5dfa04-b39f-11f0-b37f-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2025/1871/oj"
+  },
+  {
+    "id": "eu-cellar-32025R2161",
+    "country": "欧盟",
+    "topic": "排放与经济性",
+    "code": "EU 2025/2161",
+    "celex": "32025R2161",
+    "title": "Commission Implementing Regulation (EU) 2025/2161 of 27 October 2025 implementing Regulation (EC) No 595/2009 of the European Parliament and of the Council as regards the technical requirements of on-board devices for the monitoring and recording of fuel and energy consumption and mileage of certain heavy-duty vehicles, and for determining and reco",
+    "url": "https://publications.europa.eu/resource/cellar/7310fd9c-b5fa-11f0-b37f-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_impl/2025/2161/oj"
+  },
+  {
+    "id": "eu-cellar-32025R0258",
+    "country": "欧盟",
+    "topic": "排放与经济性",
+    "code": "EU 2025/258",
+    "celex": "32025R0258",
+    "title": "Commission Regulation (EU) 2025/258 of 7 February 2025 amending Regulation (EU) 2017/2400 as regards the determination of the CO2 emissions and fuel consumption of medium and heavy lorries and heavy buses and the inclusion of vehicles running on hydrogen and other new technologies and amending Regulation (EU) No 582/2011 as regards the applicable r",
+    "url": "https://publications.europa.eu/resource/cellar/44ff5baf-ef2c-11ef-981b-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2025/258/oj"
+  },
+  {
+    "id": "eu-cellar-32026R1188",
+    "country": "欧盟",
+    "topic": "排放与经济性",
+    "code": "EU 2026/1188",
+    "celex": "32026R1188",
+    "title": "Commission Delegated Regulation (EU) 2026/1188 of 23 March 2026 amending Annex II to Regulation (EU) 2018/858 of the European Parliament and of the Council as regards the environmental performance and emission requirements for vehicles produced in unlimited series and for special purpose vehicles, the automated valet parking for vehicles produced i",
+    "url": "https://publications.europa.eu/resource/cellar/864d592b-5e1b-11f1-aa6d-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2026/1188/oj"
+  },
+  {
+    "id": "eu-cellar-32026R0361",
+    "country": "欧盟",
+    "topic": "排放与经济性",
+    "code": "EU 2026/361",
+    "celex": "32026R0361",
+    "title": "Commission Regulation (EU) 2026/361 of 19 February 2026 amending Regulation (EU) No 582/2011 as regards the emissions type-approval of heavy-duty vehicles with on-board fuel and energy consumption monitoring devices",
+    "url": "https://publications.europa.eu/resource/cellar/662c441b-0dfd-11f1-8870-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2026/361/oj"
+  },
+  {
+    "id": "eu-cellar-32026R0481",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2026/481",
+    "celex": "32026R0481",
+    "title": "Commission Implementing Regulation (EU) 2026/481 of 3 March 2026 amending Implementing Regulation (EU) 2022/1426 laying down rules for the application of Regulation (EU) 2019/2144 of the European Parliament and of the Council as regards uniform procedures and technical specifications for the type-approval of the automated driving system of fully au",
+    "url": "https://publications.europa.eu/resource/cellar/64773794-176b-11f1-8870-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_impl/2026/481/oj"
+  },
+  {
+    "id": "eu-cellar-32026R0699",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU 2026/699",
+    "celex": "32026R0699",
+    "title": "Corrigendum of 5 June 2026 – CS",
+    "url": "https://publications.europa.eu/resource/cellar/d4397f2e-5ee7-11f1-aa6d-01aa75ed71a1.0006.03/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/reg_del/2026/699/corrigendum/2026-06-05/oj"
+  },
+  {
+    "id": "eu-cellar-32007L0046",
+    "country": "欧盟",
+    "topic": "车辆认证与安全",
+    "code": "EU Directive 2007/46",
+    "celex": "32007L0046",
+    "title": "Directive 2007/46/EC of the European Parliament and of the Council of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles (Framework Directive) Corrigendum of 7 August 2020 - DA, FR, SK",
+    "url": "https://publications.europa.eu/resource/cellar/540b8f36-b823-4895-b364-eab55ac0d1ce.0006.02/DOC_1",
+    "source": "欧盟委员会目录 · 欧盟出版局 Cellar 全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方英文全文；适用范围、修订和现行状态以 EUR-Lex 为准。",
+    "catalogSource": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/legislation/motor-vehicles-trailers_en",
+    "eli": "https://eur-lex.europa.eu/eli/dir/2007/46/oj"
+  }
+]
