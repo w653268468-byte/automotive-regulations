@@ -74,7 +74,7 @@ $download.Text='下载 PDF';$download.SetBounds(145,615,130,35);$download.Anchor
 $openDir = New-Object System.Windows.Forms.Button
 $openDir.Text='刷新云端目录';$openDir.SetBounds(290,615,150,35);$openDir.Anchor='Bottom,Left';$form.Controls.Add($openDir)
 $source = New-Object System.Windows.Forms.Button
-$source.Text='官方来源';$source.SetBounds(455,615,120,35);$source.Anchor='Bottom,Left';$form.Controls.Add($source)
+$source.Text='原文备用';$source.SetBounds(455,615,120,35);$source.Anchor='Bottom,Left';$form.Controls.Add($source)
 
 function Refresh-Grid {
   $grid.Rows.Clear()
@@ -154,7 +154,7 @@ function Search-Official {
 $search.Add_TextChanged({Refresh-Grid});$country.Add_SelectedIndexChanged({Refresh-Grid});$vehicle.Add_SelectedIndexChanged({Refresh-Grid});$topic.Add_SelectedIndexChanged({Refresh-Grid})
 $read.Add_Click({$item=Selected-Item;if($item){Open-Url $item.url}})
 $download.Add_Click({$item=Selected-Item;if($item){Save-Pdf $item}})
-$source.Add_Click({$item=Selected-Item;if($item){Open-Url $item.url}})
+$source.Add_Click({$item=Selected-Item;if($item){if($item.apiTextUrl){Open-Url $item.apiTextUrl}else{Open-Url $item.url}}})
 $online.Add_Click({Search-Official})
 $openDir.Add_Click({if($config.catalogUrl){try{$script:items=@(Get-CloudCatalog $config.catalogUrl);$script:sources=@(Get-CloudCatalog $config.sourcesUrl);foreach($name in @((@($script:items|ForEach-Object country)+@($script:sources|ForEach-Object country))|Sort-Object -Unique)){if(-not $country.Items.Contains($name)){[void]$country.Items.Add($name)}};foreach($name in @($script:items|ForEach-Object topic|Sort-Object -Unique)){if(-not $topic.Items.Contains($name)){[void]$topic.Items.Add($name)}};Refresh-Grid}catch{[System.Windows.Forms.MessageBox]::Show($_.Exception.Message,'刷新失败')|Out-Null}}else{[System.Windows.Forms.MessageBox]::Show('尚未配置 GitHub 云端目录。','提示')|Out-Null}})
 Refresh-Grid
