@@ -397,6 +397,109 @@
       "商用车",
       "摩托车"
     ]
+  },
+  {
+    "id": "ca-mvsr",
+    "country": "加拿大",
+    "topic": "安全",
+    "code": "C.R.C. c.1038",
+    "title": "机动车安全条例",
+    "url": "https://laws-lois.justice.gc.ca/eng/Regulations/C.R.C.,_c._1038/index.html",
+    "source": "Justice Laws",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ]
+  },
+  {
+    "id": "in-cmvr",
+    "country": "印度",
+    "topic": "认证",
+    "code": "CMVR 1989",
+    "title": "中央机动车规则",
+    "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_30_42_00009_198859_1517807326286&filename=Cmvr1989.pdf&type=rule",
+    "source": "India Code",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ]
+  },
+  {
+    "id": "kr-auto-act",
+    "country": "韩国",
+    "topic": "安全",
+    "code": "자동차관리법",
+    "title": "汽车管理法",
+    "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=280137",
+    "source": "国家法令信息中心",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "ae-traffic-2024",
+    "country": "阿联酋",
+    "topic": "安全",
+    "code": "Federal Decree-Law 14/2024",
+    "title": "交通管理联邦法令",
+    "url": "https://www.uaelegislation.gov.ae/en/legislations/2598",
+    "source": "UAE Legislation",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ]
+  },
+  {
+    "id": "mx-nom194",
+    "country": "墨西哥",
+    "topic": "安全",
+    "code": "NOM-194-SE-2021",
+    "title": "新轻型车辆安全装置要求",
+    "url": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5666804",
+    "source": "Diario Oficial de la Federación",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "za-nrta",
+    "country": "南非",
+    "topic": "安全",
+    "code": "Act 93 of 1996",
+    "title": "国家道路交通法",
+    "url": "https://www.gov.za/documents/national-road-traffic-act",
+    "source": "South African Government",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ]
+  },
+  {
+    "id": "id-emission-test",
+    "country": "印度尼西亚",
+    "topic": "排放",
+    "code": "SK.4963/AJ.402/DRJD/2018",
+    "title": "机动车型式试验排气测试实施规定",
+    "url": "https://jdih.dephub.go.id/peraturan/detail?data=HzQRzrvNB6Q204bdydDA6r4uW0SzSTeDv4Ttrv4TwRtv4qC5H1aAawt4ZJHW3XM7lp4ZAGde2ucUs4Tpzp4s1lQI4KD8EhczNYs4fZ4o4lppfdKemgIHgwFoiHAgurUrvNIn6pPJhiHy2WlK7opu0EzlAL",
+    "source": "印尼交通部法规库",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ]
   }
 ]
 
