@@ -4,6 +4,11 @@ const api = 'https://www.ecfr.gov/api/versioner/v1/structure/current/title-49.js
 const response = await fetch(api, {headers: {'User-Agent': 'AutomotiveRegulationsCatalog/1.0'}});
 if (!response.ok) throw new Error(`eCFR API ${response.status}`);
 const tree = await response.json();
+const titlesResponse = await fetch('https://www.ecfr.gov/api/versioner/v1/titles.json');
+if (!titlesResponse.ok) throw new Error(`eCFR titles API ${titlesResponse.status}`);
+const titles = await titlesResponse.json();
+const issueDate = titles.titles.find(title => title.number === 49)?.up_to_date_as_of;
+if (!issueDate) throw new Error('Missing Title 49 issue date');
 const parts = [];
 function visit(node) {
   if (node.type === 'part') parts.push(node);
@@ -33,6 +38,7 @@ for (const part of included) {
       id: `us-cfr-${number.replace(/[^a-z0-9]/gi, '-')}`,
       country: '美国', topic, code, title,
       url: `https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-${part.identifier}/section-${number}`,
+      apiTextUrl: `https://www.ecfr.gov/api/versioner/v1/full/${issueDate}/title-49.xml?part=${part.identifier}&section=${number}`,
       source: 'eCFR · Title 49 Chapter V', kind: 'page',
       vehicles: ['乘用车', '商用车', '摩托车'],
       note: '车型为检索标签；实际适用范围以原文为准。',
