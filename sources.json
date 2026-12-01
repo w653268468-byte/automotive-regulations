@@ -103,6 +103,56 @@
     "country": "西班牙",
     "name": "BOE",
     "domain": "boe.es"
+  },
+  {
+    "country": "泰国",
+    "name": "皇家公报",
+    "domain": "ratchakitcha.soc.go.th"
+  },
+  {
+    "country": "马来西亚",
+    "name": "联邦法律数据库",
+    "domain": "lom.agc.gov.my"
+  },
+  {
+    "country": "菲律宾",
+    "name": "官方公报",
+    "domain": "officialgazette.gov.ph"
+  },
+  {
+    "country": "智利",
+    "name": "国会图书馆 Ley Chile",
+    "domain": "bcn.cl"
+  },
+  {
+    "country": "阿根廷",
+    "name": "国家官方公报",
+    "domain": "boletinoficial.gob.ar"
+  },
+  {
+    "country": "哥伦比亚",
+    "name": "国家法规系统 SUIN",
+    "domain": "suin-juriscol.gov.co"
+  },
+  {
+    "country": "卡塔尔",
+    "name": "官方公报",
+    "domain": "officialgazette.gov.qa"
+  },
+  {
+    "country": "阿曼",
+    "name": "司法与法律事务部",
+    "domain": "mjla.gov.om"
+  },
+  {
+    "country": "巴林",
+    "name": "政府交通法规",
+    "domain": "bahrain.bh"
+  },
+  {
+    "country": "以色列",
+    "name": "交通部车辆标准",
+    "domain": "gov.il"
   }
 ]
 
