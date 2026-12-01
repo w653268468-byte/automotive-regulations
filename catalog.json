@@ -300,6 +300,103 @@
       "乘用车",
       "商用车"
     ]
+  },
+  {
+    "id": "cn-gb17691",
+    "country": "中国",
+    "topic": "排放",
+    "code": "GB 17691-2018",
+    "title": "重型柴油车污染物排放限值及测量方法（中国第六阶段）",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D8F9A9EDB2A126F3CACD31C8B09E6BE4",
+    "source": "国家标准全文公开系统",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ]
+  },
+  {
+    "id": "cn-gb14622",
+    "country": "中国",
+    "topic": "排放",
+    "code": "GB 14622-2016",
+    "title": "摩托车污染物排放限值及测量方法（中国第四阶段）",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p2=14622",
+    "source": "国家标准全文公开系统",
+    "kind": "page",
+    "vehicles": [
+      "摩托车"
+    ]
+  },
+  {
+    "id": "eu-858",
+    "country": "欧盟",
+    "topic": "认证",
+    "code": "EU 2018/858",
+    "title": "机动车、挂车及零部件型式认证与市场监督",
+    "url": "https://eur-lex.europa.eu/eli/reg/2018/858/oj/eng",
+    "source": "EUR-Lex",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "au-7905",
+    "country": "澳大利亚",
+    "topic": "排放",
+    "code": "ADR 79/05",
+    "title": "轻型车辆排放控制",
+    "url": "https://www.legislation.gov.au/F2024L00443/asmade",
+    "source": "Federal Register of Legislation",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "sa-motorcycles",
+    "country": "沙特阿拉伯",
+    "topic": "安全",
+    "code": "SASO Motorcycle TR",
+    "title": "摩托车技术法规",
+    "url": "https://www.saso.gov.sa/en/Laws-And-Regulations/Technical_regulations/Documents/TR-Motorcycles.pdf",
+    "source": "SASO",
+    "kind": "pdf",
+    "vehicles": [
+      "摩托车"
+    ]
+  },
+  {
+    "id": "jp-safety",
+    "country": "日本",
+    "topic": "安全",
+    "code": "道路運送車両の保安基準",
+    "title": "道路运输车辆安全标准",
+    "url": "https://www.mlit.go.jp/jidosha/jidosha_fr7_000007.html",
+    "source": "国土交通省",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ]
+  },
+  {
+    "id": "jp-emission",
+    "country": "日本",
+    "topic": "排放",
+    "code": "新車排出ガス規制",
+    "title": "新车排放法规",
+    "url": "https://www.mlit.go.jp/jidosha/jidosha_tk10_000002.html",
+    "source": "国土交通省",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ]
   }
 ]
 
