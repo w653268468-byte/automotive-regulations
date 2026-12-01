@@ -57,7 +57,7 @@ $topic.SetBounds(775,20,150,32);$topic.DropDownStyle='DropDownList'
 @($items | ForEach-Object topic | Sort-Object -Unique)|ForEach-Object{[void]$topic.Items.Add($_)}
 $topic.SelectedIndex=0;$form.Controls.Add($topic)
 $online = New-Object System.Windows.Forms.Button
-$online.Text='在线查官方库';$online.SetBounds(940,20,140,32);$form.Controls.Add($online)
+$online.Text='搜索官方索引';$online.SetBounds(940,20,140,32);$form.Controls.Add($online)
 
 $grid = New-Object System.Windows.Forms.DataGridView
 $grid.SetBounds(20,70,1060,485)
@@ -155,6 +155,7 @@ function Search-Official {
   $matches=@($sources|Where-Object { $_.country -eq $country.SelectedItem -or ($country.SelectedItem -in $euMembers -and $_.country -eq '欧盟') })
   if($matches.Count -eq 0){[System.Windows.Forms.MessageBox]::Show('这个国家尚未配置在线官方来源。','在线检索')|Out-Null;return}
   $grid.Rows.Clear();$found=0
+  $seen=New-Object 'System.Collections.Generic.HashSet[string]'
   $form.UseWaitCursor=$true
   try {
     foreach($src in $matches){
@@ -163,14 +164,15 @@ function Search-Official {
       catch { continue }
       foreach($result in @($xml.rss.channel.item)){
         if(!$result.link){continue}
-        try{$host=([Uri]$result.link).Host.ToLowerInvariant()}catch{continue}
-        if($host -ne $src.domain -and -not $host.EndsWith('.'+$src.domain)){continue}
+        try{$resultHost=([Uri]$result.link).Host.ToLowerInvariant()}catch{continue}
+        if($resultHost -ne $src.domain -and -not $resultHost.EndsWith('.'+$src.domain)){continue}
+        if(-not $seen.Add([string]$result.link)){continue}
         $entry=[pscustomobject]@{id='search';country=$src.country;vehicles=@();topic='待分类';code='在线结果';title=[string]$result.title;source=$src.name;url=[string]$result.link;kind='page'}
         $index=$grid.Rows.Add($entry.country,'待核实',$entry.topic,$entry.code,$entry.title,$entry.source,'官方页面')
         $grid.Rows[$index].Tag=$entry;$found++
       }
     }
-    $status.Text="在线结果：$found 条 · 打开后请核对法规编号、适用范围和现行状态"
+    $status.Text="官网索引结果：$found 条 · 搜索索引可能不完整，请打开后核对法规状态"
   } finally {$form.UseWaitCursor=$false}
 }
 $search.Add_TextChanged({$searchTimer.Stop();$searchTimer.Start()});$country.Add_SelectedIndexChanged({$searchTimer.Stop();Refresh-Grid});$vehicle.Add_SelectedIndexChanged({$searchTimer.Stop();Refresh-Grid});$topic.Add_SelectedIndexChanged({$searchTimer.Stop();Refresh-Grid})
