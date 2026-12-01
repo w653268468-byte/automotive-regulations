@@ -58,7 +58,7 @@ $status.SetBounds(20,575,1060,27);$status.Anchor='Bottom,Left,Right';$form.Contr
 $read = New-Object System.Windows.Forms.Button
 $read.Text='阅读';$read.SetBounds(20,615,110,35);$read.Anchor='Bottom,Left';$form.Controls.Add($read)
 $download = New-Object System.Windows.Forms.Button
-$download.Text='获取文件';$download.SetBounds(145,615,130,35);$download.Anchor='Bottom,Left';$form.Controls.Add($download)
+$download.Text='线上文件';$download.SetBounds(145,615,130,35);$download.Anchor='Bottom,Left';$form.Controls.Add($download)
 $openDir = New-Object System.Windows.Forms.Button
 $openDir.Text='刷新云端目录';$openDir.SetBounds(290,615,150,35);$openDir.Anchor='Bottom,Left';$form.Controls.Add($openDir)
 $source = New-Object System.Windows.Forms.Button
