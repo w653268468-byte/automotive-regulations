@@ -601,15 +601,17 @@
     ]
   },
   {
-    "id": "br-509",
+    "id": "br-915",
     "country": "巴西",
     "topic": "安全",
-    "code": "CONTRAN 509/2014",
-    "title": "摩托车 ABS 或组合制动系统要求",
-    "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao5092014.pdf",
+    "code": "CONTRAN 915/2022",
+    "title": "车辆制动系统性能及 ABS/CBS 要求",
+    "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9152022.pdf",
     "source": "CONTRAN",
     "kind": "pdf",
     "vehicles": [
+      "乘用车",
+      "商用车",
       "摩托车"
     ]
   }
