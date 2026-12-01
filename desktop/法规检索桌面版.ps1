@@ -29,6 +29,7 @@ $form.Size = New-Object System.Drawing.Size(1120,720)
 $form.MinimumSize = New-Object System.Drawing.Size(850,550)
 $form.StartPosition = 'CenterScreen'
 $form.Font = New-Object System.Drawing.Font('Microsoft YaHei UI',10)
+$euMembers = @('奥地利','比利时','保加利亚','克罗地亚','塞浦路斯','捷克','丹麦','爱沙尼亚','芬兰','法国','德国','希腊','匈牙利','爱尔兰','意大利','拉脱维亚','立陶宛','卢森堡','马耳他','荷兰','波兰','葡萄牙','罗马尼亚','斯洛伐克','斯洛文尼亚','西班牙','瑞典')
 
 $search = New-Object System.Windows.Forms.TextBox
 $search.SetBounds(20,20,380,32)
@@ -36,7 +37,7 @@ $form.Controls.Add($search)
 $country = New-Object System.Windows.Forms.ComboBox
 $country.SetBounds(415,20,190,32);$country.DropDownStyle='DropDownList'
 [void]$country.Items.Add('全部国家/地区')
-@($items | ForEach-Object country | Sort-Object -Unique) | ForEach-Object {[void]$country.Items.Add($_)}
+@((@($items | ForEach-Object country) + $euMembers) | Sort-Object -Unique) | ForEach-Object {[void]$country.Items.Add($_)}
 $country.SelectedIndex=0;$form.Controls.Add($country)
 $vehicle = New-Object System.Windows.Forms.ComboBox
 $vehicle.SetBounds(620,20,140,32);$vehicle.DropDownStyle='DropDownList'
@@ -74,7 +75,7 @@ function Refresh-Grid {
   $grid.Rows.Clear()
   $query=$search.Text.Trim().ToLowerInvariant()
   foreach($item in $items){
-    if($country.SelectedIndex -gt 0 -and $item.country -ne $country.SelectedItem){continue}
+    if($country.SelectedIndex -gt 0 -and $item.country -ne $country.SelectedItem -and -not ($country.SelectedItem -in $euMembers -and $item.country -eq '欧盟')){continue}
     if($vehicle.SelectedIndex -gt 0 -and $vehicle.SelectedItem -notin @($item.vehicles)){continue}
     if($topic.SelectedIndex -gt 0 -and $item.topic -ne $topic.SelectedItem){continue}
     $text=($item.code+' '+$item.title+' '+$item.country+' '+$item.topic+' '+$item.source).ToLowerInvariant()
@@ -91,7 +92,7 @@ function Search-Official {
   $query=$search.Text.Trim()
   if($query.Length -lt 2){[System.Windows.Forms.MessageBox]::Show('请输入至少两个字符的法规编号或关键词。','在线检索')|Out-Null;return}
   if($country.SelectedIndex -eq 0){[System.Windows.Forms.MessageBox]::Show('请先选择国家或地区，再搜索官方法规库。','在线检索')|Out-Null;return}
-  $matches=@($sources|Where-Object country -eq $country.SelectedItem)
+  $matches=@($sources|Where-Object { $_.country -eq $country.SelectedItem -or ($country.SelectedItem -in $euMembers -and $_.country -eq '欧盟') })
   if($matches.Count -eq 0){[System.Windows.Forms.MessageBox]::Show('这个国家尚未配置在线官方来源。','在线检索')|Out-Null;return}
   $grid.Rows.Clear();$found=0
   $form.UseWaitCursor=$true
