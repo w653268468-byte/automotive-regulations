@@ -1,0 +1,6 @@
+[
+  {"id":"ru-eaeu-eec18-2022-pdf","country":"俄罗斯","topic":"车辆认证","code":"EEC Order 18/2022","title":"轮式车辆符合性文件电子化试点决定","url":"https://docs.eaeunion.org/upload/iblock/7f0/ccpz6isinr3h134zlbw6tffs2nyo3xz6/err_14022022_18_doc.pdf","source":"欧亚经济委员会 · 官方 PDF","kind":"pdf","vehicles":["乘用车","商用车","摩托车"],"note":"欧亚经济联盟共同文件；俄罗斯适用性和现行状态以官方库为准。"},
+  {"id":"ru-eaeu-eec52-2026-pdf","country":"俄罗斯","topic":"车辆认证","code":"EEC Decision 52/2026","title":"欧亚经济委员会车辆电子护照相关决定修订","url":"https://docs.eaeunion.org/upload/iblock/d8f/nf5swg0a0a3vfinz35vgix8slaof2e6u/Reshenie-Kollegii-_-52-ot-12-maya-2026-g.pdf","source":"欧亚经济委员会 · 官方 PDF","kind":"pdf","vehicles":["乘用车","商用车"],"note":"欧亚经济联盟共同文件；俄罗斯适用性和现行状态以官方库为准。"},
+  {"id":"za-act93-1996-pdf","country":"南非","topic":"道路与车辆管理","code":"Act 93 of 1996","title":"National Road Traffic Act","url":"https://www.gov.za/sites/default/files/gcis_document/201409/act93of1996.pdf","source":"南非政府 · 官方 PDF","kind":"pdf","vehicles":["乘用车","商用车","摩托车"],"note":"原始法案 PDF；修订及现行状态以南非政府公告为准。"},
+  {"id":"za-vc-n1-2008-pdf","country":"南非","topic":"整车安全","code":"Gazette 30917 Notice 361","title":"N1 类轻型商用车强制规范修订","url":"https://www.gov.za/sites/default/files/gcis_document/201409/30917361.pdf","source":"南非政府公报 · 官方 PDF","kind":"pdf","vehicles":["商用车"],"note":"2008 年修订文件；现行规范和修订状态以官方公报为准。"}
+]
