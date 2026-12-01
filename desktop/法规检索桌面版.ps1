@@ -118,7 +118,7 @@ $read.Add_Click({$item=Selected-Item;if($item){Open-Url $item.url}})
 $download.Add_Click({$item=Selected-Item;if($item){Open-Url $item.url}})
 $source.Add_Click({$item=Selected-Item;if($item){Open-Url $item.url}})
 $online.Add_Click({Search-Official})
-$openDir.Add_Click({if($config.catalogUrl){try{$script:items=@(Get-CloudCatalog $config.catalogUrl);Refresh-Grid}catch{[System.Windows.Forms.MessageBox]::Show($_.Exception.Message,'刷新失败')|Out-Null}}else{[System.Windows.Forms.MessageBox]::Show('尚未配置 GitHub 云端目录。','提示')|Out-Null}})
+$openDir.Add_Click({if($config.catalogUrl){try{$script:items=@(Get-CloudCatalog $config.catalogUrl);foreach($name in @($script:items|ForEach-Object country|Sort-Object -Unique)){if(-not $country.Items.Contains($name)){[void]$country.Items.Add($name)}};foreach($name in @($script:items|ForEach-Object topic|Sort-Object -Unique)){if(-not $topic.Items.Contains($name)){[void]$topic.Items.Add($name)}};Refresh-Grid}catch{[System.Windows.Forms.MessageBox]::Show($_.Exception.Message,'刷新失败')|Out-Null}}else{[System.Windows.Forms.MessageBox]::Show('尚未配置 GitHub 云端目录。','提示')|Out-Null}})
 Refresh-Grid
 [void]$form.ShowDialog()
 
