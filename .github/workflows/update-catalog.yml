@@ -1,0 +1,39 @@
+name: Update public regulation catalog
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * 1'
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Refresh official public indexes
+        run: |
+          node sync_fmcsa.mjs
+          node sync_ecfr_extended.mjs
+          node sync_federal_register.mjs
+          node sync_brazil_contran.mjs
+          node sync_australia_adr.mjs
+          node sync_saudi_technical.mjs
+          node sync_japan_elaws.mjs
+          node sync_canada_laws.mjs
+          node sync_spain_boe.mjs
+          node build_cloud_config.mjs
+      - name: Commit changed indexes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 'catalog*.json' cloud-config.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh official public regulation indexes"
+            git push
+          fi
