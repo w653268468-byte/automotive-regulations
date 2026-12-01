@@ -1,0 +1,35 @@
+{
+  "source": "https://www.catarc.org.cn/resources/file/2026/03/18/785148138086469.pdf",
+  "shards": [
+    {
+      "path": "catalog-catarc-cn-1.json",
+      "count": 1160,
+      "bytes": 649867
+    },
+    {
+      "path": "catalog-catarc-cn-2.json",
+      "count": 1152,
+      "bytes": 648367
+    },
+    {
+      "path": "catalog-catarc-iso-1.json",
+      "count": 1024,
+      "bytes": 612856
+    },
+    {
+      "path": "catalog-catarc-sae-1.json",
+      "count": 1157,
+      "bytes": 649504
+    },
+    {
+      "path": "catalog-catarc-sae-2.json",
+      "count": 1030,
+      "bytes": 584938
+    },
+    {
+      "path": "catalog-catarc-other-1.json",
+      "count": 677,
+      "bytes": 393836
+    }
+  ]
+}
