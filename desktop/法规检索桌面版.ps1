@@ -65,7 +65,7 @@ $status.SetBounds(20,575,1060,27);$status.Anchor='Bottom,Left,Right';$form.Contr
 $read = New-Object System.Windows.Forms.Button
 $read.Text='阅读';$read.SetBounds(20,615,110,35);$read.Anchor='Bottom,Left';$form.Controls.Add($read)
 $download = New-Object System.Windows.Forms.Button
-$download.Text='线上文件';$download.SetBounds(145,615,130,35);$download.Anchor='Bottom,Left';$form.Controls.Add($download)
+$download.Text='下载 PDF';$download.SetBounds(145,615,130,35);$download.Anchor='Bottom,Left';$form.Controls.Add($download)
 $openDir = New-Object System.Windows.Forms.Button
 $openDir.Text='刷新云端目录';$openDir.SetBounds(290,615,150,35);$openDir.Anchor='Bottom,Left';$form.Controls.Add($openDir)
 $source = New-Object System.Windows.Forms.Button
@@ -88,6 +88,36 @@ function Refresh-Grid {
 }
 function Selected-Item {if($grid.SelectedRows.Count -eq 0){return $null};return $grid.SelectedRows[0].Tag}
 function Open-Url($url){[System.Diagnostics.Process]::Start([System.Diagnostics.ProcessStartInfo]@{FileName=$url;UseShellExecute=$true})|Out-Null}
+function Save-Pdf($item) {
+  if($item.kind -ne 'pdf') {
+    [System.Windows.Forms.MessageBox]::Show('该条目是官方网页，请在网页中使用站点提供的下载入口。','下载 PDF')|Out-Null
+    Open-Url $item.url
+    return
+  }
+  $name=($item.code -replace '[\\/:*?"<>|]','_').Trim()
+  if(-not $name){$name='法规文件'}
+  $dialog=New-Object System.Windows.Forms.SaveFileDialog
+  $dialog.Filter='PDF 文件 (*.pdf)|*.pdf';$dialog.FileName=$name+'.pdf';$dialog.OverwritePrompt=$true
+  if($dialog.ShowDialog($form) -ne [System.Windows.Forms.DialogResult]::OK){return}
+  $temp=$dialog.FileName+'.download'
+  $form.UseWaitCursor=$true
+  try {
+    Invoke-WebRequest -Uri $item.url -OutFile $temp -TimeoutSec 90 -UseBasicParsing -Headers @{'User-Agent'='Mozilla/5.0'}
+    $stream=[IO.File]::OpenRead($temp)
+    try {
+      $bytes=New-Object byte[] 5
+      $count=$stream.Read($bytes,0,5)
+      if($count -ne 5 -or [Text.Encoding]::ASCII.GetString($bytes) -ne '%PDF-'){throw '官方站点没有返回 PDF 文件。'}
+    } finally {$stream.Dispose()}
+    Move-Item -LiteralPath $temp -Destination $dialog.FileName -Force
+    $status.Text='已下载：'+$dialog.FileName
+  } catch {
+    [System.Windows.Forms.MessageBox]::Show('下载失败：'+$_.Exception.Message,'下载 PDF')|Out-Null
+  } finally {
+    if(Test-Path -LiteralPath $temp){Remove-Item -LiteralPath $temp -Force}
+    $form.UseWaitCursor=$false
+  }
+}
 function Search-Official {
   $query=$search.Text.Trim()
   if($query.Length -lt 2){[System.Windows.Forms.MessageBox]::Show('请输入至少两个字符的法规编号或关键词。','在线检索')|Out-Null;return}
@@ -115,7 +145,7 @@ function Search-Official {
 }
 $search.Add_TextChanged({Refresh-Grid});$country.Add_SelectedIndexChanged({Refresh-Grid});$vehicle.Add_SelectedIndexChanged({Refresh-Grid});$topic.Add_SelectedIndexChanged({Refresh-Grid})
 $read.Add_Click({$item=Selected-Item;if($item){Open-Url $item.url}})
-$download.Add_Click({$item=Selected-Item;if($item){Open-Url $item.url}})
+$download.Add_Click({$item=Selected-Item;if($item){Save-Pdf $item}})
 $source.Add_Click({$item=Selected-Item;if($item){Open-Url $item.url}})
 $online.Add_Click({Search-Official})
 $openDir.Add_Click({if($config.catalogUrl){try{$script:items=@(Get-CloudCatalog $config.catalogUrl);foreach($name in @($script:items|ForEach-Object country|Sort-Object -Unique)){if(-not $country.Items.Contains($name)){[void]$country.Items.Add($name)}};foreach($name in @($script:items|ForEach-Object topic|Sort-Object -Unique)){if(-not $topic.Items.Contains($name)){[void]$topic.Items.Add($name)}};Refresh-Grid}catch{[System.Windows.Forms.MessageBox]::Show($_.Exception.Message,'刷新失败')|Out-Null}}else{[System.Windows.Forms.MessageBox]::Show('尚未配置 GitHub 云端目录。','提示')|Out-Null}})
