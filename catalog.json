@@ -854,6 +854,73 @@
       "商用车",
       "摩托车"
     ]
+  },
+  {
+    "id": "eu-168-2013",
+    "country": "欧盟",
+    "topic": "认证",
+    "code": "EU 168/2013",
+    "title": "L 类车辆型式认证与市场监督",
+    "url": "https://eur-lex.europa.eu/eli/reg/2013/168/oj",
+    "source": "EUR-Lex",
+    "kind": "page",
+    "vehicles": [
+      "摩托车"
+    ]
+  },
+  {
+    "id": "eu-44-2014",
+    "country": "欧盟",
+    "topic": "安全",
+    "code": "EU 44/2014",
+    "title": "两轮、三轮车辆和四轮车结构与一般要求",
+    "url": "https://eur-lex.europa.eu/eli/reg_del/2014/44/oj",
+    "source": "EUR-Lex",
+    "kind": "page",
+    "vehicles": [
+      "摩托车"
+    ]
+  },
+  {
+    "id": "eu-2023-851",
+    "country": "欧盟",
+    "topic": "经济性",
+    "code": "EU 2023/851",
+    "title": "新乘用车和轻型商用车二氧化碳排放标准修订",
+    "url": "https://eur-lex.europa.eu/eli/reg/2023/851/oj",
+    "source": "EUR-Lex",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "eu-2024-1610",
+    "country": "欧盟",
+    "topic": "经济性",
+    "code": "EU 2024/1610",
+    "title": "重型车辆二氧化碳排放标准修订",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/1610/oj",
+    "source": "EUR-Lex",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ]
+  },
+  {
+    "id": "eu-2024-1257",
+    "country": "欧盟",
+    "topic": "排放",
+    "code": "EU 2024/1257",
+    "title": "Euro 7 车辆排放与电池耐久性要求",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/1257/oj",
+    "source": "EUR-Lex",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
   }
 ]
 
