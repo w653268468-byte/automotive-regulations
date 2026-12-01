@@ -3,12 +3,6 @@
   "catalogUrl": "https://api.github.com/repos/w653268468-byte/automotive-regulations/contents/catalog.json",
   "catalogUrls": [
     "https://api.github.com/repos/w653268468-byte/automotive-regulations/contents/catalog.json",
-    "https://api.github.com/repos/w653268468-byte/automotive-regulations/contents/catalog-catarc-cn-1.json",
-    "https://api.github.com/repos/w653268468-byte/automotive-regulations/contents/catalog-catarc-cn-2.json",
-    "https://api.github.com/repos/w653268468-byte/automotive-regulations/contents/catalog-catarc-iso-1.json",
-    "https://api.github.com/repos/w653268468-byte/automotive-regulations/contents/catalog-catarc-sae-1.json",
-    "https://api.github.com/repos/w653268468-byte/automotive-regulations/contents/catalog-catarc-sae-2.json",
-    "https://api.github.com/repos/w653268468-byte/automotive-regulations/contents/catalog-catarc-other-1.json",
-    "https://api.github.com/repos/w653268468-byte/automotive-regulations/contents/catalog-russia-africa.json"
+    "https://api.github.com/repos/w653268468-byte/automotive-regulations/contents/catalog-fmcsa-1.json"
   ]
 }
