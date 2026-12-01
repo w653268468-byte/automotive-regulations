@@ -20,6 +20,8 @@ if ($config.catalogUrl) {
 } else {
   $items = @(Get-Content -LiteralPath (Join-Path $root 'catalog.json') -Raw -Encoding UTF8 | ConvertFrom-Json)
 }
+try { $sources = @(Get-CloudCatalog $config.sourcesUrl) }
+catch { $sources = @(Get-Content -LiteralPath (Join-Path $root 'sources.json') -Raw -Encoding UTF8 | ConvertFrom-Json) }
 
 $form = New-Object System.Windows.Forms.Form
 $form.Text = '汽车行业法规检索 · 桌面版'
@@ -45,6 +47,8 @@ $topic.SetBounds(775,20,150,32);$topic.DropDownStyle='DropDownList'
 [void]$topic.Items.Add('全部主题')
 @($items | ForEach-Object topic | Sort-Object -Unique)|ForEach-Object{[void]$topic.Items.Add($_)}
 $topic.SelectedIndex=0;$form.Controls.Add($topic)
+$online = New-Object System.Windows.Forms.Button
+$online.Text='在线查官方库';$online.SetBounds(940,20,140,32);$form.Controls.Add($online)
 
 $grid = New-Object System.Windows.Forms.DataGridView
 $grid.SetBounds(20,70,1060,485)
@@ -83,10 +87,36 @@ function Refresh-Grid {
 }
 function Selected-Item {if($grid.SelectedRows.Count -eq 0){return $null};return $grid.SelectedRows[0].Tag}
 function Open-Url($url){[System.Diagnostics.Process]::Start([System.Diagnostics.ProcessStartInfo]@{FileName=$url;UseShellExecute=$true})|Out-Null}
+function Search-Official {
+  $query=$search.Text.Trim()
+  if($query.Length -lt 2){[System.Windows.Forms.MessageBox]::Show('请输入至少两个字符的法规编号或关键词。','在线检索')|Out-Null;return}
+  if($country.SelectedIndex -eq 0){[System.Windows.Forms.MessageBox]::Show('请先选择国家或地区，再搜索官方法规库。','在线检索')|Out-Null;return}
+  $matches=@($sources|Where-Object country -eq $country.SelectedItem)
+  if($matches.Count -eq 0){[System.Windows.Forms.MessageBox]::Show('这个国家尚未配置在线官方来源。','在线检索')|Out-Null;return}
+  $grid.Rows.Clear();$found=0
+  $form.UseWaitCursor=$true
+  try {
+    foreach($src in $matches){
+      $uri='https://www.bing.com/search?format=rss&q='+[Uri]::EscapeDataString(('site:'+$src.domain+' '+$query))
+      try { [xml]$xml=(Invoke-WebRequest -Uri $uri -TimeoutSec 12 -UseBasicParsing).Content }
+      catch { continue }
+      foreach($result in @($xml.rss.channel.item)){
+        if(!$result.link){continue}
+        try{$host=([Uri]$result.link).Host.ToLowerInvariant()}catch{continue}
+        if($host -ne $src.domain -and -not $host.EndsWith('.'+$src.domain)){continue}
+        $entry=[pscustomobject]@{id='search';country=$src.country;vehicles=@();topic='待分类';code='在线结果';title=[string]$result.title;source=$src.name;url=[string]$result.link;kind='page'}
+        $index=$grid.Rows.Add($entry.country,'待核实',$entry.topic,$entry.code,$entry.title,$entry.source,'官方页面')
+        $grid.Rows[$index].Tag=$entry;$found++
+      }
+    }
+    $status.Text="在线结果：$found 条 · 打开后请核对法规编号、适用范围和现行状态"
+  } finally {$form.UseWaitCursor=$false}
+}
 $search.Add_TextChanged({Refresh-Grid});$country.Add_SelectedIndexChanged({Refresh-Grid});$vehicle.Add_SelectedIndexChanged({Refresh-Grid});$topic.Add_SelectedIndexChanged({Refresh-Grid})
 $read.Add_Click({$item=Selected-Item;if($item){Open-Url $item.url}})
 $download.Add_Click({$item=Selected-Item;if($item){Open-Url $item.url}})
 $source.Add_Click({$item=Selected-Item;if($item){Open-Url $item.url}})
+$online.Add_Click({Search-Official})
 $openDir.Add_Click({if($config.catalogUrl){try{$script:items=@(Get-CloudCatalog $config.catalogUrl);Refresh-Grid}catch{[System.Windows.Forms.MessageBox]::Show($_.Exception.Message,'刷新失败')|Out-Null}}else{[System.Windows.Forms.MessageBox]::Show('尚未配置 GitHub 云端目录。','提示')|Out-Null}})
 Refresh-Grid
 [void]$form.ShowDialog()
