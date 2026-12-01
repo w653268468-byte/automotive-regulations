@@ -79,12 +79,15 @@ $source.Text='官方来源';$source.SetBounds(455,615,120,35);$source.Anchor='Bo
 function Refresh-Grid {
   $grid.Rows.Clear()
   $query=$search.Text.Trim().ToLowerInvariant()
+  $exactCodeMatch=$false
+  if($query){foreach($candidate in $items){if([string]$candidate.code -and $candidate.code.ToLowerInvariant() -eq $query){$exactCodeMatch=$true;break}}}
   foreach($item in $items){
     if($country.SelectedIndex -gt 0 -and $item.country -ne $country.SelectedItem -and -not ($country.SelectedItem -in $euMembers -and $item.country -eq '欧盟')){continue}
     if($vehicle.SelectedIndex -gt 0 -and $vehicle.SelectedItem -notin @($item.vehicles)){continue}
     if($topic.SelectedIndex -gt 0 -and $item.topic -ne $topic.SelectedItem){continue}
     $text=($item.code+' '+$item.title+' '+$item.country+' '+$item.topic+' '+$item.source).ToLowerInvariant()
-    if($query -and -not $text.Contains($query)){continue}
+    if($exactCodeMatch){if($item.code.ToLowerInvariant() -ne $query){continue}}
+    elseif($query -and -not $text.Contains($query)){continue}
     $flag=if($item.kind -eq 'pdf'){'在线 PDF'}else{'官方页面'}
     $index=$grid.Rows.Add($item.country,($item.vehicles -join '、'),$item.topic,$item.code,$item.title,$item.source,$flag)
     $grid.Rows[$index].Tag=$item
