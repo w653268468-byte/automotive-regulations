@@ -34,11 +34,14 @@ $form.Size = New-Object System.Drawing.Size(1120,720)
 $form.MinimumSize = New-Object System.Drawing.Size(850,550)
 $form.StartPosition = 'CenterScreen'
 $form.Font = New-Object System.Drawing.Font('Microsoft YaHei UI',10)
+$form.BackColor = [System.Drawing.Color]::FromArgb(245,248,250)
 $euMembers = @('奥地利','比利时','保加利亚','克罗地亚','塞浦路斯','捷克','丹麦','爱沙尼亚','芬兰','法国','德国','希腊','匈牙利','爱尔兰','意大利','拉脱维亚','立陶宛','卢森堡','马耳他','荷兰','波兰','葡萄牙','罗马尼亚','斯洛伐克','斯洛文尼亚','西班牙','瑞典')
 
 $search = New-Object System.Windows.Forms.TextBox
 $search.SetBounds(20,20,380,32)
 $form.Controls.Add($search)
+$tip = New-Object System.Windows.Forms.ToolTip
+$tip.SetToolTip($search,'输入法规编号或名称；支持精确编号匹配')
 $country = New-Object System.Windows.Forms.ComboBox
 $country.SetBounds(415,20,190,32);$country.DropDownStyle='DropDownList'
 [void]$country.Items.Add('全部国家/地区')
@@ -61,6 +64,14 @@ $grid.SetBounds(20,70,1060,485)
 $grid.Anchor='Top,Bottom,Left,Right'
 $grid.ReadOnly=$true;$grid.AllowUserToAddRows=$false;$grid.AllowUserToDeleteRows=$false
 $grid.SelectionMode='FullRowSelect';$grid.MultiSelect=$false;$grid.AutoSizeColumnsMode='Fill'
+$grid.BackgroundColor=[System.Drawing.Color]::White
+$grid.BorderStyle='FixedSingle';$grid.RowHeadersVisible=$false
+$grid.RowTemplate.Height=30;$grid.ColumnHeadersHeight=36
+$grid.EnableHeadersVisualStyles=$false
+$grid.ColumnHeadersDefaultCellStyle.BackColor=[System.Drawing.Color]::FromArgb(19,77,82)
+$grid.ColumnHeadersDefaultCellStyle.ForeColor=[System.Drawing.Color]::White
+$grid.AlternatingRowsDefaultCellStyle.BackColor=[System.Drawing.Color]::FromArgb(241,247,247)
+$grid.DefaultCellStyle.SelectionBackColor=[System.Drawing.Color]::FromArgb(26,105,111)
 @('国家/地区','车型','主题','编号','法规名称','来源','文件方式')|ForEach-Object{[void]$grid.Columns.Add($_,$_)}
 $grid.Columns[4].FillWeight=220
 $form.Controls.Add($grid)
@@ -75,6 +86,17 @@ $openDir = New-Object System.Windows.Forms.Button
 $openDir.Text='刷新云端目录';$openDir.SetBounds(290,615,150,35);$openDir.Anchor='Bottom,Left';$form.Controls.Add($openDir)
 $source = New-Object System.Windows.Forms.Button
 $source.Text='原文备用';$source.SetBounds(455,615,120,35);$source.Anchor='Bottom,Left';$form.Controls.Add($source)
+foreach($button in @($read,$download,$openDir,$source,$online)){
+  $button.FlatStyle='Flat'
+  $button.FlatAppearance.BorderSize=1
+  $button.BackColor=[System.Drawing.Color]::White
+  $button.ForeColor=[System.Drawing.Color]::FromArgb(19,77,82)
+}
+$read.BackColor=[System.Drawing.Color]::FromArgb(19,77,82)
+$read.ForeColor=[System.Drawing.Color]::White
+$searchTimer=New-Object System.Windows.Forms.Timer
+$searchTimer.Interval=250
+$searchTimer.Add_Tick({$searchTimer.Stop();Refresh-Grid})
 
 function Refresh-Grid {
   $grid.Rows.Clear()
@@ -92,7 +114,7 @@ function Refresh-Grid {
     $index=$grid.Rows.Add($item.country,($item.vehicles -join '、'),$item.topic,$item.code,$item.title,$item.source,$flag)
     $grid.Rows[$index].Tag=$item
   }
-  $status.Text="法规目录：$($grid.Rows.Count) 条匹配 · 文件在云端或官方站点，不占用本地空间"
+  $status.Text="匹配 $($grid.Rows.Count) / 目录 $($items.Count) 条 · 双击阅读 · 原文位于官方站点"
 }
 function Selected-Item {if($grid.SelectedRows.Count -eq 0){return $null};return $grid.SelectedRows[0].Tag}
 function Open-Url($url){[System.Diagnostics.Process]::Start([System.Diagnostics.ProcessStartInfo]@{FileName=$url;UseShellExecute=$true})|Out-Null}
@@ -151,7 +173,9 @@ function Search-Official {
     $status.Text="在线结果：$found 条 · 打开后请核对法规编号、适用范围和现行状态"
   } finally {$form.UseWaitCursor=$false}
 }
-$search.Add_TextChanged({Refresh-Grid});$country.Add_SelectedIndexChanged({Refresh-Grid});$vehicle.Add_SelectedIndexChanged({Refresh-Grid});$topic.Add_SelectedIndexChanged({Refresh-Grid})
+$search.Add_TextChanged({$searchTimer.Stop();$searchTimer.Start()});$country.Add_SelectedIndexChanged({$searchTimer.Stop();Refresh-Grid});$vehicle.Add_SelectedIndexChanged({$searchTimer.Stop();Refresh-Grid});$topic.Add_SelectedIndexChanged({$searchTimer.Stop();Refresh-Grid})
+$search.Add_KeyDown({if($_.KeyCode -eq [System.Windows.Forms.Keys]::Enter){$searchTimer.Stop();Refresh-Grid;$_.SuppressKeyPress=$true}})
+$grid.Add_CellDoubleClick({if($_.RowIndex -ge 0){$item=$grid.Rows[$_.RowIndex].Tag;if($item){Open-Url $item.url}}})
 $read.Add_Click({$item=Selected-Item;if($item){Open-Url $item.url}})
 $download.Add_Click({$item=Selected-Item;if($item){Save-Pdf $item}})
 $source.Add_Click({$item=Selected-Item;if($item){if($item.apiTextUrl){Open-Url $item.apiTextUrl}else{Open-Url $item.url}}})
