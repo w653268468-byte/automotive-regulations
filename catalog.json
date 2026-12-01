@@ -614,6 +614,142 @@
       "商用车",
       "摩托车"
     ]
+  },
+  {
+    "id": "un-r13",
+    "country": "联合国法规",
+    "topic": "安全",
+    "code": "UN R13",
+    "title": "商用车辆制动系统",
+    "url": "https://unece.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-0-20",
+    "source": "UNECE",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ]
+  },
+  {
+    "id": "un-r13h",
+    "country": "联合国法规",
+    "topic": "安全",
+    "code": "UN R13H",
+    "title": "乘用车制动系统",
+    "url": "https://unece.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-0-20",
+    "source": "UNECE",
+    "kind": "page",
+    "vehicles": [
+      "乘用车"
+    ]
+  },
+  {
+    "id": "un-r78",
+    "country": "联合国法规",
+    "topic": "安全",
+    "code": "UN R78",
+    "title": "摩托车制动系统",
+    "url": "https://unece.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-61-80",
+    "source": "UNECE",
+    "kind": "page",
+    "vehicles": [
+      "摩托车"
+    ]
+  },
+  {
+    "id": "un-r79",
+    "country": "联合国法规",
+    "topic": "安全",
+    "code": "UN R79",
+    "title": "转向系统",
+    "url": "https://unece.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-61-80",
+    "source": "UNECE",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "un-r85",
+    "country": "联合国法规",
+    "topic": "动力性",
+    "code": "UN R85",
+    "title": "发动机净功率测量",
+    "url": "https://unece.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-81-100",
+    "source": "UNECE",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "un-r101",
+    "country": "联合国法规",
+    "topic": "经济性",
+    "code": "UN R101",
+    "title": "二氧化碳排放和燃料消耗量",
+    "url": "https://unece.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-101-120",
+    "source": "UNECE",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "un-r155",
+    "country": "联合国法规",
+    "topic": "安全",
+    "code": "UN R155",
+    "title": "车辆网络安全管理",
+    "url": "https://unece.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-141-160",
+    "source": "UNECE",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "un-r156",
+    "country": "联合国法规",
+    "topic": "安全",
+    "code": "UN R156",
+    "title": "车辆软件更新管理",
+    "url": "https://unece.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-141-160",
+    "source": "UNECE",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "un-r158",
+    "country": "联合国法规",
+    "topic": "安全",
+    "code": "UN R158",
+    "title": "倒车及后方弱势交通参与者感知",
+    "url": "https://unece.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-141-160",
+    "source": "UNECE",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "un-r160",
+    "country": "联合国法规",
+    "topic": "安全",
+    "code": "UN R160",
+    "title": "事件数据记录器",
+    "url": "https://unece.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-141-160",
+    "source": "UNECE",
+    "kind": "page",
+    "vehicles": [
+      "乘用车"
+    ]
   }
 ]
 
