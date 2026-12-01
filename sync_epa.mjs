@@ -1,6 +1,11 @@
 import fs from 'node:fs';
 
 const parts = [86, 600, 1037];
+const titlesResponse = await fetch('https://www.ecfr.gov/api/versioner/v1/titles.json');
+if (!titlesResponse.ok) throw new Error(`eCFR titles API ${titlesResponse.status}`);
+const titles = await titlesResponse.json();
+const issueDate = titles.titles.find(title => title.number === 40)?.up_to_date_as_of;
+if (!issueDate) throw new Error('Missing Title 40 issue date');
 const generated = [];
 function sections(node, result) {
   if (node.type === 'section' && !node.reserved) result.push(node);
@@ -23,6 +28,7 @@ for (const part of parts) {
       code: `40 CFR ${number}`,
       title,
       url: `https://www.ecfr.gov/current/title-40/part-${part}/section-${number}`,
+      apiTextUrl: `https://www.ecfr.gov/api/versioner/v1/full/${issueDate}/title-40.xml?part=${part}&section=${number}`,
       source: 'eCFR · Title 40', kind: 'page',
       vehicles: ['乘用车', '商用车', '摩托车'],
       note: '车型为检索标签；实际适用范围以原文为准。',
