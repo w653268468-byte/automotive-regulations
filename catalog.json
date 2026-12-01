@@ -166,10 +166,10 @@
   },
   {
     "id": "vn-qcvn09",
-    "title": "汽车技术安全与环境保护国家技术规范",
-    "kind": "pdf",
+    "title": "汽车技术安全与环境保护国家技术规范（见 48/2024/TT-BGTVT）",
+    "kind": "page",
     "country": "越南",
-    "url": "https://vbpl.vn/FileData/TW/Lists/vbpq/Attachments/174163/VanBanGoc_THo%CC%82ng%20tu%CC%9B%20so%CC%82%CC%81%2048.2024.TT-BGTVT.pdf",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=174163",
     "source": "越南国家法律法规数据库",
     "topic": "安全",
     "code": "QCVN 09:2024/BGTVT",
@@ -577,7 +577,7 @@
     "topic": "安全",
     "code": "CONTRAN 993/2023",
     "title": "在用车辆安全设备要求",
-    "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9932023.pdf",
+    "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9932023.pdf/@@display-file/file",
     "source": "CONTRAN",
     "kind": "pdf",
     "vehicles": [
@@ -606,7 +606,7 @@
     "topic": "安全",
     "code": "CONTRAN 915/2022",
     "title": "车辆制动系统性能及 ABS/CBS 要求",
-    "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9152022.pdf",
+    "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9152022.pdf/@@display-file/file",
     "source": "CONTRAN",
     "kind": "pdf",
     "vehicles": [
