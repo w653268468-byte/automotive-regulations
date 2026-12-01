@@ -4,8 +4,16 @@ $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 $configPath = Join-Path $root 'cloud-config.json'
 $config = Get-Content -LiteralPath $configPath -Raw -Encoding UTF8 | ConvertFrom-Json
+function Get-CloudCatalog($url) {
+  $response = Invoke-RestMethod -Uri $url -TimeoutSec 20 -Headers @{'User-Agent'='AutomotiveRegulationsDesktop'}
+  if ($response.content -and $response.encoding -eq 'base64') {
+    $json = [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($response.content -replace '\s','')))
+    return @(ConvertFrom-Json -InputObject $json)
+  }
+  return @($response)
+}
 if ($config.catalogUrl) {
-  try { $items = @(Invoke-RestMethod -Uri $config.catalogUrl -TimeoutSec 20) }
+  try { $items = @(Get-CloudCatalog $config.catalogUrl) }
   catch { [System.Windows.Forms.MessageBox]::Show("云端目录连接失败：$($_.Exception.Message)",'连接失败')|Out-Null; exit 1 }
 } else {
   $items = @(Get-Content -LiteralPath (Join-Path $root 'catalog.json') -Raw -Encoding UTF8 | ConvertFrom-Json)
@@ -77,7 +85,7 @@ $search.Add_TextChanged({Refresh-Grid});$country.Add_SelectedIndexChanged({Refre
 $read.Add_Click({$item=Selected-Item;if($item){Open-Url $item.url}})
 $download.Add_Click({$item=Selected-Item;if($item){Open-Url $item.url}})
 $source.Add_Click({$item=Selected-Item;if($item){Open-Url $item.url}})
-$openDir.Add_Click({if($config.catalogUrl){try{$script:items=@(Invoke-RestMethod -Uri $config.catalogUrl -TimeoutSec 20);Refresh-Grid}catch{[System.Windows.Forms.MessageBox]::Show($_.Exception.Message,'刷新失败')|Out-Null}}else{[System.Windows.Forms.MessageBox]::Show('尚未配置 GitHub 云端目录。','提示')|Out-Null}})
+$openDir.Add_Click({if($config.catalogUrl){try{$script:items=@(Get-CloudCatalog $config.catalogUrl);Refresh-Grid}catch{[System.Windows.Forms.MessageBox]::Show($_.Exception.Message,'刷新失败')|Out-Null}}else{[System.Windows.Forms.MessageBox]::Show('尚未配置 GitHub 云端目录。','提示')|Out-Null}})
 Refresh-Grid
 [void]$form.ShowDialog()
 
