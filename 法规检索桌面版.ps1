@@ -24,9 +24,22 @@ function Get-AllCatalog {
   if($urls.Count -eq 0 -and $config.catalogUrl){$urls=@($config.catalogUrl)}
   $seen=New-Object 'System.Collections.Generic.HashSet[string]'
   $script:catalogErrors=@()
-  foreach($url in $urls){
+  Add-Type -AssemblyName System.Net.Http
+  $client=New-Object System.Net.Http.HttpClient
+  $client.Timeout=[TimeSpan]::FromSeconds(25)
+  $client.DefaultRequestHeaders.UserAgent.ParseAdd('AutomotiveRegulationsDesktop/1.0')
+  $tasks=@($urls|ForEach-Object {$client.GetStringAsync([string]$_)})
+  try{[void][System.Threading.Tasks.Task]::WaitAll([System.Threading.Tasks.Task[]]$tasks,30000)}catch{}
+  for($i=0;$i -lt $urls.Count;$i++){
+    $url=$urls[$i]
     try {
-      foreach($entry in @(Get-CloudCatalog $url)){
+      if(-not $tasks[$i].IsCompleted){throw '请求超时'}
+      $response=ConvertFrom-Json -InputObject $tasks[$i].GetAwaiter().GetResult()
+      if($response.content -and $response.encoding -eq 'base64'){
+        $json=[Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($response.content -replace '\s','')))
+        $entries=@(Convert-JsonEntries $json)
+      }else{$entries=@($response)}
+      foreach($entry in $entries){
         $key=if($entry.country -and $entry.code){([string]$entry.country+'|'+[string]$entry.code).ToLowerInvariant()}else{[string]$entry.id}
         if($key -and $seen.Add($key)){Write-Output $entry}
       }
@@ -34,6 +47,7 @@ function Get-AllCatalog {
       $script:catalogErrors+=([string]$url+'：'+$_.Exception.Message)
     }
   }
+  $client.Dispose()
   if($seen.Count -eq 0){throw ('云端目录均无法读取：'+($script:catalogErrors -join '；'))}
 }
 if ($config.catalogUrl -or $config.catalogUrls) {
@@ -128,7 +142,7 @@ function Refresh-Grid {
     $text=($item.code+' '+$item.title+' '+$item.country+' '+$item.topic+' '+$item.source).ToLowerInvariant()
     if($exactCodeMatch){if($item.code.ToLowerInvariant() -ne $query){continue}}
     elseif($query -and -not $text.Contains($query)){continue}
-    $flag=if($item.kind -eq 'pdf'){'在线 PDF'}elseif($item.kind -eq 'catalog'){'目录题录'}else{'官方页面'}
+    $flag=if($item.recordType -eq '历史最终规则'){'历史规则 PDF'}elseif($item.kind -eq 'pdf'){'在线 PDF'}elseif($item.kind -eq 'catalog'){'目录题录'}else{'官方页面'}
     $index=$grid.Rows.Add($item.country,($item.vehicles -join '、'),$item.topic,$item.code,$item.title,$item.source,$flag)
     $grid.Rows[$index].Tag=$item
   }
