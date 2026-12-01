@@ -23,12 +23,18 @@ function Get-AllCatalog {
   $urls=@($config.catalogUrls|Where-Object {$_})
   if($urls.Count -eq 0 -and $config.catalogUrl){$urls=@($config.catalogUrl)}
   $seen=New-Object 'System.Collections.Generic.HashSet[string]'
+  $script:catalogErrors=@()
   foreach($url in $urls){
-    foreach($entry in @(Get-CloudCatalog $url)){
-      $key=if($entry.country -and $entry.code){([string]$entry.country+'|'+[string]$entry.code).ToLowerInvariant()}else{[string]$entry.id}
-      if($key -and $seen.Add($key)){Write-Output $entry}
+    try {
+      foreach($entry in @(Get-CloudCatalog $url)){
+        $key=if($entry.country -and $entry.code){([string]$entry.country+'|'+[string]$entry.code).ToLowerInvariant()}else{[string]$entry.id}
+        if($key -and $seen.Add($key)){Write-Output $entry}
+      }
+    } catch {
+      $script:catalogErrors+=([string]$url+'：'+$_.Exception.Message)
     }
   }
+  if($seen.Count -eq 0){throw ('云端目录均无法读取：'+($script:catalogErrors -join '；'))}
 }
 if ($config.catalogUrl -or $config.catalogUrls) {
   try { $items = @(Get-AllCatalog) }
@@ -115,6 +121,7 @@ function Refresh-Grid {
   $exactCodeMatch=$false
   if($query){foreach($candidate in $items){if([string]$candidate.code -and $candidate.code.ToLowerInvariant() -eq $query){$exactCodeMatch=$true;break}}}
   foreach($item in $items){
+    if($item.kind -eq 'catalog' -or $item.url -match '/search/|[?&]q='){continue}
     if($country.SelectedIndex -gt 0 -and $item.country -ne $country.SelectedItem -and -not ($country.SelectedItem -in $euMembers -and $item.country -eq '欧盟')){continue}
     if($vehicle.SelectedIndex -gt 0 -and $vehicle.SelectedItem -notin @($item.vehicles)){continue}
     if($topic.SelectedIndex -gt 0 -and $item.topic -ne $topic.SelectedItem){continue}
@@ -125,7 +132,9 @@ function Refresh-Grid {
     $index=$grid.Rows.Add($item.country,($item.vehicles -join '、'),$item.topic,$item.code,$item.title,$item.source,$flag)
     $grid.Rows[$index].Tag=$item
   }
-  $status.Text="匹配 $($grid.Rows.Count) / 目录 $($items.Count) 条 · 双击阅读 · 原文位于官方站点"
+  $available=@($items|Where-Object {$_.kind -ne 'catalog' -and $_.url -notmatch '/search/|[?&]q='}).Count
+  $warning=if($script:catalogErrors.Count){' · 部分云端分片加载失败，请刷新'}else{''}
+  $status.Text="匹配 $($grid.Rows.Count) / 可阅读 $available 条 · 双击阅读$warning"
 }
 function Selected-Item {if($grid.SelectedRows.Count -eq 0){return $null};return $grid.SelectedRows[0].Tag}
 function Open-Url($url){[System.Diagnostics.Process]::Start([System.Diagnostics.ProcessStartInfo]@{FileName=$url;UseShellExecute=$true})|Out-Null}
