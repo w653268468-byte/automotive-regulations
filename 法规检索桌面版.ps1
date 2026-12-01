@@ -23,6 +23,7 @@ function Get-AllCatalog {
   $urls=@($config.catalogUrls|Where-Object {$_})
   if($urls.Count -eq 0 -and $config.catalogUrl){$urls=@($config.catalogUrl)}
   $seen=New-Object 'System.Collections.Generic.HashSet[string]'
+  $seenUrls=New-Object 'System.Collections.Generic.HashSet[string]'
   $script:catalogErrors=@()
   Add-Type -AssemblyName System.Net.Http
   $client=New-Object System.Net.Http.HttpClient
@@ -41,7 +42,8 @@ function Get-AllCatalog {
       }else{$entries=@($response)}
       foreach($entry in $entries){
         $key=if($entry.country -and $entry.code){([string]$entry.country+'|'+[string]$entry.code).ToLowerInvariant()}else{[string]$entry.id}
-        if($key -and $seen.Add($key)){Write-Output $entry}
+        $canonicalUrl=if($entry.url){(([string]$entry.url -replace '/@@display-file/file$','').TrimEnd('/')).ToLowerInvariant()}else{''}
+        if($key -and $seen.Add($key) -and (-not $canonicalUrl -or $seenUrls.Add($canonicalUrl))){Write-Output $entry}
       }
     } catch {
       $script:catalogErrors+=([string]$url+'：'+$_.Exception.Message)
