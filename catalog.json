@@ -1,0 +1,305 @@
+[
+  {
+    "id": "cn-gb19578",
+    "country": "中国",
+    "topic": "经济性",
+    "code": "GB 19578-2024",
+    "title": "乘用车燃料消耗量限值",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B9F662A5B1E5FA3AAC7914AECA3152DA",
+    "source": "国家标准全文公开系统",
+    "kind": "page",
+    "vehicles": [
+      "乘用车"
+    ]
+  },
+  {
+    "id": "cn-gb27999",
+    "country": "中国",
+    "topic": "经济性",
+    "code": "GB 27999-2025",
+    "title": "乘用车燃料消耗量评价方法及指标",
+    "url": "https://std.samr.gov.cn/search/stdPage?q=GB+27999-2025",
+    "source": "全国标准信息公共服务平台",
+    "kind": "page",
+    "vehicles": [
+      "乘用车"
+    ]
+  },
+  {
+    "id": "eu-1151",
+    "country": "欧盟",
+    "topic": "经济性",
+    "code": "EU 2017/1151",
+    "title": "轻型车排放、二氧化碳及燃料消耗量型式认证（WLTP）",
+    "url": "https://eur-lex.europa.eu/eli/reg/2017/1151/oj",
+    "source": "EUR-Lex",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "eu-631",
+    "country": "欧盟",
+    "topic": "经济性",
+    "code": "EU 2019/631",
+    "title": "新乘用车和轻型商用车二氧化碳排放标准",
+    "url": "https://eur-lex.europa.eu/eli/reg/2019/631/oj",
+    "source": "EUR-Lex",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "us-600",
+    "country": "美国",
+    "topic": "经济性",
+    "code": "40 CFR Part 600",
+    "title": "燃油经济性和温室气体排放测试",
+    "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-Q/part-600",
+    "source": "eCFR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "us-571",
+    "country": "美国",
+    "topic": "动力性",
+    "code": "49 CFR 571.135",
+    "title": "轻型车辆制动系统性能要求",
+    "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-571/section-571.135",
+    "source": "eCFR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车"
+    ]
+  },
+  {
+    "id": "au-8103",
+    "country": "澳大利亚",
+    "topic": "经济性",
+    "code": "ADR 81/03",
+    "title": "轻型车能耗标签标准",
+    "url": "https://www.legislation.gov.au/F2025L01402/asmade/2025-11-20/text/original/pdf",
+    "source": "Federal Register of Legislation",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "br-pbev",
+    "country": "巴西",
+    "topic": "经济性",
+    "code": "PBEV",
+    "title": "车辆能源效率标签和数据",
+    "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem/tabelas-de-eficiencia-energetica/veiculos-automotivos-pbe-veicular",
+    "source": "Inmetro",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "un-r154",
+    "country": "联合国法规",
+    "topic": "经济性",
+    "code": "UN R154",
+    "title": "全球统一轻型车测试程序（WLTP）",
+    "url": "https://unece.org/transport/documents/2021/02/standards/un-regulation-no-154-worldwide-harmonized-light-vehicles-test",
+    "source": "UNECE",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "jp-fuel",
+    "title": "汽车燃油经济性标准",
+    "kind": "page",
+    "country": "日本",
+    "url": "https://www.mlit.go.jp/jidosha/jidosha_fr10_000005.html",
+    "source": "国土交通省",
+    "topic": "经济性",
+    "code": "燃費基準",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "jp-eval",
+    "title": "汽车燃油经济性评价及公布实施要领",
+    "kind": "pdf",
+    "country": "日本",
+    "url": "https://www.mlit.go.jp/common/001023500.pdf",
+    "source": "国土交通省",
+    "topic": "经济性",
+    "code": "国土交通省告示第61号",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "sa-cafe",
+    "title": "进口轻型车企业平均燃油经济性标准",
+    "kind": "pdf",
+    "country": "沙特阿拉伯",
+    "url": "https://www.saso.gov.sa/en/Laws-And-Regulations/public_multimedia/Documents/SASO-2864-2022-Amd1.pdf",
+    "source": "SASO",
+    "topic": "经济性",
+    "code": "SASO 2864:2022",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "vn-portal",
+    "title": "越南国家法律法规数据库",
+    "kind": "page",
+    "country": "越南",
+    "url": "https://vbpl.vn/",
+    "source": "越南国家法律法规数据库",
+    "topic": "经济性",
+    "code": "法规检索入口",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ]
+  },
+  {
+    "id": "cn-gb20997",
+    "country": "中国",
+    "topic": "经济性",
+    "code": "GB 20997-2024",
+    "title": "轻型商用车辆燃料消耗量限值及评价指标",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=47E98BA6D15D541E9F00FDD0A738C291",
+    "source": "国家标准全文公开系统",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ]
+  },
+  {
+    "id": "eu-2400",
+    "country": "欧盟",
+    "topic": "经济性",
+    "code": "EU 2017/2400",
+    "title": "重型车辆二氧化碳排放与燃料消耗量测定",
+    "url": "https://eur-lex.europa.eu/eli/reg/2017/2400/oj/eng",
+    "source": "EUR-Lex",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ]
+  },
+  {
+    "id": "eu-134",
+    "country": "欧盟",
+    "topic": "经济性",
+    "code": "EU 134/2014",
+    "title": "L类车辆环保与动力装置性能要求",
+    "url": "https://eur-lex.europa.eu/eli/reg_del/2014/134/oj/eng/pdf",
+    "source": "EUR-Lex",
+    "kind": "pdf",
+    "vehicles": [
+      "摩托车"
+    ]
+  },
+  {
+    "id": "cn-gb15744",
+    "country": "中国",
+    "topic": "经济性",
+    "code": "GB 15744-2026",
+    "title": "摩托车和轻便摩托车燃油消耗量限值及测量方法（2028年实施）",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/nd?no=2741",
+    "source": "国家标准全文公开系统",
+    "kind": "page",
+    "vehicles": [
+      "摩托车"
+    ]
+  },
+  {
+    "id": "cn-gb18352-6",
+    "country": "中国",
+    "topic": "排放",
+    "code": "GB 18352.6-2016",
+    "title": "轻型汽车污染物排放限值及测量方法（中国第六阶段）",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3DC70C7430636A500474F608CAC13299",
+    "source": "国家标准全文公开系统",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "cn-gb7258",
+    "country": "中国",
+    "topic": "安全",
+    "code": "GB 7258-2017",
+    "title": "机动车运行安全技术条件",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=06A0C376A0CA7B14E93106194C99730F",
+    "source": "国家标准全文公开系统",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ]
+  },
+  {
+    "id": "eu-2144",
+    "country": "欧盟",
+    "topic": "安全",
+    "code": "EU 2019/2144",
+    "title": "机动车、挂车及系统和部件的一般安全型式认证要求",
+    "url": "https://eur-lex.europa.eu/eli/reg/2019/2144/oj",
+    "source": "EUR-Lex",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "uk-motorcycle-approval",
+    "country": "英国",
+    "topic": "认证",
+    "code": "SI 2018/235",
+    "title": "摩托车型式认证条例",
+    "url": "https://www.legislation.gov.uk/uksi/2018/235/body",
+    "source": "UK Legislation",
+    "kind": "page",
+    "vehicles": [
+      "摩托车"
+    ]
+  },
+  {
+    "id": "un-r100",
+    "country": "联合国法规",
+    "topic": "安全",
+    "code": "UN R100",
+    "title": "电驱动系统安全要求",
+    "url": "https://unece.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-81-100",
+    "source": "UNECE",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  }
+]
+
