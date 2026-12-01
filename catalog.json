@@ -750,6 +750,110 @@
     "vehicles": [
       "乘用车"
     ]
+  },
+  {
+    "id": "my-act333",
+    "country": "马来西亚",
+    "topic": "认证",
+    "code": "Act 333",
+    "title": "1987 年道路运输法（机动车管理）",
+    "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1871744_BI/Act%20333_Final_15%20Oct%202023%20%2825.3.24%29.pdf",
+    "source": "联邦法律数据库",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ]
+  },
+  {
+    "id": "cl-dto22",
+    "country": "智利",
+    "topic": "安全",
+    "code": "Decreto 22/2006",
+    "title": "机动车制动及设备要求",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=249803",
+    "source": "Ley Chile",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ]
+  },
+  {
+    "id": "ar-ansv604",
+    "country": "阿根廷",
+    "topic": "安全",
+    "code": "ANSV 604/2012",
+    "title": "机动车强制技术检验实施安排",
+    "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/102012/20140214",
+    "source": "国家官方公报",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ]
+  },
+  {
+    "id": "th-horn2559",
+    "country": "泰国",
+    "topic": "安全",
+    "code": "DLT 2559",
+    "title": "汽车与摩托车喇叭型式核准要求",
+    "url": "https://www.ratchakitcha.soc.go.th/DATA/PDF/2559/E/265/13.PDF",
+    "source": "皇家公报",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ]
+  },
+  {
+    "id": "qa-traffic-2026",
+    "country": "卡塔尔",
+    "topic": "安全",
+    "code": "Law 19/2026",
+    "title": "2026 年交通法（车辆登记与道路交通）",
+    "url": "https://officialgazette.gov.qa/official-gazette/9ebfb1e9-2e6c-4575-a594-4950d877c6c7?legislationId=84bbc496-bb03-4aca-b0d7-f2e884a332e8",
+    "source": "卡塔尔官方公报",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ]
+  },
+  {
+    "id": "il-imr-2027",
+    "country": "以色列",
+    "topic": "认证",
+    "code": "IMR 2027",
+    "title": "2027 年车辆强制要求（M/N/O 类）",
+    "url": "https://www.gov.il/he/pages/imr_rr_m_n_o_2027",
+    "source": "交通与道路安全部",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "om-traffic-28-93",
+    "country": "阿曼",
+    "topic": "认证",
+    "code": "Royal Decree 28/93",
+    "title": "交通法（机动车管理）",
+    "url": "https://www.mjla.gov.om/laws/ar/1/show/150",
+    "source": "司法与法律事务部",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ]
   }
 ]
 
