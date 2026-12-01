@@ -6,6 +6,7 @@ const prefixes=['catalog-fmcsa-','catalog-phmsa-','catalog-epa-','catalog-fr-','
 const selected=[
   'catalog-russia-southafrica-fulltext.json',
   'catalog-eu-cellar.json',
+  'catalog-eu-eurovoc.json',
   'catalog.json',
   ...names.filter(name=>prefixes.some(prefix=>name.startsWith(prefix))).sort(),
   'catalog-australia-adr.json',
@@ -18,3 +19,4 @@ const selected=[
 const config={sourcesUrl:base+'sources.json',catalogUrl:base+'catalog.json',catalogUrls:selected.map(name=>base+name)};
 fs.writeFileSync('cloud-config.json','\uFEFF'+JSON.stringify(config,null,2)+'\n');
 console.log(`Readable catalog shards: ${selected.length}`);
+
