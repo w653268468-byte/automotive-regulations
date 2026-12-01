@@ -1,0 +1,2948 @@
+[
+  {
+    "id": "au-----1-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 1/00",
+    "title": "Reversing Lamps",
+    "url": "https://www.legislation.gov.au/F2005L03873/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----2-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 2/00",
+    "title": "Side Door Latches and Hinges",
+    "url": "https://www.legislation.gov.au/F2006L01318/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----2-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 2/01",
+    "title": "Side Door Latches and Hinges",
+    "url": "https://www.legislation.gov.au/F2006L01362/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----3-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 3/00",
+    "title": "Seats and Seat Anchorages",
+    "url": "https://www.legislation.gov.au/F2006L02675/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----3-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 3/01",
+    "title": "Seats and Seat Anchorages",
+    "url": "https://www.legislation.gov.au/F2006L02676/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----3-02",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 3/02",
+    "title": "Seats and Seat Anchorages",
+    "url": "https://www.legislation.gov.au/F2005L03887/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----3-03",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 3/03",
+    "title": "Seats and Seat Anchorages",
+    "url": "https://www.legislation.gov.au/F2006L01377/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----3-04",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 3/04",
+    "title": "Seats and Seat Anchorages",
+    "url": "https://www.legislation.gov.au/F2017L01344/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----4-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 4/00",
+    "title": "Seatbelts",
+    "url": "https://www.legislation.gov.au/F2006L02677/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----4-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 4/01",
+    "title": "Seatbelts",
+    "url": "https://www.legislation.gov.au/F2006L02678/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----4-02",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 4/02",
+    "title": "Seatbelts",
+    "url": "https://www.legislation.gov.au/F2006L02679/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----4-03",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 4/03",
+    "title": "Seatbelts",
+    "url": "https://www.legislation.gov.au/F2005L03905/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----4-04",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 4/04",
+    "title": "Seatbelts",
+    "url": "https://www.legislation.gov.au/F2006L01522/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----4-05",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 4/05",
+    "title": "Seatbelts",
+    "url": "https://www.legislation.gov.au/F2012L00468/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----4-06",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 4/06",
+    "title": "Seatbelts",
+    "url": "https://www.legislation.gov.au/F2019L00026/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----5-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 5/00",
+    "title": "Anchorages for Seatbelts",
+    "url": "https://www.legislation.gov.au/F2006L02680/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----5-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 5/01",
+    "title": "Anchorages for Seatbelts",
+    "url": "https://www.legislation.gov.au/F2006L02734/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----5-02",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 5/02",
+    "title": "Anchorages for Seatbelts",
+    "url": "https://www.legislation.gov.au/F2006L02683/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----5-03",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 5/03",
+    "title": "Anchorages for Seatbelts",
+    "url": "https://www.legislation.gov.au/F2006L02685/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----5-04",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 5/04",
+    "title": "Anchorages for Seatbelts",
+    "url": "https://www.legislation.gov.au/F2005L03906/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----5-05",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 5/05",
+    "title": "Anchorages for Seatbelts",
+    "url": "https://www.legislation.gov.au/F2006L01386/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----5-06",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 5/06",
+    "title": "Anchorages for Seatbelts",
+    "url": "https://www.legislation.gov.au/F2019L00029/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----6-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 6/00",
+    "title": "Direction Indicators",
+    "url": "https://www.legislation.gov.au/F2005L03907/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----8-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 8/00",
+    "title": "Safety Glazing Material",
+    "url": "https://www.legislation.gov.au/F2006L02686/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----8-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 8/01",
+    "title": "Safety Glazing Material",
+    "url": "https://www.legislation.gov.au/F2005L03908/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----10-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 10/00",
+    "title": "Steering Column",
+    "url": "https://www.legislation.gov.au/F2006L02687/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----10-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 10/01",
+    "title": "Steering Column",
+    "url": "https://www.legislation.gov.au/F2006L01783/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----10-02",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 10/02",
+    "title": "Steering Column",
+    "url": "https://www.legislation.gov.au/F2008L02387/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----11-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 11/00",
+    "title": "Internal Sun Visors",
+    "url": "https://www.legislation.gov.au/F2006L01785/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----13-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 13/00",
+    "title": "Installation of Lighting and Light-signalling Devices on other than L-Group Vehicles",
+    "url": "https://www.legislation.gov.au/F2005L03991/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----14-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 14/00",
+    "title": "Devices for Indirect Vision",
+    "url": "https://www.legislation.gov.au/F2006L02688/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----14-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 14/01",
+    "title": "Devices for Indirect Vision",
+    "url": "https://www.legislation.gov.au/F2006L02689/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----14-02",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 14/02",
+    "title": "Devices for Indirect Vision",
+    "url": "https://www.legislation.gov.au/F2006L02663/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----14-03",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 14/03",
+    "title": "Devices for Indirect Vision",
+    "url": "https://www.legislation.gov.au/F2023L01319/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----18-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 18/00",
+    "title": "Instrumentation",
+    "url": "https://www.legislation.gov.au/F2006L02735/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----18-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 18/01",
+    "title": "Instrumentation",
+    "url": "https://www.legislation.gov.au/F2006L02737/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----18-02",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 18/02",
+    "title": "Instrumentation",
+    "url": "https://www.legislation.gov.au/F2006L02738/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----18-03",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 18/03",
+    "title": "Instrumentation",
+    "url": "https://www.legislation.gov.au/F2006L01392/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----19-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 19/00",
+    "title": "Installation of Lighting & Light-signalling Devices on L-Group Vehicles",
+    "url": "https://www.legislation.gov.au/F2006L02741/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----19-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 19/01",
+    "title": "Installation of Lighting & Light-signalling Devices on L-Group Vehicles",
+    "url": "https://www.legislation.gov.au/F2007L01429/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----19-02",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 19/02",
+    "title": "Installation of Lighting & Light-signalling Devices on L-Group Vehicles",
+    "url": "https://www.legislation.gov.au/F2005L04012/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----21-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 21/00",
+    "title": "Instrument Panel",
+    "url": "https://www.legislation.gov.au/F2006L01786/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----22-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 22/00",
+    "title": "Head Restraints",
+    "url": "https://www.legislation.gov.au/F2006L01410/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----23-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 23/00",
+    "title": "Passenger Car Tyres",
+    "url": "https://www.legislation.gov.au/F2006L02742/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----23-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 23/01",
+    "title": "Passenger Car Tyres",
+    "url": "https://www.legislation.gov.au/F2006L01788/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----23-02",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 23/02",
+    "title": "Passenger Car Tyres",
+    "url": "https://www.legislation.gov.au/F2007L02383/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----23-03",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 23/03",
+    "title": "Passenger Car Tyres",
+    "url": "https://www.legislation.gov.au/F2018L01518/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----25-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 25/00",
+    "title": "Anti-Theft Lock",
+    "url": "https://www.legislation.gov.au/F2006L03064/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----25-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 25/01",
+    "title": "Anti-Theft Lock",
+    "url": "https://www.legislation.gov.au/F2006L02691/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----25-02",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 25/02",
+    "title": "Anti-Theft Lock",
+    "url": "https://www.legislation.gov.au/F2006L02664/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----28-01",
+    "country": "澳大利亚",
+    "topic": "排放与噪声",
+    "code": "ADR 28/01",
+    "title": "External Noise of Motor Vehicles",
+    "url": "https://www.legislation.gov.au/F2006L01279/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----29-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 29/00",
+    "title": "Side Door Strength",
+    "url": "https://www.legislation.gov.au/F2006L01429/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----30-01",
+    "country": "澳大利亚",
+    "topic": "排放与噪声",
+    "code": "ADR 30/01",
+    "title": "Smoke Emission Control for Diesel Vehicles",
+    "url": "https://www.legislation.gov.au/F2006L01280/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----31-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 31/01",
+    "title": "Brake Systems for Passenger Cars",
+    "url": "https://www.legislation.gov.au/F2005L03852/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----31-02",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 31/02",
+    "title": "Brake Systems for Passenger Cars",
+    "url": "https://www.legislation.gov.au/F2009L02533/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----31-03",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 31/03",
+    "title": "Brake Systems for Passenger Cars",
+    "url": "https://www.legislation.gov.au/F2013L01853/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----31-04",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 31/04",
+    "title": "Brake Systems for Passenger Cars",
+    "url": "https://www.legislation.gov.au/F2017L01214/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----33-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 33/00",
+    "title": "Brake Systems for Motorcycles and Mopeds",
+    "url": "https://www.legislation.gov.au/F2007L02707/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----33-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 33/01",
+    "title": "Brake Systems for Motorcycles and Mopeds",
+    "url": "https://www.legislation.gov.au/F2017L01554/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----34-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 34/00",
+    "title": "Child Restraint Anchorages and Child Restraint Anchor fittings",
+    "url": "https://www.legislation.gov.au/F2006L03063/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----34-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 34/01",
+    "title": "Child Restraint Anchorages and Child Restraint Anchor fittings",
+    "url": "https://www.legislation.gov.au/F2005L03997/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----34-02",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 34/02",
+    "title": "Child Restraint Anchorages and Child Restraint Anchor fittings",
+    "url": "https://www.legislation.gov.au/F2012L00703/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----34-03",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 34/03",
+    "title": "Child Restraint Anchorages and Child Restraint Anchor fittings",
+    "url": "https://www.legislation.gov.au/F2017L01351/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----35-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 35/00",
+    "title": "Commercial Vehicle Brake Systems",
+    "url": "https://www.legislation.gov.au/F2006L03062/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----35-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 35/01",
+    "title": "Commercial Vehicle Brake Systems",
+    "url": "https://www.legislation.gov.au/F2005L04015/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----35-02",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 35/02",
+    "title": "Commercial Vehicle Brake Systems",
+    "url": "https://www.legislation.gov.au/F2007L02220/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----35-03",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 35/03",
+    "title": "Commercial Vehicle Brake Systems",
+    "url": "https://www.legislation.gov.au/F2009L02535/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----35-04",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 35/04",
+    "title": "Commercial Vehicle Brake Systems",
+    "url": "https://www.legislation.gov.au/F2013L01570/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----35-05",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 35/05",
+    "title": "Commercial Vehicle Brake Systems",
+    "url": "https://www.legislation.gov.au/F2013L01848/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----35-06",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 35/06",
+    "title": "Commercial Vehicle Brake Systems",
+    "url": "https://www.legislation.gov.au/F2018L00664/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----35-07",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 35/07",
+    "title": "Commercial Vehicle Brake Systems",
+    "url": "https://www.legislation.gov.au/F2022L00213/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----38-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 38/00",
+    "title": "Trailer Brake Systems",
+    "url": "https://www.legislation.gov.au/F2006L03061/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----38-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 38/01",
+    "title": "Trailer Brake Systems",
+    "url": "https://www.legislation.gov.au/F2006L03060/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----38-02",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 38/02",
+    "title": "Trailer Brake Systems",
+    "url": "https://www.legislation.gov.au/F2005L04016/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----38-03",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 38/03",
+    "title": "Trailer Brake Systems",
+    "url": "https://www.legislation.gov.au/F2007L02223/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----38-04",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 38/04",
+    "title": "Trailer Brake Systems",
+    "url": "https://www.legislation.gov.au/F2014L00055/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----38-05",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 38/05",
+    "title": "Trailer Brake Systems",
+    "url": "https://www.legislation.gov.au/F2018L00692/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----42-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 42/00",
+    "title": "General Safety Requirements",
+    "url": "https://www.legislation.gov.au/F2006L03251/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----42-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 42/01",
+    "title": "General Safety Requirements",
+    "url": "https://www.legislation.gov.au/F2006L03253/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----42-02",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 42/02",
+    "title": "General Safety Requirements",
+    "url": "https://www.legislation.gov.au/F2006L03057/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----42-03",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 42/03",
+    "title": "General Safety Requirements",
+    "url": "https://www.legislation.gov.au/F2006L03056/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----42-04",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 42/04",
+    "title": "General Safety Requirements",
+    "url": "https://www.legislation.gov.au/F2005L03996/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----42-05",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 42/05",
+    "title": "General Safety Requirements",
+    "url": "https://www.legislation.gov.au/F2018L01514/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----43-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 43/00",
+    "title": "Vehicle Configuration & Dimensions",
+    "url": "https://www.legislation.gov.au/F2006L02743/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----43-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 43/01",
+    "title": "Vehicle Configuration & Dimensions",
+    "url": "https://www.legislation.gov.au/F2006L02692/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----43-02",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 43/02",
+    "title": "Vehicle Configuration & Dimensions",
+    "url": "https://www.legislation.gov.au/F2006L02693/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----43-03",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 43/03",
+    "title": "Vehicle Configuration & Dimensions",
+    "url": "https://www.legislation.gov.au/F2006L02694/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----43-04",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 43/04",
+    "title": "Vehicle Configuration & Dimensions",
+    "url": "https://www.legislation.gov.au/F2006L01430/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----44-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 44/00",
+    "title": "Specific Purpose Vehicle Requirements",
+    "url": "https://www.legislation.gov.au/F2006L02744/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----44-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 44/01",
+    "title": "Specific Purpose Vehicle Requirements",
+    "url": "https://www.legislation.gov.au/F2006L02695/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----44-02",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 44/02",
+    "title": "Specific Purpose Vehicle Requirements",
+    "url": "https://www.legislation.gov.au/F2006L01431/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----45-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 45/00",
+    "title": "Lighting & Light-signalling Devices not covered by ECE Regulations",
+    "url": "https://www.legislation.gov.au/F2006L02802/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----45-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 45/01",
+    "title": "Lighting & Light-signalling Devices not covered by ECE Regulations",
+    "url": "https://www.legislation.gov.au/F2006L01433/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----46-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 46/00",
+    "title": "Headlamps",
+    "url": "https://www.legislation.gov.au/F2006L02294/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----47-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 47/00",
+    "title": "Retroreflectors",
+    "url": "https://www.legislation.gov.au/F2006L01440/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----48-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 48/00",
+    "title": "Devices for Illumination of Rear Registration Plates",
+    "url": "https://www.legislation.gov.au/F2006L01442/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----49-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 49/00",
+    "title": "Front and Rear Position (Side) Lamps, Stop Lamps and End-outline Marker Lamps",
+    "url": "https://www.legislation.gov.au/F2006L02745/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----50-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 50/00",
+    "title": "Front Fog Lamps",
+    "url": "https://www.legislation.gov.au/F2006L02296/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----51-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 51/00",
+    "title": "Filament Lamps",
+    "url": "https://www.legislation.gov.au/F2006L03254/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----52-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 52/00",
+    "title": "Rear Fog Lamps",
+    "url": "https://www.legislation.gov.au/F2006L02304/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----53-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 53/00",
+    "title": "Front and Rear Position Lamps, Stop Lamps, Direction Indicators & Rear Registration Plate Lamps for L-Group Vehicles",
+    "url": "https://www.legislation.gov.au/F2006L02303/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----54-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 54/00",
+    "title": "Headlamps for Mopeds",
+    "url": "https://www.legislation.gov.au/F2006L02729/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----55-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 55/00",
+    "title": "Headlamps for Motor Cycles",
+    "url": "https://www.legislation.gov.au/F2006L02302/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----57-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 57/00",
+    "title": "Special Requirements for L-Group Vehicles",
+    "url": "https://www.legislation.gov.au/F2006L02301/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----58-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 58/00",
+    "title": "Requirements for Omnibuses Designed for Hire and Reward",
+    "url": "https://www.legislation.gov.au/F2006L01450/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----59-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 59/00",
+    "title": "Standards for Omnibus Rollover Strength",
+    "url": "https://www.legislation.gov.au/F2007L04077/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----60-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 60/00",
+    "title": "Centre High Mounted Stop Lamp",
+    "url": "https://www.legislation.gov.au/F2006L02300/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----61-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 61/00",
+    "title": "Vehicle Marking",
+    "url": "https://www.legislation.gov.au/F2006L03055/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----61-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 61/01",
+    "title": "Vehicle Marking",
+    "url": "https://www.legislation.gov.au/F2006L02730/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----61-02",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 61/02",
+    "title": "Vehicle Marking",
+    "url": "https://www.legislation.gov.au/F2005L03994/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----61-03",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 61/03",
+    "title": "Vehicle Marking",
+    "url": "https://www.legislation.gov.au/F2020L01254/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----62-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 62/00",
+    "title": "Mechanical Connections between Vehicles",
+    "url": "https://www.legislation.gov.au/F2006L03054/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----62-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 62/01",
+    "title": "Mechanical Connections between Vehicles",
+    "url": "https://www.legislation.gov.au/F2006L01453/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----62-02",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 62/02",
+    "title": "Mechanical Connections between Vehicles",
+    "url": "https://www.legislation.gov.au/F2007L02226/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----63-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 63/00",
+    "title": "Trailers Designed for Use in Road Trains",
+    "url": "https://www.legislation.gov.au/F2006L02299/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----64-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 64/00",
+    "title": "Heavy Goods Vehicles Designed for Use in Road Trains & B-Doubles",
+    "url": "https://www.legislation.gov.au/F2006L02298/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----65-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 65/00",
+    "title": "Maximum Road Speed Limiting for Heavy Goods Vehicles and Heavy Omnibuses",
+    "url": "https://www.legislation.gov.au/F2006L02297/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----66-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 66/00",
+    "title": "Seat Strength, Seat Anchorage Strength and Padding in Omnibuses",
+    "url": "https://www.legislation.gov.au/F2006L02312/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----67-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 67/00",
+    "title": "Installation of Lighting and Light-Signalling Devices on Three-Wheeled Vehicles",
+    "url": "https://www.legislation.gov.au/F2006L02310/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----68-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 68/00",
+    "title": "Occupant Protection in Buses",
+    "url": "https://www.legislation.gov.au/F2006L01454/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----68-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 68/01",
+    "title": "Occupant Protection in Buses",
+    "url": "https://www.legislation.gov.au/F2024L01742/asmade/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----69-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 69/00",
+    "title": "Full Frontal Impact Occupant Protection",
+    "url": "https://www.legislation.gov.au/F2006L01455/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----72-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 72/00",
+    "title": "Dynamic Side Impact Occupant Protection",
+    "url": "https://www.legislation.gov.au/F2005L03992/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----72-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 72/01",
+    "title": "Dynamic Side Impact Occupant Protection",
+    "url": "https://www.legislation.gov.au/F2025L00028/asmade/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----73-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 73/00",
+    "title": "Offset Frontal Impact Occupant Protection",
+    "url": "https://www.legislation.gov.au/F2005L03990/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----74-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 74/00",
+    "title": "Side Marker Lamps",
+    "url": "https://www.legislation.gov.au/F2006L02308/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----75-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 75/00",
+    "title": "Headlamp Cleaners",
+    "url": "https://www.legislation.gov.au/F2006L02307/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----76-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 76/00",
+    "title": "Daytime Running Lamps",
+    "url": "https://www.legislation.gov.au/F2006L02306/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----77-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 77/00",
+    "title": "Gas Discharge Headlamps",
+    "url": "https://www.legislation.gov.au/F2006L02305/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----78-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 78/00",
+    "title": "Gas Discharge Light Sources",
+    "url": "https://www.legislation.gov.au/F2006L02732/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----79-00",
+    "country": "澳大利亚",
+    "topic": "排放与噪声",
+    "code": "ADR 79/00",
+    "title": "Emission Control for Light Vehicles",
+    "url": "https://www.legislation.gov.au/F2005L04079/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----79-01",
+    "country": "澳大利亚",
+    "topic": "排放与噪声",
+    "code": "ADR 79/01",
+    "title": "Emission Control for Light Vehicles",
+    "url": "https://www.legislation.gov.au/F2005L04080/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----79-02",
+    "country": "澳大利亚",
+    "topic": "排放与噪声",
+    "code": "ADR 79/02",
+    "title": "Emission Control for Light Vehicles",
+    "url": "https://www.legislation.gov.au/F2005L04081/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----79-03",
+    "country": "澳大利亚",
+    "topic": "排放与噪声",
+    "code": "ADR 79/03",
+    "title": "Emission Control for Light Vehicles",
+    "url": "https://www.legislation.gov.au/F2011L02015/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----79-04",
+    "country": "澳大利亚",
+    "topic": "排放与噪声",
+    "code": "ADR 79/04",
+    "title": "Emission Control for Light Vehicles",
+    "url": "https://www.legislation.gov.au/F2011L02016/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----79-05",
+    "country": "澳大利亚",
+    "topic": "排放与噪声",
+    "code": "ADR 79/05",
+    "title": "Emission Control for Light Vehicles",
+    "url": "https://www.legislation.gov.au/F2024L00443/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----80-00",
+    "country": "澳大利亚",
+    "topic": "排放与噪声",
+    "code": "ADR 80/00",
+    "title": "Emission Control for Heavy Vehicles",
+    "url": "https://www.legislation.gov.au/F2005L03375/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----80-01",
+    "country": "澳大利亚",
+    "topic": "排放与噪声",
+    "code": "ADR 80/01",
+    "title": "Emission Control for Heavy Vehicles",
+    "url": "https://www.legislation.gov.au/F2005L03392/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----80-02",
+    "country": "澳大利亚",
+    "topic": "排放与噪声",
+    "code": "ADR 80/02",
+    "title": "Emission Control for Heavy Vehicles",
+    "url": "https://www.legislation.gov.au/F2006L04051/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----80-03",
+    "country": "澳大利亚",
+    "topic": "排放与噪声",
+    "code": "ADR 80/03",
+    "title": "Emission Control for Heavy Vehicles",
+    "url": "https://www.legislation.gov.au/F2006L04062/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----80-04",
+    "country": "澳大利亚",
+    "topic": "排放与噪声",
+    "code": "ADR 80/04",
+    "title": "Emission Control for Heavy Vehicles",
+    "url": "https://www.legislation.gov.au/F2023L00129/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----81-01",
+    "country": "澳大利亚",
+    "topic": "经济性",
+    "code": "ADR 81/01",
+    "title": "Fuel and Energy Consumption Labelling for Light Vehicles",
+    "url": "https://www.legislation.gov.au/F2005L04084/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----81-02",
+    "country": "澳大利亚",
+    "topic": "经济性",
+    "code": "ADR 81/02",
+    "title": "Fuel and Energy Consumption Labelling for Light Vehicles",
+    "url": "https://www.legislation.gov.au/F2008L00649/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----81-03",
+    "country": "澳大利亚",
+    "topic": "经济性",
+    "code": "ADR 81/03",
+    "title": "Fuel and Energy Consumption Labelling for Light Vehicles",
+    "url": "https://www.legislation.gov.au/F2025L01402/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----82-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 82/00",
+    "title": "Engine Immobilisers",
+    "url": "https://www.legislation.gov.au/F2006L02665/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----83-00",
+    "country": "澳大利亚",
+    "topic": "排放与噪声",
+    "code": "ADR 83/00",
+    "title": "External Noise",
+    "url": "https://www.legislation.gov.au/F2005L03523/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----84-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 84/00",
+    "title": "Front Underrun Impact Protection",
+    "url": "https://www.legislation.gov.au/F2009L03609/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----85-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 85/00",
+    "title": "Pole Side Impact Performance",
+    "url": "https://www.legislation.gov.au/F2015L02109/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----86-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 86/00",
+    "title": "Parking Lamps",
+    "url": "https://www.legislation.gov.au/F2017L01497/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----87-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 87/00",
+    "title": "Cornering Lamps",
+    "url": "https://www.legislation.gov.au/F2017L01484/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----88-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 88/00",
+    "title": "Electronic Stability Control",
+    "url": "https://www.legislation.gov.au/F2017L01229/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----89-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 89/00",
+    "title": "Brake Assist Systems",
+    "url": "https://www.legislation.gov.au/F2017L01221/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----90-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 90/00",
+    "title": "Steering System",
+    "url": "https://www.legislation.gov.au/F2018L01515/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----91-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 91/00",
+    "title": "Rear Underrun Impact Protection",
+    "url": "https://www.legislation.gov.au/F2018L01519/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----92-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 92/00",
+    "title": "External Projections",
+    "url": "https://www.legislation.gov.au/F2018L01520/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----93-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 93/00",
+    "title": "Forward Field of View",
+    "url": "https://www.legislation.gov.au/F2018L01521/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----94-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 94/00",
+    "title": "Audible Warning",
+    "url": "https://www.legislation.gov.au/F2018L01513/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----95-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 95/00",
+    "title": "Installation of Tyres",
+    "url": "https://www.legislation.gov.au/F2018L01516/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----96-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 96/00",
+    "title": "Commercial Vehicle Tyres",
+    "url": "https://www.legislation.gov.au/F2018L01517/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----97-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 97/00",
+    "title": "Advanced Emergency Braking for Omnibuses, and Medium and Heavy Goods Vehicles",
+    "url": "https://www.legislation.gov.au/F2022L00211/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----98-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 98/00",
+    "title": "Advanced Emergency Braking for Passenger Vehicles and Light Goods Vehicles",
+    "url": "https://www.legislation.gov.au/F2021L01518/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----98-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 98/01",
+    "title": "Advanced Emergency Braking for Passenger Vehicles and Light Goods Vehicles",
+    "url": "https://www.legislation.gov.au/F2021L01519/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----98-02",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 98/02",
+    "title": "Advanced Emergency Braking for Passenger Vehicles and Light Goods Vehicles",
+    "url": "https://www.legislation.gov.au/F2026L00284/asmade/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----99-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 99/00",
+    "title": "Lane Departure Warning Systems",
+    "url": "https://www.legislation.gov.au/F2023L01320/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----99-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 99/01",
+    "title": "Lane Departure Warning Systems",
+    "url": "https://www.legislation.gov.au/F2024L00161/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----105-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 105/00",
+    "title": "Blind Spot Information Systems",
+    "url": "https://www.legislation.gov.au/F2023L01321/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----106-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 106/00",
+    "title": "Side Underrun Protection",
+    "url": "https://www.legislation.gov.au/F2023L01317/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----107-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 107/00",
+    "title": "Emergency Lane Keeping Systems for Passenger Vehicles and Light Goods Vehicles",
+    "url": "https://www.legislation.gov.au/F2026L00278/asmade/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----108-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 108/00",
+    "title": "Reversing Technologies",
+    "url": "https://www.legislation.gov.au/F2023L01006/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----109-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 109/00",
+    "title": "Electric Power Train Safety Requirements",
+    "url": "https://www.legislation.gov.au/F2023L01529/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----109-01",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 109/01",
+    "title": "Electric Power Train Safety Requirements",
+    "url": "https://www.legislation.gov.au/F2023L01526/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----110-00",
+    "country": "澳大利亚",
+    "topic": "经济性",
+    "code": "ADR 110/00",
+    "title": "Hydrogen-Fuelled Vehicles Safety Related Performance",
+    "url": "https://www.legislation.gov.au/F2023L01530/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----111-00",
+    "country": "澳大利亚",
+    "topic": "排放与噪声",
+    "code": "ADR 111/00",
+    "title": "Advanced Emission Control for Light Vehicles",
+    "url": "https://www.legislation.gov.au/F2024L00446/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----112-00",
+    "country": "澳大利亚",
+    "topic": "排放与噪声",
+    "code": "ADR 112/00",
+    "title": "Control of Real Driving Emissions for Light Vehicles",
+    "url": "https://www.legislation.gov.au/F2024L00447/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----113-00",
+    "country": "澳大利亚",
+    "topic": "车辆安全与认证",
+    "code": "ADR 113/00",
+    "title": "Acoustic Vehicle Alerting Systems for Quiet Road Transport Vehicles",
+    "url": "https://www.legislation.gov.au/F2024L00089/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  },
+  {
+    "id": "au-----114-00",
+    "country": "澳大利亚",
+    "topic": "排放与噪声",
+    "code": "ADR 114/00",
+    "title": "Carbon Dioxide Emissions Measurement",
+    "url": "https://www.legislation.gov.au/F2026L00512/latest/text",
+    "source": "澳大利亚联邦法规登记册 · ADR",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方完整法规页面；适用车型与生效日期以正文为准。",
+    "catalogSource": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition"
+  }
+]
