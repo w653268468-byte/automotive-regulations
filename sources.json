@@ -1,0 +1,18 @@
+[
+  {"country":"中国","name":"国家标准全文公开系统","domain":"openstd.samr.gov.cn"},
+  {"country":"中国","name":"国务院政策文件库","domain":"gov.cn"},
+  {"country":"欧盟","name":"EUR-Lex","domain":"eur-lex.europa.eu"},
+  {"country":"美国","name":"eCFR","domain":"ecfr.gov"},
+  {"country":"日本","name":"国土交通省","domain":"mlit.go.jp"},
+  {"country":"越南","name":"国家法律法规数据库","domain":"vbpl.vn"},
+  {"country":"沙特阿拉伯","name":"SASO","domain":"saso.gov.sa"},
+  {"country":"阿联酋","name":"联邦法规平台","domain":"uaelegislation.gov.ae"},
+  {"country":"澳大利亚","name":"联邦立法登记册","domain":"legislation.gov.au"},
+  {"country":"巴西","name":"Inmetro","domain":"gov.br"},
+  {"country":"英国","name":"UK Legislation","domain":"legislation.gov.uk"},
+  {"country":"加拿大","name":"Justice Laws","domain":"laws-lois.justice.gc.ca"},
+  {"country":"韩国","name":"国家法令信息中心","domain":"law.go.kr"},
+  {"country":"印度","name":"India Code","domain":"indiacode.nic.in"},
+  {"country":"联合国法规","name":"UNECE","domain":"unece.org"}
+]
+
