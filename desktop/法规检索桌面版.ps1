@@ -5,7 +5,9 @@ $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 $configPath = Join-Path $root 'cloud-config.json'
 $config = Get-Content -LiteralPath $configPath -Raw -Encoding UTF8 | ConvertFrom-Json
 function Get-CloudCatalog($url) {
-  $response = Invoke-RestMethod -Uri $url -TimeoutSec 20 -Headers @{'User-Agent'='AutomotiveRegulationsDesktop'}
+  $separator = if ($url.Contains('?')) {'&'} else {'?'}
+  $requestUrl = $url + $separator + 'v=' + [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
+  $response = Invoke-RestMethod -Uri $requestUrl -TimeoutSec 20 -Headers @{'User-Agent'='AutomotiveRegulationsDesktop';'Cache-Control'='no-cache'}
   if ($response.content -and $response.encoding -eq 'base64') {
     $json = [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($response.content -replace '\s','')))
     return @(ConvertFrom-Json -InputObject $json)
