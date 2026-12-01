@@ -81,11 +81,11 @@ $status.SetBounds(20,575,1060,27);$status.Anchor='Bottom,Left,Right';$form.Contr
 $read = New-Object System.Windows.Forms.Button
 $read.Text='阅读';$read.SetBounds(20,615,110,35);$read.Anchor='Bottom,Left';$form.Controls.Add($read)
 $download = New-Object System.Windows.Forms.Button
-$download.Text='下载 PDF';$download.SetBounds(145,615,130,35);$download.Anchor='Bottom,Left';$form.Controls.Add($download)
+$download.Text='下载/导出';$download.SetBounds(145,615,130,35);$download.Anchor='Bottom,Left';$form.Controls.Add($download)
 $openDir = New-Object System.Windows.Forms.Button
 $openDir.Text='刷新云端目录';$openDir.SetBounds(290,615,150,35);$openDir.Anchor='Bottom,Left';$form.Controls.Add($openDir)
 $source = New-Object System.Windows.Forms.Button
-$source.Text='原文备用';$source.SetBounds(455,615,120,35);$source.Anchor='Bottom,Left';$form.Controls.Add($source)
+$source.Text='官方链接';$source.SetBounds(455,615,120,35);$source.Anchor='Bottom,Left';$form.Controls.Add($source)
 foreach($button in @($read,$download,$openDir,$source,$online)){
   $button.FlatStyle='Flat'
   $button.FlatAppearance.BorderSize=1
@@ -118,10 +118,121 @@ function Refresh-Grid {
 }
 function Selected-Item {if($grid.SelectedRows.Count -eq 0){return $null};return $grid.SelectedRows[0].Tag}
 function Open-Url($url){[System.Diagnostics.Process]::Start([System.Diagnostics.ProcessStartInfo]@{FileName=$url;UseShellExecute=$true})|Out-Null}
+function Get-EcfrText($url) {
+  $response=Invoke-WebRequest -Uri $url -UseBasicParsing -TimeoutSec 45 -Headers @{'User-Agent'='AutomotiveRegulationsDesktop';'Accept-Encoding'='gzip'}
+  $response.RawContentStream.Position=0
+  $buffer=New-Object IO.MemoryStream
+  try{$response.RawContentStream.CopyTo($buffer);$xml=[Text.Encoding]::UTF8.GetString($buffer.ToArray())}
+  finally{$buffer.Dispose()}
+  $xml=[Text.RegularExpressions.Regex]::Replace($xml,'<\s*(HEAD|P|ROW|TR|NOTE|SOURCE|AUTH)\b[^>]*>',"`r`n",[Text.RegularExpressions.RegexOptions]::IgnoreCase)
+  $xml=[Text.RegularExpressions.Regex]::Replace($xml,'</\s*(HEAD|P|ROW|TR|NOTE|SOURCE|AUTH)\s*>',"`r`n",[Text.RegularExpressions.RegexOptions]::IgnoreCase)
+  $xml=[Text.RegularExpressions.Regex]::Replace($xml,'<\s*(ENT|TD|TH)\b[^>]*>','  ',[Text.RegularExpressions.RegexOptions]::IgnoreCase)
+  $xml=[Text.RegularExpressions.Regex]::Replace($xml,'<[^>]+>','')
+  $xml=[System.Net.WebUtility]::HtmlDecode($xml)
+  return [Text.RegularExpressions.Regex]::Replace($xml,'(\r?\n\s*){3,}',"`r`n`r`n").Trim()
+}
+function Ensure-ReaderSdk {
+  if($script:readerSdkLoaded){return}
+  $sdk=Join-Path $env:LOCALAPPDATA 'AutomotiveRegulations\reader-sdk-1.0.4370.26'
+  $required=@('Microsoft.Web.WebView2.Core.dll','Microsoft.Web.WebView2.WinForms.dll','WebView2Loader.dll')
+  if(@($required|Where-Object {-not (Test-Path -LiteralPath (Join-Path $sdk $_))}).Count -gt 0){
+    [void](New-Item -ItemType Directory -Path $sdk -Force)
+    $package=Join-Path $env:TEMP 'automotive-webview2-1.0.4370.26.nupkg'
+    try {
+      & curl.exe -L --fail --silent --show-error --max-time 120 -o $package 'https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.4370.26/microsoft.web.webview2.1.0.4370.26.nupkg'
+      if($LASTEXITCODE -ne 0){throw 'WebView2 组件下载失败。'}
+      $expected='1C0DACAC84B70109B3FD42F90C53A0BA942ABC3A87590D7A4E0CCD86E4A06CF4'
+      if((Get-FileHash -LiteralPath $package -Algorithm SHA256).Hash -ne $expected){throw 'WebView2 组件校验失败。'}
+      Add-Type -AssemblyName System.IO.Compression.FileSystem
+      $zip=[IO.Compression.ZipFile]::OpenRead($package)
+      try {
+        $paths=@{
+          'lib/net462/Microsoft.Web.WebView2.Core.dll'='Microsoft.Web.WebView2.Core.dll'
+          'lib/net462/Microsoft.Web.WebView2.WinForms.dll'='Microsoft.Web.WebView2.WinForms.dll'
+          'runtimes/win-x64/native/WebView2Loader.dll'='WebView2Loader.dll'
+        }
+        foreach($entry in $zip.Entries){
+          if(-not $paths.ContainsKey($entry.FullName)){continue}
+          $inputStream=$entry.Open();$outputStream=[IO.File]::Create((Join-Path $sdk $paths[$entry.FullName]))
+          try{$inputStream.CopyTo($outputStream)}finally{$outputStream.Dispose();$inputStream.Dispose()}
+        }
+      } finally {$zip.Dispose()}
+    } finally {Remove-Item -LiteralPath $package -ErrorAction SilentlyContinue}
+  }
+  foreach($name in $required){if(-not (Test-Path -LiteralPath (Join-Path $sdk $name))){throw "缺少阅读器组件：$name"}}
+  Add-Type -Path (Join-Path $sdk 'Microsoft.Web.WebView2.Core.dll')
+  Add-Type -Path (Join-Path $sdk 'Microsoft.Web.WebView2.WinForms.dll')
+  [Microsoft.Web.WebView2.Core.CoreWebView2Environment]::SetLoaderDllFolderPath($sdk)
+  $script:readerSdkLoaded=$true
+}
+function Show-Reader($item) {
+  $reader=New-Object System.Windows.Forms.Form
+  $reader.Text="$($item.code) · $($item.title)"
+  $reader.Size=New-Object System.Drawing.Size(1100,780)
+  $reader.MinimumSize=New-Object System.Drawing.Size(700,500)
+  $reader.StartPosition='CenterParent'
+  $reader.Font=New-Object System.Drawing.Font('Microsoft YaHei UI',10)
+  $header=New-Object System.Windows.Forms.Label
+  $header.Text="$($item.code)  ·  $($item.source)  ·  在线原文"
+  $header.Dock='Top';$header.Height=36;$header.Padding=New-Object System.Windows.Forms.Padding(12,7,0,0)
+  $reader.Controls.Add($header)
+  if($item.apiTextUrl){
+    $viewer=New-Object System.Windows.Forms.RichTextBox
+    $viewer.Dock='Fill';$viewer.ReadOnly=$true;$viewer.BorderStyle='None'
+    $viewer.Font=New-Object System.Drawing.Font('Microsoft YaHei UI',11)
+    $viewer.BackColor=[System.Drawing.Color]::White
+    $viewer.Text='正在获取官方原文…'
+    $reader.Controls.Add($viewer);$header.BringToFront()
+    $reader.Add_Shown({
+      try{$viewer.Text=Get-EcfrText $item.apiTextUrl}
+      catch{$viewer.Text='官方原文暂时无法读取：'+$_.Exception.Message}
+    })
+  } else {
+    try {Ensure-ReaderSdk}
+    catch {[System.Windows.Forms.MessageBox]::Show('内嵌阅读器初始化失败：'+$_.Exception.Message,'阅读')|Out-Null;return}
+    $viewer=New-Object Microsoft.Web.WebView2.WinForms.WebView2
+    $viewer.Dock='Fill';$reader.Controls.Add($viewer);$header.BringToFront()
+    $viewer.Add_NavigationCompleted({if(-not $_.IsSuccess){$header.Text='官方页面加载失败；请检查网络或使用“官方链接”。'}})
+    $script:readerView=$viewer;$script:readerForm=$reader;$script:readerTarget=[string]$item.url
+    $script:readerEnvironmentTask=$null;$script:readerInitTask=$null
+    $reader.Add_Shown({
+      $userData=Join-Path $env:LOCALAPPDATA 'AutomotiveRegulations\WebView2'
+      $script:readerEnvironmentTask=[Microsoft.Web.WebView2.Core.CoreWebView2Environment]::CreateAsync($null,$userData,$null)
+    })
+    $timer=New-Object System.Windows.Forms.Timer;$timer.Interval=250
+    $timer.Add_Tick({
+      if($script:readerEnvironmentTask -and $script:readerEnvironmentTask.IsCompleted -and -not $script:readerInitTask){
+        if($script:readerEnvironmentTask.IsFaulted){$timer.Stop();[System.Windows.Forms.MessageBox]::Show($script:readerEnvironmentTask.Exception.InnerException.Message,'内嵌阅读器')|Out-Null;$script:readerForm.Close();return}
+        $script:readerInitTask=$script:readerView.EnsureCoreWebView2Async($script:readerEnvironmentTask.Result)
+      }
+      if($script:readerInitTask -and $script:readerInitTask.IsCompleted){
+        $timer.Stop()
+        if($script:readerInitTask.IsFaulted){[System.Windows.Forms.MessageBox]::Show($script:readerInitTask.Exception.InnerException.Message,'内嵌阅读器')|Out-Null;$script:readerForm.Close();return}
+        $script:readerView.Source=[Uri]$script:readerTarget
+      }
+    })
+    $timer.Start()
+  }
+  [void]$reader.ShowDialog($form)
+  if($timer){$timer.Dispose()}
+  $reader.Dispose()
+}
 function Save-Pdf($item) {
+  if($item.apiTextUrl){
+    $dialog=New-Object System.Windows.Forms.SaveFileDialog
+    $dialog.Filter='文本文件 (*.txt)|*.txt';$dialog.FileName=(($item.code -replace '[\\/:*?"<>|]','_').Trim())+'.txt'
+    if($dialog.ShowDialog($form) -ne [System.Windows.Forms.DialogResult]::OK){return}
+    $form.UseWaitCursor=$true
+    try{
+      [IO.File]::WriteAllText($dialog.FileName,(Get-EcfrText $item.apiTextUrl),[Text.UTF8Encoding]::new($true))
+      $status.Text='已导出：'+$dialog.FileName
+    }catch{[System.Windows.Forms.MessageBox]::Show('导出失败：'+$_.Exception.Message,'下载/导出')|Out-Null}
+    finally{$form.UseWaitCursor=$false}
+    return
+  }
   if($item.kind -ne 'pdf') {
-    [System.Windows.Forms.MessageBox]::Show('该条目是官方网页，请在网页中使用站点提供的下载入口。','下载 PDF')|Out-Null
-    Open-Url $item.url
+    [System.Windows.Forms.MessageBox]::Show('该条目没有直接 PDF 地址，请在内置阅读窗口使用官方提供的下载入口。','下载/导出')|Out-Null
+    Show-Reader $item
     return
   }
   $name=($item.code -replace '[\\/:*?"<>|]','_').Trim()
@@ -177,10 +288,10 @@ function Search-Official {
 }
 $search.Add_TextChanged({$searchTimer.Stop();$searchTimer.Start()});$country.Add_SelectedIndexChanged({$searchTimer.Stop();Refresh-Grid});$vehicle.Add_SelectedIndexChanged({$searchTimer.Stop();Refresh-Grid});$topic.Add_SelectedIndexChanged({$searchTimer.Stop();Refresh-Grid})
 $search.Add_KeyDown({if($_.KeyCode -eq [System.Windows.Forms.Keys]::Enter){$searchTimer.Stop();Refresh-Grid;$_.SuppressKeyPress=$true}})
-$grid.Add_CellDoubleClick({if($_.RowIndex -ge 0){$item=$grid.Rows[$_.RowIndex].Tag;if($item){Open-Url $item.url}}})
-$read.Add_Click({$item=Selected-Item;if($item){Open-Url $item.url}})
+$grid.Add_CellDoubleClick({if($_.RowIndex -ge 0){$item=$grid.Rows[$_.RowIndex].Tag;if($item){Show-Reader $item}}})
+$read.Add_Click({$item=Selected-Item;if($item){Show-Reader $item}})
 $download.Add_Click({$item=Selected-Item;if($item){Save-Pdf $item}})
-$source.Add_Click({$item=Selected-Item;if($item){if($item.apiTextUrl){Open-Url $item.apiTextUrl}else{Open-Url $item.url}}})
+$source.Add_Click({$item=Selected-Item;if($item){Open-Url $item.url}})
 $online.Add_Click({Search-Official})
 $openDir.Add_Click({if($config.catalogUrl){try{$script:items=@(Get-CloudCatalog $config.catalogUrl);$script:sources=@(Get-CloudCatalog $config.sourcesUrl);foreach($name in @((@($script:items|ForEach-Object country)+@($script:sources|ForEach-Object country))|Sort-Object -Unique)){if(-not $country.Items.Contains($name)){[void]$country.Items.Add($name)}};foreach($name in @($script:items|ForEach-Object topic|Sort-Object -Unique)){if(-not $topic.Items.Contains($name)){[void]$topic.Items.Add($name)}};Refresh-Grid}catch{[System.Windows.Forms.MessageBox]::Show($_.Exception.Message,'刷新失败')|Out-Null}}else{[System.Windows.Forms.MessageBox]::Show('尚未配置 GitHub 云端目录。','提示')|Out-Null}})
 Refresh-Grid
