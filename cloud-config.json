@@ -4,6 +4,7 @@
   "catalogUrls": [
     "https://raw.githubusercontent.com/w653268468-byte/automotive-regulations/main/catalog-russia-southafrica-fulltext.json",
     "https://raw.githubusercontent.com/w653268468-byte/automotive-regulations/main/catalog-eu-cellar.json",
+    "https://raw.githubusercontent.com/w653268468-byte/automotive-regulations/main/catalog-eu-eurovoc.json",
     "https://raw.githubusercontent.com/w653268468-byte/automotive-regulations/main/catalog.json",
     "https://raw.githubusercontent.com/w653268468-byte/automotive-regulations/main/catalog-brazil-1.json",
     "https://raw.githubusercontent.com/w653268468-byte/automotive-regulations/main/catalog-brazil-2.json",
@@ -20,3 +21,4 @@
     "https://raw.githubusercontent.com/w653268468-byte/automotive-regulations/main/catalog-spain-boe.json"
   ]
 }
+
