@@ -18,16 +18,19 @@ jobs:
           node-version: '24'
       - name: Refresh official public indexes
         run: |
-          node sync_fmcsa.mjs
-          node sync_ecfr_extended.mjs
-          node sync_federal_register.mjs
-          node sync_brazil_contran.mjs
-          node sync_australia_adr.mjs
-          node sync_saudi_technical.mjs
-          node sync_japan_elaws.mjs
-          node sync_canada_laws.mjs
-          node sync_spain_boe.mjs
+          failed=0
+          for script in \
+            sync_ecfr.mjs sync_epa.mjs sync_fmcsa.mjs sync_ecfr_extended.mjs \
+            sync_federal_register.mjs sync_brazil_contran.mjs \
+            sync_australia_adr.mjs sync_saudi_technical.mjs \
+            sync_japan_elaws.mjs sync_canada_laws.mjs sync_spain_boe.mjs; do
+            if ! node "$script"; then
+              echo "::warning::$script failed; continuing with other sources"
+              failed=1
+            fi
+          done
           node build_cloud_config.mjs
+          echo "sync_failed=$failed" >> "$GITHUB_ENV"
       - name: Commit changed indexes
         run: |
           git config user.name "github-actions[bot]"
@@ -37,3 +40,6 @@ jobs:
             git commit -m "Refresh official public regulation indexes"
             git push
           fi
+      - name: Report failed sources
+        if: env.sync_failed == '1'
+        run: exit 1
