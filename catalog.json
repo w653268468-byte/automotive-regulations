@@ -543,6 +543,75 @@
       "商用车",
       "摩托车"
     ]
+  },
+  {
+    "id": "au-114",
+    "country": "澳大利亚",
+    "topic": "经济性",
+    "code": "ADR 114/00",
+    "title": "二氧化碳排放测量标准",
+    "url": "https://www.legislation.gov.au/F2026L00512/asmade/2026-05-11/text/original/pdf",
+    "source": "Federal Register of Legislation",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "au-31",
+    "country": "澳大利亚",
+    "topic": "安全",
+    "code": "ADR 31/04",
+    "title": "乘用车制动系统",
+    "url": "https://www.legislation.gov.au/F2017L01214/2021-11-30/2021-11-30/text/original/pdf",
+    "source": "Federal Register of Legislation",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车"
+    ]
+  },
+  {
+    "id": "br-993",
+    "country": "巴西",
+    "topic": "安全",
+    "code": "CONTRAN 993/2023",
+    "title": "在用车辆安全设备要求",
+    "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9932023.pdf",
+    "source": "CONTRAN",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ]
+  },
+  {
+    "id": "br-169",
+    "country": "巴西",
+    "topic": "经济性",
+    "code": "Inmetro 169/2023",
+    "title": "轻型乘用和商用车辆符合性评估与能效标签要求",
+    "url": "https://www.in.gov.br/en/web/dou/-/portaria-n-169-de-3-de-maio-de-2023-485619287",
+    "source": "Diário Oficial da União",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ]
+  },
+  {
+    "id": "br-509",
+    "country": "巴西",
+    "topic": "安全",
+    "code": "CONTRAN 509/2014",
+    "title": "摩托车 ABS 或组合制动系统要求",
+    "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao5092014.pdf",
+    "source": "CONTRAN",
+    "kind": "pdf",
+    "vehicles": [
+      "摩托车"
+    ]
   }
 ]
 
