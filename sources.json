@@ -158,6 +158,11 @@
     "country": "国际标准",
     "name": "ISO/TC 22 道路车辆标准目录",
     "domain": "iso.org"
+  },
+  {
+    "country": "中国",
+    "name": "国家标准旧索引（转新平台）",
+    "domain": "openstd.samr.gov.cn"
   }
 ]
 
