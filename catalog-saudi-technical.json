@@ -1,0 +1,50 @@
+[
+  {
+    "id": "sa-saso-technical-regulation-autonomous-vehicles",
+    "country": "沙特阿拉伯",
+    "topic": "车辆技术法规",
+    "code": "SASO Technical-Regulation-Autonomous-Vehicles",
+    "title": "Technical Regulation for Autonomous Vehicles",
+    "url": "https://www.saso.gov.sa/en/Laws-And-Regulations/Technical_regulations/Documents/Technical-Regulation-Autonomous-Vehicles.pdf",
+    "source": "SASO · 官方技术法规 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开 PDF；修订及适用日期以 SASO 公告为准。",
+    "catalogSource": "https://saso.gov.sa/en/Laws-And-Regulations/technical_regulations/Pages/default.aspx"
+  },
+  {
+    "id": "sa-saso-technical-regulations-for-tanks-part3-dry-gas-transport-tanks",
+    "country": "沙特阿拉伯",
+    "topic": "车辆技术法规",
+    "code": "SASO Technical-Regulations-for-Tanks-Part3-Dry-Gas-Transport-Tanks",
+    "title": "Technical Regulations for Tanks - Part 3: Dry Gas Transport Tanks",
+    "url": "https://www.saso.gov.sa/ar/Laws-And-Regulations/Technical_regulations/Documents/Technical-Regulations-for-Tanks-Part3-Dry-Gas-Transport-Tanks.pdf",
+    "source": "SASO · 官方技术法规 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开 PDF；修订及适用日期以 SASO 公告为准。",
+    "catalogSource": "https://saso.gov.sa/en/Laws-And-Regulations/technical_regulations/Pages/default.aspx"
+  },
+  {
+    "id": "sa-saso-tr-special-use-vehicle-equipment-and-accessories",
+    "country": "沙特阿拉伯",
+    "topic": "车辆技术法规",
+    "code": "SASO TR-Special-Use-Vehicle-Equipment-and-Accessories",
+    "title": "Technical Regulation for Special-Use Vehicle Equipment and Accessories",
+    "url": "https://www.saso.gov.sa/ar/Laws-And-Regulations/Technical_regulations/Documents/TR-Special-Use-Vehicle-Equipment-and-Accessories.pdf",
+    "source": "SASO · 官方技术法规 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开 PDF；修订及适用日期以 SASO 公告为准。",
+    "catalogSource": "https://saso.gov.sa/en/Laws-And-Regulations/technical_regulations/Pages/default.aspx"
+  }
+]
