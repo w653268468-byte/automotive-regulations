@@ -165,18 +165,17 @@
     ]
   },
   {
-    "id": "vn-portal",
-    "title": "越南国家法律法规数据库",
-    "kind": "page",
+    "id": "vn-qcvn09",
+    "title": "汽车技术安全与环境保护国家技术规范",
+    "kind": "pdf",
     "country": "越南",
-    "url": "https://vbpl.vn/",
+    "url": "https://vbpl.vn/FileData/TW/Lists/vbpq/Attachments/174163/VanBanGoc_THo%CC%82ng%20tu%CC%9B%20so%CC%82%CC%81%2048.2024.TT-BGTVT.pdf",
     "source": "越南国家法律法规数据库",
-    "topic": "经济性",
-    "code": "法规检索入口",
+    "topic": "安全",
+    "code": "QCVN 09:2024/BGTVT",
     "vehicles": [
       "乘用车",
-      "商用车",
-      "摩托车"
+      "商用车"
     ]
   },
   {
