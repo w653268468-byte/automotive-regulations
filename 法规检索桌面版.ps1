@@ -158,8 +158,9 @@ function Get-EcfrText($url) {
   $buffer=New-Object IO.MemoryStream
   try{$response.RawContentStream.CopyTo($buffer);$xml=[Text.Encoding]::UTF8.GetString($buffer.ToArray())}
   finally{$buffer.Dispose()}
-  $xml=[Text.RegularExpressions.Regex]::Replace($xml,'<\s*(HEAD|P|ROW|TR|NOTE|SOURCE|AUTH)\b[^>]*>',"`r`n",[Text.RegularExpressions.RegexOptions]::IgnoreCase)
-  $xml=[Text.RegularExpressions.Regex]::Replace($xml,'</\s*(HEAD|P|ROW|TR|NOTE|SOURCE|AUTH)\s*>',"`r`n",[Text.RegularExpressions.RegexOptions]::IgnoreCase)
+  $blocks='HEAD|P|ROW|TR|NOTE|SOURCE|AUTH|LawTitle|LawName|ArticleTitle|ArticleCaption|ParagraphNum|ParagraphSentence|ItemTitle|ItemSentence|ChapterTitle|SectionTitle|SupplementaryProvisionLabel'
+  $xml=[Text.RegularExpressions.Regex]::Replace($xml,'<\s*('+ $blocks +')\b[^>]*>',"`r`n",[Text.RegularExpressions.RegexOptions]::IgnoreCase)
+  $xml=[Text.RegularExpressions.Regex]::Replace($xml,'</\s*('+ $blocks +')\s*>',"`r`n",[Text.RegularExpressions.RegexOptions]::IgnoreCase)
   $xml=[Text.RegularExpressions.Regex]::Replace($xml,'<\s*(ENT|TD|TH)\b[^>]*>','  ',[Text.RegularExpressions.RegexOptions]::IgnoreCase)
   $xml=[Text.RegularExpressions.Regex]::Replace($xml,'<[^>]+>','')
   $xml=[System.Net.WebUtility]::HtmlDecode($xml)
