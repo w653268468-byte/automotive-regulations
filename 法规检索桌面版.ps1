@@ -131,13 +131,18 @@ $searchTimer=New-Object System.Windows.Forms.Timer
 $searchTimer.Interval=250
 $searchTimer.Add_Tick({$searchTimer.Stop();Refresh-Grid})
 
+function Is-ReadableEntry($item) {
+  if($item.kind -eq 'catalog' -or $item.url -match '/search/|[?&]q='){return $false}
+  $indexOnly='unece\.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-|gov\.br/inmetro/.*/tabelas-de-eficiencia-|openstd\.samr\.gov\.cn/bzgk/std/(newGbInfo|std_list|nd\?)|mlit\.go\.jp/jidosha/jidosha_(fr10|fr7|tk10)_'
+  return ([string]$item.url -notmatch $indexOnly)
+}
 function Refresh-Grid {
   $grid.Rows.Clear()
   $query=$search.Text.Trim().ToLowerInvariant()
   $exactCodeMatch=$false
   if($query){foreach($candidate in $items){if([string]$candidate.code -and $candidate.code.ToLowerInvariant() -eq $query){$exactCodeMatch=$true;break}}}
   foreach($item in $items){
-    if($item.kind -eq 'catalog' -or $item.url -match '/search/|[?&]q='){continue}
+    if(-not (Is-ReadableEntry $item)){continue}
     if($country.SelectedIndex -gt 0 -and $item.country -ne $country.SelectedItem -and -not ($country.SelectedItem -in $euMembers -and $item.country -eq '欧盟')){continue}
     if($vehicle.SelectedIndex -gt 0 -and $vehicle.SelectedItem -notin @($item.vehicles)){continue}
     if($topic.SelectedIndex -gt 0 -and $item.topic -ne $topic.SelectedItem){continue}
@@ -148,7 +153,7 @@ function Refresh-Grid {
     $index=$grid.Rows.Add($item.country,($item.vehicles -join '、'),$item.topic,$item.code,$item.title,$item.source,$flag)
     $grid.Rows[$index].Tag=$item
   }
-  $available=@($items|Where-Object {$_.kind -ne 'catalog' -and $_.url -notmatch '/search/|[?&]q='}).Count
+  $available=@($items|Where-Object {Is-ReadableEntry $_}).Count
   $warning=if($script:catalogErrors.Count){' · 部分云端分片加载失败，请刷新'}else{''}
   $status.Text="匹配 $($grid.Rows.Count) / 可阅读 $available 条 · 双击阅读$warning"
 }
