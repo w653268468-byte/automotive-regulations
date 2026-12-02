@@ -1,4 +1,4 @@
-﻿{
+{
   "sourcesUrl": "https://raw.githubusercontent.com/w653268468-byte/automotive-regulations/main/sources.json",
   "catalogUrl": "https://raw.githubusercontent.com/w653268468-byte/automotive-regulations/main/catalog.json",
   "catalogUrls": [
@@ -10,6 +10,7 @@
     "https://raw.githubusercontent.com/w653268468-byte/automotive-regulations/main/catalog-india-ais.json",
     "https://raw.githubusercontent.com/w653268468-byte/automotive-regulations/main/catalog-germany-laws.json",
     "https://raw.githubusercontent.com/w653268468-byte/automotive-regulations/main/catalog-us-fuels.json",
+    "https://raw.githubusercontent.com/w653268468-byte/automotive-regulations/main/catalog-us-agency-rules-1.json",
     "https://raw.githubusercontent.com/w653268468-byte/automotive-regulations/main/catalog-eu-cellar.json",
     "https://raw.githubusercontent.com/w653268468-byte/automotive-regulations/main/catalog-eu-eurovoc.json",
     "https://raw.githubusercontent.com/w653268468-byte/automotive-regulations/main/catalog-eu-transport.json",
