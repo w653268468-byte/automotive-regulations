@@ -42,17 +42,24 @@ function Get-AllCatalog {
   $script:catalogErrors=@()
   Add-Type -AssemblyName System.Net.Http
   $client=New-Object System.Net.Http.HttpClient
-  $client.Timeout=[TimeSpan]::FromSeconds(25)
+  $client.Timeout=[TimeSpan]::FromSeconds(18)
   $client.DefaultRequestHeaders.UserAgent.ParseAdd('AutomotiveRegulationsDesktop/1.0')
-  $tasks=@($urls|ForEach-Object {$client.GetStringAsync([string]$_)})
-  try{[void][System.Threading.Tasks.Task]::WaitAll([System.Threading.Tasks.Task[]]$tasks,30000)}catch{}
+  $tasks=New-Object 'System.Collections.Generic.List[System.Threading.Tasks.Task[string]]'
+  for($offset=0;$offset -lt $urls.Count;$offset+=10){
+    $batch=@(for($j=$offset;$j -lt [Math]::Min($offset+10,$urls.Count);$j++){ $client.GetStringAsync([string]$urls[$j]) })
+    foreach($task in $batch){$tasks.Add($task)}
+    try{[void][System.Threading.Tasks.Task]::WaitAll([System.Threading.Tasks.Task[]]$batch,22000)}catch{}
+  }
   for($attempt=1;$attempt -le 2;$attempt++){
     $failedIndexes=@(for($j=0;$j -lt $tasks.Count;$j++){if(-not $tasks[$j].IsCompleted -or $tasks[$j].IsFaulted -or $tasks[$j].IsCanceled){$j}})
     if($failedIndexes.Count -eq 0){break}
     Start-Sleep -Milliseconds (400*$attempt)
-    foreach($j in $failedIndexes){$tasks[$j]=$client.GetStringAsync([string]$urls[$j])}
-    $retryTasks=@($failedIndexes|ForEach-Object {$tasks[$_]})
-    try{[void][System.Threading.Tasks.Task]::WaitAll([System.Threading.Tasks.Task[]]$retryTasks,30000)}catch{}
+    for($offset=0;$offset -lt $failedIndexes.Count;$offset+=10){
+      $batchIndexes=@($failedIndexes | Select-Object -Skip $offset -First 10)
+      foreach($j in $batchIndexes){$tasks[$j]=$client.GetStringAsync([string]$urls[$j])}
+      $batch=@($batchIndexes | ForEach-Object {$tasks[$_]})
+      try{[void][System.Threading.Tasks.Task]::WaitAll([System.Threading.Tasks.Task[]]$batch,22000)}catch{}
+    }
   }
   for($i=0;$i -lt $urls.Count;$i++){
     $url=$urls[$i]
@@ -129,10 +136,15 @@ $search.SetBounds(24,36,410,33);$search.BorderStyle='FixedSingle'
 $filterPanel.Controls.Add($search)
 $tip = New-Object System.Windows.Forms.ToolTip
 $tip.SetToolTip($search,'输入法规编号或名称；支持精确编号匹配')
+function Is-ReadableEntry($item) {
+  if($item.kind -eq 'catalog' -or $item.url -match '/search/|[?&]q='){return $false}
+  $indexOnly='unece\.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-|gov\.br/inmetro/.*/tabelas-de-eficiencia-|openstd\.samr\.gov\.cn/bzgk/std/(newGbInfo|std_list|nd\?)|mlit\.go\.jp/jidosha/jidosha_(fr10|fr7|tk10)_'
+  return ([string]$item.url -notmatch $indexOnly)
+}
 $country = New-Object System.Windows.Forms.ComboBox
 $country.SetBounds(450,36,180,33);$country.DropDownStyle='DropDownList'
 [void]$country.Items.Add('全部国家/地区')
-@((@($items | ForEach-Object country) + @($sources | ForEach-Object country) + $euMembers) | Sort-Object -Unique) | ForEach-Object {[void]$country.Items.Add($_)}
+@($items | Where-Object {Is-ReadableEntry $_} | ForEach-Object country | Sort-Object -Unique) | ForEach-Object {[void]$country.Items.Add($_)}
 $country.SelectedIndex=0;$filterPanel.Controls.Add($country)
 $vehicle = New-Object System.Windows.Forms.ComboBox
 $vehicle.SetBounds(650,36,140,33);$vehicle.DropDownStyle='DropDownList'
@@ -209,11 +221,6 @@ $searchTimer=New-Object System.Windows.Forms.Timer
 $searchTimer.Interval=250
 $searchTimer.Add_Tick({$searchTimer.Stop();Refresh-Grid})
 
-function Is-ReadableEntry($item) {
-  if($item.kind -eq 'catalog' -or $item.url -match '/search/|[?&]q='){return $false}
-  $indexOnly='unece\.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-|gov\.br/inmetro/.*/tabelas-de-eficiencia-|openstd\.samr\.gov\.cn/bzgk/std/(newGbInfo|std_list|nd\?)|mlit\.go\.jp/jidosha/jidosha_(fr10|fr7|tk10)_'
-  return ([string]$item.url -notmatch $indexOnly)
-}
 function Refresh-Grid {
   $grid.Rows.Clear()
   $query=$search.Text.Trim().ToLowerInvariant()
