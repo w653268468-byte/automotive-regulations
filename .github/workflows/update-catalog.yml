@@ -21,7 +21,7 @@ jobs:
           failed=0
           for script in \
             sync_ecfr.mjs sync_epa.mjs sync_fmcsa.mjs sync_nhtsa.mjs sync_ecfr_extended.mjs sync_ecfr_fuels.mjs \
-            sync_federal_register.mjs sync_us_agency_rules.mjs sync_brazil_contran.mjs \
+            sync_federal_register.mjs sync_us_agency_rules.mjs sync_china_fulltext.mjs sync_brazil_contran.mjs \
             sync_australia_adr.mjs sync_australia_federal.mjs sync_saudi_technical.mjs \
             sync_japan_elaws.mjs sync_canada_laws.mjs sync_spain_boe.mjs \
             sync_eu_cellar.mjs sync_eu_eurovoc.mjs sync_eu_transport.mjs \
@@ -36,12 +36,13 @@ jobs:
             failed=1
           fi
           node build_cloud_config.mjs
+          node build_desktop_snapshot.mjs
           echo "sync_failed=$failed" >> "$GITHUB_ENV"
       - name: Commit changed indexes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add 'catalog*.json' cloud-config.json
+          git add 'catalog*.json' cloud-config.json catalog-snapshot.json.gz
           if ! git diff --cached --quiet; then
             git commit -m "Refresh official public regulation indexes"
             git push
