@@ -4,7 +4,7 @@
 
 本地重建 EXE：`powershell -NoProfile -ExecutionPolicy Bypass -File .\构建EXE.ps1`。GitHub Actions 的 **Build Windows desktop application** 工作流也会生成可下载的 Windows 压缩包。
 
-客户端通过 `cloud-config.json` 中的 `catalogUrls` 并行读取 GitHub 云端分片。当前云端目录有 7891 条按国家、编号和原文地址去重的云端原文链接，桌面实测显示 7874 条，26 个分片加载报错 0。新补充的美国 NHTSA 第 49 篇第 V 章 914 条均已核验官方 XML 正文；其中大部分与原目录重叠，去重后净增 123 条。欧亚经济委员会的 55 份轮式车辆、电子车辆护照及汽车燃料相关 PDF 经过文件签名核验；这些是联盟共同文件，不能当作俄罗斯本国法规。其他主要来源包括美国《联邦公报》历史最终规则 PDF、巴西 CONTRAN 官方决议 PDF、澳大利亚 ADR 全文及联邦机动车法规 PDF、日本 e-Gov 法令全文、德国联邦机动车法规 PDF、加拿大司法部法规全文、西班牙 BOE 的 285 条已核验整合法规全文、欧盟 Cellar 法规英文全文、印度 ARAI 已发布 AIS 标准 PDF、越南车辆登记局 PDF 与南非道路交通法规 PDF。桌面默认不显示标准题录、搜索页和已识别的官方目录页。历史规则及旧版 ADR 可能已修订，不能直接当作现行条款。俄罗斯本国、非洲和其他国家覆盖仍远不完整，也远未达到 5 万条目标。
+客户端通过 `cloud-config.json` 中的 `catalogUrls` 并行读取 GitHub 云端分片。当前云端目录有 7917 条按国家、编号和原文地址去重的云端原文链接，桌面实测显示 7900 条，26 个分片加载报错 0。新补充的美国 NHTSA 第 49 篇第 V 章 914 条均已核验官方 XML 正文；其中大部分与原目录重叠，去重后净增 123 条。欧亚经济委员会的 55 份轮式车辆、电子车辆护照及汽车燃料相关 PDF 经过文件签名核验；这些是联盟共同文件，不能当作俄罗斯本国法规。其他主要来源包括美国《联邦公报》历史最终规则 PDF、巴西 CONTRAN 官方决议 PDF、澳大利亚 ADR 全文及联邦机动车法规 PDF、日本 e-Gov 的 203 条已核验 XML 法令全文、德国联邦机动车法规 PDF、加拿大司法部法规全文、西班牙 BOE 的 285 条已核验整合法规全文、欧盟 Cellar 法规英文全文、印度 ARAI 已发布 AIS 标准 PDF、越南车辆登记局 PDF 与南非道路交通法规 PDF。桌面默认不显示标准题录、搜索页和已识别的官方目录页。历史规则及旧版 ADR 可能已修订，不能直接当作现行条款。俄罗斯本国、非洲和其他国家覆盖仍远不完整，也远未达到 5 万条目标。
 
 目录记录的 `kind` 为 `pdf` 时，来源指向官方公开 PDF；`page` 指向官方网页。旧版标准题录分片仍在仓库供来源追溯，但桌面配置不加载。付费标准全文不能复制到公开仓库。法规现行状态和适用范围以官方页面为准。
 
@@ -19,7 +19,7 @@
 
 运行 `node sync_japan_elaws.mjs` 和 `node sync_canada_laws.mjs` 可从两国官方全文目录更新对应分片。
 
-运行 `node sync_spain_boe.mjs` 可从西班牙 BOE 官方整合法规接口更新目录。日本 e-Gov 的 177 条 XML 原文已用 `pwsh -File verify_japan_elaws.ps1` 逐条验证通过。
+运行 `node sync_spain_boe.mjs` 可从西班牙 BOE 官方整合法规接口更新目录。日本 e-Gov 的 203 条 XML 原文已用 `pwsh -File verify_japan_elaws.ps1` 逐条验证通过。
 运行 `node verify_spain_boe.mjs` 可逐条核验西班牙 BOE 整合全文页面。
 
 运行 `node sync_eu_cellar.mjs` 可从欧盟委员会汽车法规清单解析法规，并逐条向欧盟出版局 Cellar 核验 XHTML 全文；无法获取全文的候选文件不会收录。
