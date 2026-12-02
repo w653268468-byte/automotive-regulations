@@ -836,44 +836,6 @@
     "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
   },
   {
-    "id": "es-boe-BOE-A-2020-4231",
-    "country": "西班牙",
-    "topic": "道路交通与车辆法规",
-    "code": "BOE-A-2020-4231",
-    "title": "Orden TMA/311/2020, de 1 de abril, por la que se disponen medidas para la gestión del mantenimiento de los vehículos ferroviarios en la situación de crisis sanitaria ocasionada por el COVID-19.",
-    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-4231",
-    "source": "西班牙 BOE · 官方整合全文",
-    "kind": "page",
-    "vehicles": [
-      "乘用车",
-      "商用车",
-      "摩托车"
-    ],
-    "publicationDate": "20200402",
-    "recordType": "历史法规",
-    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
-    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
-  },
-  {
-    "id": "es-boe-BOE-A-2020-4260",
-    "country": "西班牙",
-    "topic": "道路交通与车辆法规",
-    "code": "BOE-A-2020-4260",
-    "title": "Orden INT/317/2020, de 2 de abril, por la que se desarrolla el Real Decreto 463/2020, de 14 de marzo, por el que se declara el estado de alarma para la gestión de la situación de crisis sanitaria ocasionada por el COVID-19, en materia de matriculación y cambio de titularidad de determinados vehículos.",
-    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-4260",
-    "source": "西班牙 BOE · 官方整合全文",
-    "kind": "page",
-    "vehicles": [
-      "乘用车",
-      "商用车",
-      "摩托车"
-    ],
-    "publicationDate": "20200403",
-    "recordType": "历史法规",
-    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
-    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
-  },
-  {
     "id": "es-boe-BOE-A-2020-4399",
     "country": "西班牙",
     "topic": "道路交通与车辆法规",
@@ -888,25 +850,6 @@
       "摩托车"
     ],
     "publicationDate": "20200410",
-    "recordType": "历史法规",
-    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
-    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
-  },
-  {
-    "id": "es-boe-BOE-A-2020-3946",
-    "country": "西班牙",
-    "topic": "道路交通与车辆法规",
-    "code": "BOE-A-2020-3946",
-    "title": "Orden INT/262/2020, de 20 de marzo, por la que se desarrolla el Real Decreto 463/2020, de 14 de marzo, por el que se declara el estado de alarma para la gestión de la situación de crisis sanitaria ocasionada por el COVID-19, en materia de tráfico y circulación de vehículos a motor.",
-    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-3946",
-    "source": "西班牙 BOE · 官方整合全文",
-    "kind": "page",
-    "vehicles": [
-      "乘用车",
-      "商用车",
-      "摩托车"
-    ],
-    "publicationDate": "20200321",
     "recordType": "历史法规",
     "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
     "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
@@ -4218,44 +4161,6 @@
     "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
   },
   {
-    "id": "es-boe-BOE-A-2020-9341",
-    "country": "西班牙",
-    "topic": "道路交通与车辆法规",
-    "code": "BOE-A-2020-9341",
-    "title": "Orden ETD/777/2020, de 3 de agosto, por la que se acuerda la emisión, acuñación y puesta en circulación de monedas de colección de 30 euro \"Agradecimiento a todas las personas y colectivos profesionales que más han destacado en la lucha contra la enfermedad COVID-19 en nuestro país\".",
-    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-9341",
-    "source": "西班牙 BOE · 官方整合全文",
-    "kind": "page",
-    "vehicles": [
-      "乘用车",
-      "商用车",
-      "摩托车"
-    ],
-    "publicationDate": "20200807",
-    "recordType": "整合法规",
-    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
-    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
-  },
-  {
-    "id": "es-boe-BOE-A-2020-4706",
-    "country": "西班牙",
-    "topic": "道路交通与车辆法规",
-    "code": "BOE-A-2020-4706",
-    "title": "Orden TMA/374/2020, de 28 de abril, por la que se establece la documentación con la que podrán acreditar su condición los tripulantes de los buques para facilitar su circulación, a fin de asegurar la prestación de los servicios de transporte marítimo, con motivo de la situación de crisis sanitaria ocasionada por el COVID-19.",
-    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-4706",
-    "source": "西班牙 BOE · 官方整合全文",
-    "kind": "page",
-    "vehicles": [
-      "乘用车",
-      "商用车",
-      "摩托车"
-    ],
-    "publicationDate": "20200429",
-    "recordType": "历史法规",
-    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
-    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
-  },
-  {
     "id": "es-boe-BOE-A-2019-6297",
     "country": "西班牙",
     "topic": "道路交通与车辆法规",
@@ -5204,5 +5109,310 @@
     "recordType": "整合法规",
     "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
     "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
+  },
+  {
+    "id": "es-boe-BOE-A-2006-21509",
+    "country": "西班牙",
+    "topic": "道路交通与车辆法规",
+    "code": "BOE-A-2006-21509",
+    "title": "Orden ITC/3750/2006, de 22 de noviembre, por la que se regula el control metrológico del Estado sobre los sistemas de medida en camiones cisterna para líquidos de baja viscosidad (≤ 20 mPa·s).",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-21509",
+    "source": "西班牙 BOE · 官方整合全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "publicationDate": "20061209",
+    "recordType": "历史法规",
+    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
+    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
+  },
+  {
+    "id": "es-boe-BOE-A-2007-93",
+    "country": "西班牙",
+    "topic": "道路交通与车辆法规",
+    "code": "BOE-A-2007-93",
+    "title": "Orden ITC/4037/2006, de 21 de diciembre, por la que se establecen las especificaciones técnicas que deben cumplir ciertos espejos u otros dispositivos de visión indirecta a instalar por determinados autobuses utilizados en el transporte escolar y de menores.",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-93",
+    "source": "西班牙 BOE · 官方整合全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "publicationDate": "20070103",
+    "recordType": "整合法规",
+    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
+    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
+  },
+  {
+    "id": "es-boe-BOE-A-2007-94",
+    "country": "西班牙",
+    "topic": "道路交通与车辆法规",
+    "code": "BOE-A-2007-94",
+    "title": "Orden ITC/4038/2006, de 21 de diciembre, por la que se establecen las especificaciones técnicas que deben cumplir los dispositivos acústicos de señalización de marcha atrás a instalar por determinados autobuses utilizados en el transporte escolar y de menores.",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-94",
+    "source": "西班牙 BOE · 官方整合全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "publicationDate": "20070103",
+    "recordType": "整合法规",
+    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
+    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
+  },
+  {
+    "id": "es-boe-BOE-A-1983-20070",
+    "country": "西班牙",
+    "topic": "道路交通与车辆法规",
+    "code": "BOE-A-1983-20070",
+    "title": "Orden de 11 de julio de 1983 por la que se extiende la designación como instaladores autorizados de tacógrafos a los carroceros de autobuses y autocares, según lo previsto en la Orden de 24 de septiembre de 1982.",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1983-20070",
+    "source": "西班牙 BOE · 官方整合全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "publicationDate": "19830720",
+    "recordType": "历史法规",
+    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
+    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
+  },
+  {
+    "id": "es-boe-BOE-A-2005-7137",
+    "country": "西班牙",
+    "topic": "道路交通与车辆法规",
+    "code": "BOE-A-2005-7137",
+    "title": "Orden FOM/1190/2005, de 25 de abril, por la que se regula la implantación del tacógrafo digital.",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-7137",
+    "source": "西班牙 BOE · 官方整合全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "publicationDate": "20050503",
+    "recordType": "整合法规",
+    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
+    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
+  },
+  {
+    "id": "es-boe-BOE-A-2020-4320",
+    "country": "西班牙",
+    "topic": "道路交通与车辆法规",
+    "code": "BOE-A-2020-4320",
+    "title": "Orden TMA/324/2020, de 6 de abril, por la que se dictan instrucciones sobre la utilización de las tarjetas de tacógrafo de conductor y empresa.",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-4320",
+    "source": "西班牙 BOE · 官方整合全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "publicationDate": "20200407",
+    "recordType": "历史法规",
+    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
+    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
+  },
+  {
+    "id": "es-boe-BOE-A-2007-10557",
+    "country": "西班牙",
+    "topic": "道路交通与车辆法规",
+    "code": "BOE-A-2007-10557",
+    "title": "Real Decreto 640/2007, de 18 de mayo, por el que se establecen excepciones a la obligatoriedad de las normas sobre tiempos de conducción y descanso y el uso del tacógrafo en el transporte por carretera.",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-10557",
+    "source": "西班牙 BOE · 官方整合全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "publicationDate": "20070526",
+    "recordType": "整合法规",
+    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
+    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
+  },
+  {
+    "id": "es-boe-BOE-A-1995-1741",
+    "country": "西班牙",
+    "topic": "道路交通与车辆法规",
+    "code": "BOE-A-1995-1741",
+    "title": "Real Decreto 2487/1994, de 23 de diciembre, por el que se aprueba el Estatuto regulador de las actividades de distribución al por mayor y de distribución al por menor mediante suministros directos a instalaciones fijas, de carburantes y combustibles petrolíferos.",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-1741",
+    "source": "西班牙 BOE · 官方整合全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "publicationDate": "19950121",
+    "recordType": "整合法规",
+    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
+    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
+  },
+  {
+    "id": "es-boe-BOE-A-2001-13868",
+    "country": "西班牙",
+    "topic": "道路交通与车辆法规",
+    "code": "BOE-A-2001-13868",
+    "title": "Real Decreto 749/2001, de 29 de junio, por el que se establecen las características mínimas que deben cumplir las bocas de hombre e inspección de las cisternas de carburantes (gasolinas, gasóleos y fuel-oils ligeros), así como combustibles de calefacción doméstica u otros combustibles de uso industrial que estén clasificados en el ADR como materias de la clase 3, y que además tengan una presión de cálculo de la cisterna de menos de 0,75 kg/cm2 de presión manométrica.",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-13868",
+    "source": "西班牙 BOE · 官方整合全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "publicationDate": "20010718",
+    "recordType": "整合法规",
+    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
+    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
+  },
+  {
+    "id": "es-boe-BOE-A-1995-27427",
+    "country": "西班牙",
+    "topic": "道路交通与车辆法规",
+    "code": "BOE-A-1995-27427",
+    "title": "Real Decreto 1905/1995, de 24 de noviembre, por el que se aprueba el Reglamento para la distribución al por menor de carburantes y combustibles petrolíferos en instalaciones de venta al público y se desarrolla la disposición adicional primera de la Ley 34/1992. de 22 de diciembre, de ordenación del sector petrolero.",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-27427",
+    "source": "西班牙 BOE · 官方整合全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "publicationDate": "19951221",
+    "recordType": "历史法规",
+    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
+    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
+  },
+  {
+    "id": "es-boe-BOE-A-1980-8656",
+    "country": "西班牙",
+    "topic": "道路交通与车辆法规",
+    "code": "BOE-A-1980-8656",
+    "title": "Orden de 10 de abril de 1980 por la que se aprueba el Reglamento para el Suministro y Venta de Carburantes y Combustibles Líquidos objeto del Monopolio de Petróleos.",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-8656",
+    "source": "西班牙 BOE · 官方整合全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "publicationDate": "19800425",
+    "recordType": "历史法规",
+    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
+    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
+  },
+  {
+    "id": "es-boe-BOE-A-2003-1412",
+    "country": "西班牙",
+    "topic": "道路交通与车辆法规",
+    "code": "BOE-A-2003-1412",
+    "title": "Real Decreto 1437/2002, de 27 de diciembre, por el que se adecuan las cisternas de gasolina al Real Decreto 2102/1996, de 20 de septiembre, sobre control de emisiones de compuestos orgánicos volátiles (C.O.V.).",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-1412",
+    "source": "西班牙 BOE · 官方整合全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "publicationDate": "20030123",
+    "recordType": "整合法规",
+    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
+    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
+  },
+  {
+    "id": "es-boe-BOE-A-1996-23616",
+    "country": "西班牙",
+    "topic": "道路交通与车辆法规",
+    "code": "BOE-A-1996-23616",
+    "title": "Real Decreto 2102/1996, de 20 de septiembre, sobre el control de emisiones de compuestos orgánicos volátiles (COV) resultantes de almacenamiento y distribución de gasolina desde las terminales a las estaciones de servicio.",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-23616",
+    "source": "西班牙 BOE · 官方整合全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "publicationDate": "19961026",
+    "recordType": "整合法规",
+    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
+    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
+  },
+  {
+    "id": "es-boe-BOE-A-2022-16192",
+    "country": "西班牙",
+    "topic": "道路交通与车辆法规",
+    "code": "BOE-A-2022-16192",
+    "title": "Orden HFP/941/2022, de 3 de octubre, por la que se establece el procedimiento para la devolución parcial del Impuesto sobre Hidrocarburos por el gasóleo de uso profesional y por la que se modifica la Orden EHA/993/2010, de 21 de abril, por la que se establece el procedimiento para la devolución parcial de las cuotas del Impuesto sobre Hidrocarburos soportadas por los agricultores y ganaderos.",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-16192",
+    "source": "西班牙 BOE · 官方整合全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "publicationDate": "20221005",
+    "recordType": "整合法规",
+    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
+    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
+  },
+  {
+    "id": "es-boe-BOE-A-2013-2084",
+    "country": "西班牙",
+    "topic": "道路交通与车辆法规",
+    "code": "BOE-A-2013-2084",
+    "title": "Orden HAP/290/2013, de 19 de febrero, por la que se establece el procedimiento para la devolución parcial del Impuesto sobre Hidrocarburos por consumo de gasóleo profesional.",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-2084",
+    "source": "西班牙 BOE · 官方整合全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "publicationDate": "20130225",
+    "recordType": "历史法规",
+    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
+    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
+  },
+  {
+    "id": "es-boe-BOE-A-2006-22695",
+    "country": "西班牙",
+    "topic": "道路交通与车辆法规",
+    "code": "BOE-A-2006-22695",
+    "title": "Orden EHA/3929/2006, de 21 de diciembre, por la que se establece el procedimiento para la devolución parcial del Impuesto sobre Hidrocarburos y de la cuotas correspondientes a la aplicación del tipo autonómico del Impuesto sobre las Ventas Minoristas de Determinados Hidrocarburos por consumo de gasóleo profesional, se aprueba determinado Código de Actividad y del Establecimiento, y se actualiza la referencia a un código de la nomenclatura combinada contenida en la Ley 38/1992, de 28 de diciembre, de Impuestos Especiales.",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-22695",
+    "source": "西班牙 BOE · 官方整合全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "publicationDate": "20061227",
+    "recordType": "历史法规",
+    "note": "官方整合文本；现行状态、车型适用性和修订以 BOE 页面为准。",
+    "catalogSource": "https://www.boe.es/datosabiertos/api/legislacion-consolidada"
   }
 ]
+
