@@ -4,7 +4,7 @@
 
 本地重建 EXE：`powershell -NoProfile -ExecutionPolicy Bypass -File .\构建EXE.ps1`。GitHub Actions 的 **Build Windows desktop application** 工作流也会生成可下载的 Windows 压缩包。
 
-客户端通过 `cloud-config.json` 中的 `catalogUrls` 并行读取 GitHub 云端分片。当前云端目录有 7944 条按国家、编号和原文地址去重的云端原文链接，桌面实测显示 7928 条，27 个分片加载报错 0。新补充的美国 NHTSA 第 49 篇第 V 章 914 条均已核验官方 XML 正文；其中大部分与原目录重叠，去重后净增 123 条。欧亚经济委员会的 55 份轮式车辆、电子车辆护照及汽车燃料相关 PDF 经过文件签名核验；这些是联盟共同文件，不能当作俄罗斯本国法规。联合国官方文件系统的 29 份车辆技术法规 PDF 经过文件签名和题名核验。其他主要来源包括美国《联邦公报》历史最终规则 PDF、巴西 CONTRAN 官方决议 PDF、澳大利亚 ADR 全文及联邦机动车法规 PDF、日本 e-Gov 的 203 条已核验 XML 法令全文、德国联邦机动车法规 PDF、加拿大司法部法规全文、西班牙 BOE 的 285 条已核验整合法规全文、欧盟 Cellar 法规英文全文、印度 ARAI 已发布 AIS 标准 PDF、越南车辆登记局 PDF 与南非道路交通法规 PDF。桌面默认不显示标准题录、搜索页和已识别的官方目录页。历史规则及旧版 ADR 可能已修订，不能直接当作现行条款。俄罗斯本国、非洲和其他国家覆盖仍远不完整，也远未达到 5 万条目标。
+客户端通过 `cloud-config.json` 中的 `catalogUrls` 并行读取 GitHub 云端分片。当前云端目录有 8015 条按国家、编号和原文地址去重的云端原文链接，桌面实测显示 7999 条，28 个分片加载报错 0。新补充的美国 NHTSA 第 49 篇第 V 章 914 条均已核验官方 XML 正文；其中大部分与原目录重叠，去重后净增 123 条。欧亚经济委员会的 55 份轮式车辆、电子车辆护照及汽车燃料相关 PDF 经过文件签名核验；这些是联盟共同文件，不能当作俄罗斯本国法规。联合国官方文件系统的 29 份车辆技术法规 PDF 和 71 份正式修订 PDF 经过文件签名核验，修订文件单独分类。其他主要来源包括美国《联邦公报》历史最终规则 PDF、巴西 CONTRAN 官方决议 PDF、澳大利亚 ADR 全文及联邦机动车法规 PDF、日本 e-Gov 的 203 条已核验 XML 法令全文、德国联邦机动车法规 PDF、加拿大司法部法规全文、西班牙 BOE 的 285 条已核验整合法规全文、欧盟 Cellar 法规英文全文、印度 ARAI 已发布 AIS 标准 PDF、越南车辆登记局 PDF 与南非道路交通法规 PDF。桌面默认不显示标准题录、搜索页和已识别的官方目录页。历史规则及旧版 ADR 可能已修订，不能直接当作现行条款。俄罗斯本国、非洲和其他国家覆盖仍远不完整，也远未达到 5 万条目标。
 
 目录记录的 `kind` 为 `pdf` 时，来源指向官方公开 PDF；`page` 指向官方网页。旧版标准题录分片仍在仓库供来源追溯，但桌面配置不加载。付费标准全文不能复制到公开仓库。法规现行状态和适用范围以官方页面为准。
 
@@ -34,4 +34,5 @@
 运行 `node sync_nhtsa.mjs` 可更新美国 NHTSA 第 49 篇第 V 章的官方法规条款；`node verify_nhtsa.mjs` 按整章 XML 核验每条正文。`node verify_cloud_catalog.mjs` 与 `powershell -ExecutionPolicy Bypass -STA -File verify_desktop_catalog.ps1` 分别核对云端去重数和桌面实际显示数。
 运行 `node sync_eaeu_vehicles.mjs` 可从欧亚经济委员会官方检索轮式车辆、电子车辆护照及汽车燃料相关决定，逐条核验俄文 PDF 文件签名。
 运行 `node sync_un_ods.mjs` 可从联合国官方文件系统核验 1958 协定车辆技术法规增编的 PDF 文件签名；题名维护在 `un-regulation-titles.json`。
+运行 `node sync_un_amendments.mjs` 可核验上述车辆技术法规的正式修订 PDF。修订文件只包含变更内容，阅读时需结合原法规与后续修订。
 
