@@ -25,7 +25,7 @@ jobs:
             sync_australia_adr.mjs sync_australia_federal.mjs sync_saudi_technical.mjs \
             sync_japan_elaws.mjs sync_canada_laws.mjs sync_spain_boe.mjs \
             sync_eu_cellar.mjs sync_eu_eurovoc.mjs sync_eu_transport.mjs \
-            sync_south_africa_traffic.mjs sync_vietnam_register.mjs; do
+            sync_south_africa_traffic.mjs sync_vietnam_register.mjs sync_germany_laws.mjs; do
             if ! node "$script"; then
               echo "::warning::$script failed; continuing with other sources"
               failed=1
