@@ -16,8 +16,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Compile the Windows EXE launcher
-        shell: powershell
-        run: powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\构建EXE.ps1
+        shell: pwsh
+        run: ./构建EXE.ps1
       - name: Upload desktop package
         uses: actions/upload-artifact@v4
         with:
