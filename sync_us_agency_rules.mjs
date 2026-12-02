@@ -4,7 +4,7 @@ const agencies=['national-highway-traffic-safety-administration','federal-motor-
 const related=/motor\s*vehicle|automob|motorcycl|moped|vehicle\s+(emission|safety|standard|fuel|brake|equipment|lighting)|fuel\s+economy|heavy[- ]duty|light[- ]duty|truck|\bbus\b|school\s+bus|tires?\b|airbag|seat\s*belt|crashworth|road\s+safety|diesel\s+engine|motor\s+carrier|highway\s+traffic|vehicle\s+registration|hazardous\s+materials\s+transport/i;
 const docs=new Map();
 for(const agency of agencies){
- const years=agency==='environmental-protection-agency'?Array.from({length:33},(_,i)=>1994+i):[null];
+ const years=agency==='environmental-protection-agency'?Array.from({length:new Date().getUTCFullYear()-1993},(_,i)=>1994+i):[null];
  for(const year of years){
   let page=1,total=0;
   do{
