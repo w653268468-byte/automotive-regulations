@@ -127,6 +127,7 @@ $filterPanel.Controls.Add($search)
 $tip = New-Object System.Windows.Forms.ToolTip
 $tip.SetToolTip($search,'输入法规编号或名称；支持精确编号匹配')
 function Is-ReadableEntry($item) {
+  if($item.kind -eq 'preview'){return $true}
   if($item.kind -eq 'catalog' -or $item.url -match '/search/|[?&]q='){return $false}
   $indexOnly='unece\.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-|gov\.br/inmetro/.*/tabelas-de-eficiencia-|openstd\.samr\.gov\.cn/bzgk/std/(newGbInfo|std_list|nd\?)|mlit\.go\.jp/jidosha/jidosha_(fr10|fr7|tk10)_'
   return ([string]$item.url -notmatch $indexOnly)
@@ -224,14 +225,15 @@ function Refresh-Grid {
     $text=($item.code+' '+$item.title+' '+$item.country+' '+$item.topic+' '+$item.source).ToLowerInvariant()
     if($exactCodeMatch){if($item.code.ToLowerInvariant() -ne $query){continue}}
     elseif($query -and -not $text.Contains($query)){continue}
-    $flag=if($item.recordType -eq '历史最终规则'){'历史规则 PDF'}elseif($item.kind -eq 'pdf'){'在线 PDF'}elseif($item.kind -eq 'catalog'){'目录题录'}else{'官方页面'}
+    $flag=if($item.recordType -eq '历史最终规则'){'历史规则 PDF'}elseif($item.kind -eq 'pdf'){'在线 PDF'}elseif($item.kind -eq 'preview'){'官方在线预览'}elseif($item.kind -eq 'catalog'){'目录题录'}else{'官方页面'}
     $index=$grid.Rows.Add($item.country,($item.vehicles -join '、'),$item.topic,$item.code,$item.title,$item.source,$flag)
     $grid.Rows[$index].Tag=$item
   }
-  $available=@($items|Where-Object {Is-ReadableEntry $_}).Count
-  $countBadge.Text="$available 条官方资料"
+  $available=@($items|Where-Object {$_.kind -ne 'preview' -and (Is-ReadableEntry $_)}).Count
+  $previewCount=@($items|Where-Object {$_.kind -eq 'preview'}).Count
+  $countBadge.Text="$available 条全文 · $previewCount 条预览"
   $warning=if($script:catalogErrors.Count){' · 部分云端分片加载失败，请刷新'}else{''}
-  $status.Text="匹配 $($grid.Rows.Count) / 可阅读 $available 条 · 双击阅读$warning"
+  $status.Text="匹配 $($grid.Rows.Count) / 全文 $available 条 / 官方预览 $previewCount 条 · 双击阅读$warning"
 }
 function Selected-Item {if($grid.SelectedRows.Count -eq 0){return $null};return $grid.SelectedRows[0].Tag}
 function Open-Url($url){[System.Diagnostics.Process]::Start([System.Diagnostics.ProcessStartInfo]@{FileName=$url;UseShellExecute=$true})|Out-Null}
@@ -291,7 +293,7 @@ function Show-Reader($item) {
   $reader.StartPosition='CenterParent'
   $reader.Font=New-Object System.Drawing.Font('Microsoft YaHei UI',10)
   $header=New-Object System.Windows.Forms.Label
-  $label=if($item.kind -eq 'catalog'){'标准题录，非标准全文'}else{'在线原文'}
+  $label=if($item.kind -eq 'catalog'){'标准题录，非标准全文'}elseif($item.kind -eq 'preview'){'官方在线预览，全文开放情况以官方站点为准'}else{'在线原文'}
   $header.Text="$($item.code)  ·  $($item.source)  ·  $label"
   $header.Dock='Top';$header.Height=36;$header.Padding=New-Object System.Windows.Forms.Padding(12,7,0,0)
   $reader.Controls.Add($header)
