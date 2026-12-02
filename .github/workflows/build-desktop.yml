@@ -8,6 +8,9 @@ on:
       - '构建EXE.ps1'
       - '法规检索桌面版.ps1'
       - 'build_desktop_snapshot.mjs'
+      - 'cloud-config.json'
+      - 'catalog*.json'
+      - 'sources.json'
       - '.github/workflows/build-desktop.yml'
   workflow_dispatch:
 
