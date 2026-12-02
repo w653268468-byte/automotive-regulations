@@ -42,24 +42,25 @@ function Get-AllCatalog {
   $script:catalogErrors=@()
   Add-Type -AssemblyName System.Net.Http
   $client=New-Object System.Net.Http.HttpClient
-  $client.Timeout=[TimeSpan]::FromSeconds(18)
+  $client.Timeout=[TimeSpan]::FromSeconds(60)
   $client.DefaultRequestHeaders.UserAgent.ParseAdd('AutomotiveRegulationsDesktop/1.0')
   $tasks=New-Object 'System.Collections.Generic.List[System.Threading.Tasks.Task[string]]'
-  for($offset=0;$offset -lt $urls.Count;$offset+=10){
-    $batch=@(for($j=$offset;$j -lt [Math]::Min($offset+10,$urls.Count);$j++){ $client.GetStringAsync([string]$urls[$j]) })
+  for($offset=0;$offset -lt $urls.Count;$offset+=5){
+    $batch=@(for($j=$offset;$j -lt [Math]::Min($offset+5,$urls.Count);$j++){ $client.GetStringAsync([string]$urls[$j]) })
     foreach($task in $batch){$tasks.Add($task)}
-    try{[void][System.Threading.Tasks.Task]::WaitAll([System.Threading.Tasks.Task[]]$batch,22000)}catch{}
+    try{[void][System.Threading.Tasks.Task]::WaitAll([System.Threading.Tasks.Task[]]$batch,65000)}catch{}
   }
   for($attempt=1;$attempt -le 2;$attempt++){
     $failedIndexes=@(for($j=0;$j -lt $tasks.Count;$j++){if(-not $tasks[$j].IsCompleted -or $tasks[$j].IsFaulted -or $tasks[$j].IsCanceled){$j}})
     if($failedIndexes.Count -eq 0){break}
     Start-Sleep -Milliseconds (400*$attempt)
-    for($offset=0;$offset -lt $failedIndexes.Count;$offset+=10){
-      $batchIndexes=@($failedIndexes | Select-Object -Skip $offset -First 10)
-      foreach($j in $batchIndexes){$tasks[$j]=$client.GetStringAsync([string]$urls[$j])}
-      $batch=@($batchIndexes | ForEach-Object {$tasks[$_]})
-      try{[void][System.Threading.Tasks.Task]::WaitAll([System.Threading.Tasks.Task[]]$batch,22000)}catch{}
+    foreach($j in $failedIndexes){
+      $retryUrl=[string]$urls[$j]
+      if($attempt -eq 1){$retryUrl=$retryUrl.Replace('https://raw.githubusercontent.com/w653268468-byte/automotive-regulations/main/','https://cdn.jsdelivr.net/gh/w653268468-byte/automotive-regulations@main/')}
+      $tasks[$j]=$client.GetStringAsync($retryUrl)
     }
+    $retryTasks=@($failedIndexes|ForEach-Object {$tasks[$_]})
+    try{[void][System.Threading.Tasks.Task]::WaitAll([System.Threading.Tasks.Task[]]$retryTasks,65000)}catch{}
   }
   for($i=0;$i -lt $urls.Count;$i++){
     $url=$urls[$i]
