@@ -2,7 +2,7 @@ import fs from 'node:fs';
 
 const base='https://raw.githubusercontent.com/w653268468-byte/automotive-regulations/main/';
 const names=fs.readdirSync('.').filter(name=>name.endsWith('.json'));
-const prefixes=['catalog-fmcsa-','catalog-phmsa-','catalog-epa-','catalog-fr-','catalog-brazil-'];
+const prefixes=['catalog-fmcsa-','catalog-phmsa-','catalog-epa-','catalog-fr-','catalog-brazil-','catalog-australia-federal-'];
 const selected=[
   'catalog-russia-southafrica-fulltext.json',
   'catalog-south-africa-traffic.json',
