@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 
 const source='https://laws-lois.justice.gc.ca/eng/XML/Legis.xml';
-const response=await fetch(source);
+const response=await fetch(source,{signal:AbortSignal.timeout(30000)});
 if(!response.ok)throw new Error(`Canada Justice index: ${response.status}`);
 const xml=await response.text();
 const relevant=/motor vehicle|automobile|motorcycle|road transport|road vehicle|commercial vehicle|heavy-duty vehicle|light-duty vehicle|fuel consumption|\btires?\b|motor carrier|vehicle emission|vehicle safety|highway traffic|electric vehicle|transport of dangerous goods/i;
@@ -22,3 +22,4 @@ for(const match of xml.matchAll(/<(Act|Regulation)\b[^>]*>([\s\S]*?)<\/\1>/g)){
 }
 fs.writeFileSync('catalog-canada-laws.json',JSON.stringify(entries,null,2)+'\n');
 console.log('Canadian full-text acts and regulations',entries.length,fs.statSync('catalog-canada-laws.json').size);
+
