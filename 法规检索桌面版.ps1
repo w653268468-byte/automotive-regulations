@@ -4,6 +4,21 @@ $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 $configPath = Join-Path $root 'cloud-config.json'
 $config = Get-Content -LiteralPath $configPath -Raw -Encoding UTF8 | ConvertFrom-Json
+$loading=New-Object System.Windows.Forms.Form
+$loading.Text='汽车法规检索 · 正在连接云端'
+$loading.Size=New-Object System.Drawing.Size(440,180)
+$loading.StartPosition='CenterScreen';$loading.FormBorderStyle='FixedDialog'
+$loading.MaximizeBox=$false;$loading.MinimizeBox=$false
+$loading.BackColor=[System.Drawing.Color]::FromArgb(18,57,64)
+$loadingTitle=New-Object System.Windows.Forms.Label
+$loadingTitle.Text='汽车行业法规库';$loadingTitle.ForeColor=[System.Drawing.Color]::White
+$loadingTitle.Font=New-Object System.Drawing.Font('Microsoft YaHei UI',16,[System.Drawing.FontStyle]::Bold)
+$loadingTitle.SetBounds(24,27,380,35);$loading.Controls.Add($loadingTitle)
+$loadingMessage=New-Object System.Windows.Forms.Label
+$loadingMessage.Text='正在读取云端官方原文目录，请稍候…'
+$loadingMessage.ForeColor=[System.Drawing.Color]::FromArgb(198,226,224)
+$loadingMessage.SetBounds(26,78,380,27);$loading.Controls.Add($loadingMessage)
+$loading.Show();[System.Windows.Forms.Application]::DoEvents()
 function Convert-JsonEntries($json) {
   $parsed = ConvertFrom-Json -InputObject $json
   foreach($entry in $parsed) { Write-Output $entry }
@@ -31,6 +46,14 @@ function Get-AllCatalog {
   $client.DefaultRequestHeaders.UserAgent.ParseAdd('AutomotiveRegulationsDesktop/1.0')
   $tasks=@($urls|ForEach-Object {$client.GetStringAsync([string]$_)})
   try{[void][System.Threading.Tasks.Task]::WaitAll([System.Threading.Tasks.Task[]]$tasks,30000)}catch{}
+  for($attempt=1;$attempt -le 2;$attempt++){
+    $failedIndexes=@(for($j=0;$j -lt $tasks.Count;$j++){if(-not $tasks[$j].IsCompleted -or $tasks[$j].IsFaulted -or $tasks[$j].IsCanceled){$j}})
+    if($failedIndexes.Count -eq 0){break}
+    Start-Sleep -Milliseconds (400*$attempt)
+    foreach($j in $failedIndexes){$tasks[$j]=$client.GetStringAsync([string]$urls[$j])}
+    $retryTasks=@($failedIndexes|ForEach-Object {$tasks[$_]})
+    try{[void][System.Threading.Tasks.Task]::WaitAll([System.Threading.Tasks.Task[]]$retryTasks,30000)}catch{}
+  }
   for($i=0;$i -lt $urls.Count;$i++){
     $url=$urls[$i]
     try {
@@ -54,71 +77,112 @@ function Get-AllCatalog {
 }
 if ($config.catalogUrl -or $config.catalogUrls) {
   try { $items = @(Get-AllCatalog) }
-  catch { [System.Windows.Forms.MessageBox]::Show("云端目录连接失败：$($_.Exception.Message)",'连接失败')|Out-Null; exit 1 }
+  catch { $loading.Close();[System.Windows.Forms.MessageBox]::Show("云端目录连接失败：$($_.Exception.Message)",'连接失败')|Out-Null; exit 1 }
 } else {
   $items = @(Convert-JsonEntries (Get-Content -LiteralPath (Join-Path $root 'catalog.json') -Raw -Encoding UTF8))
 }
 try { $sources = @(Get-CloudCatalog $config.sourcesUrl) }
 catch { $sources = @(Convert-JsonEntries (Get-Content -LiteralPath (Join-Path $root 'sources.json') -Raw -Encoding UTF8)) }
+$loading.Close();$loading.Dispose()
 
 $form = New-Object System.Windows.Forms.Form
 $form.Text = '汽车行业法规检索 · 桌面版'
-$form.Size = New-Object System.Drawing.Size(1120,720)
-$form.MinimumSize = New-Object System.Drawing.Size(850,550)
+$form.Size = New-Object System.Drawing.Size(1120,680)
+$form.MinimumSize = New-Object System.Drawing.Size(1120,650)
 $form.StartPosition = 'CenterScreen'
 $form.Font = New-Object System.Drawing.Font('Microsoft YaHei UI',10)
 $form.BackColor = [System.Drawing.Color]::FromArgb(245,248,250)
+$form.AutoScaleMode = [System.Windows.Forms.AutoScaleMode]::Dpi
 $euMembers = @('奥地利','比利时','保加利亚','克罗地亚','塞浦路斯','捷克','丹麦','爱沙尼亚','芬兰','法国','德国','希腊','匈牙利','爱尔兰','意大利','拉脱维亚','立陶宛','卢森堡','马耳他','荷兰','波兰','葡萄牙','罗马尼亚','斯洛伐克','斯洛文尼亚','西班牙','瑞典')
 
+$hero=New-Object System.Windows.Forms.Panel
+$hero.SetBounds(0,0,1280,88);$hero.Anchor='Top,Left,Right'
+$hero.BackColor=[System.Drawing.Color]::FromArgb(18,57,64)
+$form.Controls.Add($hero)
+$heading=New-Object System.Windows.Forms.Label
+$heading.Text='汽车行业法规库';$heading.ForeColor=[System.Drawing.Color]::White
+$heading.Font=New-Object System.Drawing.Font('Microsoft YaHei UI',19,[System.Drawing.FontStyle]::Bold)
+$heading.SetBounds(24,13,500,37);$hero.Controls.Add($heading)
+$subheading=New-Object System.Windows.Forms.Label
+$subheading.Text='官方原文 · 桌面阅读 · 按需下载'
+$subheading.ForeColor=[System.Drawing.Color]::FromArgb(198,226,224)
+$subheading.SetBounds(26,55,540,22);$hero.Controls.Add($subheading)
+$countBadge=New-Object System.Windows.Forms.Label
+$countBadge.Text='云端目录正在就绪';$countBadge.TextAlign='MiddleRight'
+$countBadge.ForeColor=[System.Drawing.Color]::FromArgb(198,226,224)
+$countBadge.SetBounds(900,30,345,28);$countBadge.Anchor='Top,Right';$hero.Controls.Add($countBadge)
+$filterPanel=New-Object System.Windows.Forms.Panel
+$filterPanel.SetBounds(0,88,1280,88);$filterPanel.Anchor='Top,Left,Right'
+$filterPanel.BackColor=[System.Drawing.Color]::White;$form.Controls.Add($filterPanel)
+function Add-FilterLabel($text,$left,$width) {
+  $label=New-Object System.Windows.Forms.Label
+  $label.Text=$text;$label.ForeColor=[System.Drawing.Color]::FromArgb(73,92,99)
+  $label.SetBounds($left,7,$width,21);$filterPanel.Controls.Add($label)
+  return $label
+}
+$searchLabel=Add-FilterLabel '法规编号或名称' 24 330
+$countryLabel=Add-FilterLabel '国家 / 地区' 450 180
+$vehicleLabel=Add-FilterLabel '车型' 650 140
+$topicLabel=Add-FilterLabel '主题' 810 180
 $search = New-Object System.Windows.Forms.TextBox
-$search.SetBounds(20,20,380,32)
-$form.Controls.Add($search)
+$search.SetBounds(24,36,410,33);$search.BorderStyle='FixedSingle'
+$filterPanel.Controls.Add($search)
 $tip = New-Object System.Windows.Forms.ToolTip
 $tip.SetToolTip($search,'输入法规编号或名称；支持精确编号匹配')
 $country = New-Object System.Windows.Forms.ComboBox
-$country.SetBounds(415,20,190,32);$country.DropDownStyle='DropDownList'
+$country.SetBounds(450,36,180,33);$country.DropDownStyle='DropDownList'
 [void]$country.Items.Add('全部国家/地区')
 @((@($items | ForEach-Object country) + @($sources | ForEach-Object country) + $euMembers) | Sort-Object -Unique) | ForEach-Object {[void]$country.Items.Add($_)}
-$country.SelectedIndex=0;$form.Controls.Add($country)
+$country.SelectedIndex=0;$filterPanel.Controls.Add($country)
 $vehicle = New-Object System.Windows.Forms.ComboBox
-$vehicle.SetBounds(620,20,140,32);$vehicle.DropDownStyle='DropDownList'
+$vehicle.SetBounds(650,36,140,33);$vehicle.DropDownStyle='DropDownList'
 @('全部车型','乘用车','商用车','摩托车')|ForEach-Object{[void]$vehicle.Items.Add($_)}
-$vehicle.SelectedIndex=0;$form.Controls.Add($vehicle)
+$vehicle.SelectedIndex=0;$filterPanel.Controls.Add($vehicle)
 $topic = New-Object System.Windows.Forms.ComboBox
-$topic.SetBounds(775,20,150,32);$topic.DropDownStyle='DropDownList'
+$topic.SetBounds(810,36,180,33);$topic.DropDownStyle='DropDownList'
 [void]$topic.Items.Add('全部主题')
 @($items | ForEach-Object topic | Sort-Object -Unique)|ForEach-Object{[void]$topic.Items.Add($_)}
-$topic.SelectedIndex=0;$form.Controls.Add($topic)
+$topic.SelectedIndex=0;$filterPanel.Controls.Add($topic)
 $online = New-Object System.Windows.Forms.Button
-$online.Text='搜索官方索引';$online.SetBounds(940,20,140,32);$form.Controls.Add($online)
+$online.Text='搜索官方来源';$online.SetBounds(1010,34,240,37);$filterPanel.Controls.Add($online)
 
 $grid = New-Object System.Windows.Forms.DataGridView
-$grid.SetBounds(20,70,1060,485)
+$grid.SetBounds(24,194,1232,466)
 $grid.Anchor='Top,Bottom,Left,Right'
 $grid.ReadOnly=$true;$grid.AllowUserToAddRows=$false;$grid.AllowUserToDeleteRows=$false
 $grid.SelectionMode='FullRowSelect';$grid.MultiSelect=$false;$grid.AutoSizeColumnsMode='Fill'
 $grid.BackgroundColor=[System.Drawing.Color]::White
-$grid.BorderStyle='FixedSingle';$grid.RowHeadersVisible=$false
-$grid.RowTemplate.Height=30;$grid.ColumnHeadersHeight=36
+$grid.BorderStyle='None';$grid.RowHeadersVisible=$false
+$grid.RowTemplate.Height=34;$grid.ColumnHeadersHeight=42
+$grid.ColumnHeadersBorderStyle='None';$grid.CellBorderStyle='SingleHorizontal'
 $grid.EnableHeadersVisualStyles=$false
 $grid.ColumnHeadersDefaultCellStyle.BackColor=[System.Drawing.Color]::FromArgb(19,77,82)
 $grid.ColumnHeadersDefaultCellStyle.ForeColor=[System.Drawing.Color]::White
 $grid.AlternatingRowsDefaultCellStyle.BackColor=[System.Drawing.Color]::FromArgb(241,247,247)
 $grid.DefaultCellStyle.SelectionBackColor=[System.Drawing.Color]::FromArgb(26,105,111)
+$grid.DefaultCellStyle.SelectionForeColor=[System.Drawing.Color]::White
+$grid.DefaultCellStyle.Padding=New-Object System.Windows.Forms.Padding(6,0,6,0)
 @('国家/地区','车型','主题','编号','法规名称','来源','文件方式')|ForEach-Object{[void]$grid.Columns.Add($_,$_)}
 $grid.Columns[4].FillWeight=220
+$grid.Columns[0].FillWeight=85;$grid.Columns[1].FillWeight=110
+$grid.Columns[2].FillWeight=120;$grid.Columns[3].FillWeight=115
+$grid.Columns[5].FillWeight=135;$grid.Columns[6].FillWeight=85
 $form.Controls.Add($grid)
 
 $status = New-Object System.Windows.Forms.Label
-$status.SetBounds(20,575,1060,27);$status.Anchor='Bottom,Left,Right';$form.Controls.Add($status)
+$status.SetBounds(24,671,1232,28);$status.Anchor='Bottom,Left,Right'
+$status.ForeColor=[System.Drawing.Color]::FromArgb(73,92,99);$form.Controls.Add($status)
+$actionPanel=New-Object System.Windows.Forms.Panel
+$actionPanel.SetBounds(0,710,1280,66);$actionPanel.Anchor='Bottom,Left,Right'
+$actionPanel.BackColor=[System.Drawing.Color]::White;$form.Controls.Add($actionPanel)
 $read = New-Object System.Windows.Forms.Button
-$read.Text='阅读';$read.SetBounds(20,615,110,35);$read.Anchor='Bottom,Left';$form.Controls.Add($read)
+$read.Text='阅读原文';$read.SetBounds(24,14,138,38);$actionPanel.Controls.Add($read)
 $download = New-Object System.Windows.Forms.Button
-$download.Text='下载/导出';$download.SetBounds(145,615,130,35);$download.Anchor='Bottom,Left';$form.Controls.Add($download)
+$download.Text='下载 / 导出';$download.SetBounds(176,14,140,38);$actionPanel.Controls.Add($download)
 $openDir = New-Object System.Windows.Forms.Button
-$openDir.Text='刷新云端目录';$openDir.SetBounds(290,615,150,35);$openDir.Anchor='Bottom,Left';$form.Controls.Add($openDir)
+$openDir.Text='刷新云端目录';$openDir.SetBounds(330,14,150,38);$actionPanel.Controls.Add($openDir)
 $source = New-Object System.Windows.Forms.Button
-$source.Text='官方链接';$source.SetBounds(455,615,120,35);$source.Anchor='Bottom,Left';$form.Controls.Add($source)
+$source.Text='官方链接';$source.SetBounds(494,14,125,38);$actionPanel.Controls.Add($source)
 foreach($button in @($read,$download,$openDir,$source,$online)){
   $button.FlatStyle='Flat'
   $button.FlatAppearance.BorderSize=1
@@ -127,6 +191,20 @@ foreach($button in @($read,$download,$openDir,$source,$online)){
 }
 $read.BackColor=[System.Drawing.Color]::FromArgb(19,77,82)
 $read.ForeColor=[System.Drawing.Color]::White
+function Update-WindowLayout {
+  $w=$form.ClientSize.Width;$h=$form.ClientSize.Height
+  $hero.Width=$w;$filterPanel.Width=$w
+  $online.Left=$w-264;$online.Width=240
+  $topic.Left=$online.Left-200;$topicLabel.Left=$topic.Left
+  $vehicle.Left=$topic.Left-160;$vehicleLabel.Left=$vehicle.Left
+  $country.Left=$vehicle.Left-200;$countryLabel.Left=$country.Left
+  $search.Width=[Math]::Max(240,$country.Left-40);$searchLabel.Width=$search.Width
+  $grid.SetBounds(24,194,[Math]::Max(600,$w-48),[Math]::Max(250,$h-322))
+  $status.SetBounds(24,$h-119,[Math]::Max(600,$w-48),28)
+  $actionPanel.SetBounds(0,$h-68,$w,68)
+}
+$form.Add_Resize({Update-WindowLayout})
+Update-WindowLayout
 $searchTimer=New-Object System.Windows.Forms.Timer
 $searchTimer.Interval=250
 $searchTimer.Add_Tick({$searchTimer.Stop();Refresh-Grid})
@@ -154,6 +232,7 @@ function Refresh-Grid {
     $grid.Rows[$index].Tag=$item
   }
   $available=@($items|Where-Object {Is-ReadableEntry $_}).Count
+  $countBadge.Text="$available 条官方资料"
   $warning=if($script:catalogErrors.Count){' · 部分云端分片加载失败，请刷新'}else{''}
   $status.Text="匹配 $($grid.Rows.Count) / 可阅读 $available 条 · 双击阅读$warning"
 }
