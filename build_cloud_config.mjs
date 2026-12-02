@@ -9,6 +9,7 @@ const selected=[
   'catalog-india-ais.json',
   'catalog-eu-cellar.json',
   'catalog-eu-eurovoc.json',
+  'catalog-eu-transport.json',
   'catalog.json',
   ...names.filter(name=>prefixes.some(prefix=>name.startsWith(prefix))).sort(),
   'catalog-australia-adr.json',
