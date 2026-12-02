@@ -233,6 +233,23 @@ function Show-Reader($item) {
   } else {
     try {Ensure-ReaderSdk}
     catch {[System.Windows.Forms.MessageBox]::Show('内嵌阅读器初始化失败：'+$_.Exception.Message,'阅读')|Out-Null;return}
+    $readerTempPdf=$null
+    $readerUrl=[string]$item.url
+    if($item.source -match '澳大利亚联邦法规登记册.*PDF API'){
+      $readerTempPdf=Join-Path $env:TEMP ('automotive-regulation-'+[Guid]::NewGuid().ToString('N')+'.pdf')
+      try{
+        $form.UseWaitCursor=$true
+        Invoke-WebRequest -Uri $item.url -OutFile $readerTempPdf -TimeoutSec 90 -UseBasicParsing|Out-Null
+        $file=[IO.File]::OpenRead($readerTempPdf)
+        try{$signature=New-Object byte[] 5;[void]$file.Read($signature,0,5)}finally{$file.Dispose()}
+        if([Text.Encoding]::ASCII.GetString($signature) -ne '%PDF-'){throw '官方接口未返回 PDF 文件'}
+        $readerUrl=([Uri]$readerTempPdf).AbsoluteUri
+      }catch{
+        if(Test-Path -LiteralPath $readerTempPdf){Remove-Item -LiteralPath $readerTempPdf -Force}
+        [System.Windows.Forms.MessageBox]::Show('官方 PDF 暂时无法读取：'+$_.Exception.Message,'阅读')|Out-Null
+        return
+      }finally{$form.UseWaitCursor=$false}
+    }
     $viewer=New-Object Microsoft.Web.WebView2.WinForms.WebView2
     $viewer.Dock='Fill';$reader.Controls.Add($viewer);$header.BringToFront()
     if($item.attachments -and @($item.attachments).Count -gt 1){
@@ -253,7 +270,7 @@ function Show-Reader($item) {
       $attachmentPicker.SelectedIndex=0
     }
     $viewer.Add_NavigationCompleted({if(-not $_.IsSuccess){$header.Text='官方页面加载失败；请检查网络或使用“官方链接”。'}})
-    $script:readerView=$viewer;$script:readerForm=$reader;$script:readerTarget=[string]$item.url
+    $script:readerView=$viewer;$script:readerForm=$reader;$script:readerTarget=$readerUrl
     $script:readerEnvironmentTask=$null;$script:readerInitTask=$null
     $reader.Add_Shown({
       $userData=Join-Path $env:LOCALAPPDATA 'AutomotiveRegulations\WebView2'
@@ -273,9 +290,11 @@ function Show-Reader($item) {
     })
     $timer.Start()
   }
-  [void]$reader.ShowDialog($form)
-  if($timer){$timer.Dispose()}
-  $reader.Dispose()
+  try{[void]$reader.ShowDialog($form)}finally{
+    if($timer){$timer.Dispose()}
+    $reader.Dispose()
+    if($readerTempPdf -and (Test-Path -LiteralPath $readerTempPdf)){Remove-Item -LiteralPath $readerTempPdf -Force}
+  }
 }
 function Save-Pdf($item) {
   if($item.apiTextUrl){
