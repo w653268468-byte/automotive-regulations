@@ -6,6 +6,7 @@ const prefixes=['catalog-fmcsa-','catalog-phmsa-','catalog-epa-','catalog-fr-','
 const selected=[
   'catalog-russia-southafrica-fulltext.json',
   'catalog-south-africa-traffic.json',
+  'catalog-india-ais.json',
   'catalog-eu-cellar.json',
   'catalog-eu-eurovoc.json',
   'catalog.json',
