@@ -1,0 +1,31 @@
+name: Build Windows desktop application
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'DesktopLauncher.cs'
+      - '构建EXE.ps1'
+      - '法规检索桌面版.ps1'
+      - '.github/workflows/build-desktop.yml'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile the Windows EXE launcher
+        shell: powershell
+        run: powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\构建EXE.ps1
+      - name: Upload desktop package
+        uses: actions/upload-artifact@v4
+        with:
+          name: automotive-regulations-windows
+          path: |
+            汽车法规检索.exe
+            法规检索桌面版.ps1
+            cloud-config.json
+            sources.json
+          if-no-files-found: error
+
