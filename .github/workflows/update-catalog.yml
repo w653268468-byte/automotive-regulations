@@ -30,6 +30,10 @@ jobs:
               failed=1
             fi
           done
+          if ! pwsh -NoProfile -File sync_india_ais.ps1; then
+            echo "::warning::sync_india_ais.ps1 failed; continuing with other sources"
+            failed=1
+          fi
           node build_cloud_config.mjs
           echo "sync_failed=$failed" >> "$GITHUB_ENV"
       - name: Commit changed indexes
