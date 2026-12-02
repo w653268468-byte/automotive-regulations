@@ -5,6 +5,7 @@ const names=fs.readdirSync('.').filter(name=>name.endsWith('.json'));
 const prefixes=['catalog-fmcsa-','catalog-nhtsa-','catalog-phmsa-','catalog-epa-','catalog-fr-','catalog-brazil-','catalog-australia-federal-'];
 const selected=[
   'catalog-russia-southafrica-fulltext.json',
+  'catalog-eaeu-vehicles.json',
   'catalog-south-africa-traffic.json',
   'catalog-india-ais.json',
   'catalog-germany-laws.json',
