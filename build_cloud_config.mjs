@@ -13,6 +13,7 @@ const selected=[
   'catalog-germany-laws.json',
   'catalog-us-fuels.json',
   'catalog-china-fulltext.json',
+  'catalog-china-dynamics.json',
   'catalog-us-agency-rules-1.json',
   'catalog-eu-cellar.json',
   'catalog-eu-eurovoc.json',
