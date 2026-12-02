@@ -252,6 +252,24 @@
     "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
   },
   {
+    "id": "jp-elaws-332AC0000000106",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "昭和三十二年法律第百六号",
+    "title": "駐車場法",
+    "url": "https://laws.e-gov.go.jp/law/332AC0000000106",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/332AC0000000106",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
     "id": "jp-elaws-334AC0000000136",
     "country": "日本",
     "topic": "汽车与道路运输法规",
@@ -342,6 +360,24 @@
     "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
   },
   {
+    "id": "jp-elaws-341AC0000000045",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "昭和四十一年法律第四十五号",
+    "title": "交通安全施設等整備事業の推進に関する法律",
+    "url": "https://laws.e-gov.go.jp/law/341AC0000000045",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/341AC0000000045",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
     "id": "jp-elaws-342AC1000000131",
     "country": "日本",
     "topic": "汽车与道路运输法规",
@@ -349,6 +385,24 @@
     "title": "土砂等を運搬する大型自動車による交通事故の防止等に関する特別措置法",
     "url": "https://laws.e-gov.go.jp/law/342AC1000000131",
     "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/342AC1000000131",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
+    "id": "jp-elaws-345AC0000000110",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "昭和四十五年法律第百十号",
+    "title": "交通安全対策基本法",
+    "url": "https://laws.e-gov.go.jp/law/345AC0000000110",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/345AC0000000110",
     "source": "日本 e-Gov 法令检索",
     "kind": "page",
     "vehicles": [
@@ -421,6 +475,24 @@
     "title": "貨物自動車運送事業法",
     "url": "https://laws.e-gov.go.jp/law/401AC0000000083",
     "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/401AC0000000083",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
+    "id": "jp-elaws-402AC0000000055",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "平成二年法律第五十五号",
+    "title": "スパイクタイヤ粉じんの発生の防止に関する法律",
+    "url": "https://laws.e-gov.go.jp/law/402AC0000000055",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/402AC0000000055",
     "source": "日本 e-Gov 法令检索",
     "kind": "page",
     "vehicles": [
@@ -900,6 +972,24 @@
     "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
   },
   {
+    "id": "jp-elaws-332CO0000000340",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "昭和三十二年政令第三百四十号",
+    "title": "駐車場法施行令",
+    "url": "https://laws.e-gov.go.jp/law/332CO0000000340",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/332CO0000000340",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
     "id": "jp-elaws-334CO0000000320",
     "country": "日本",
     "topic": "汽车与道路运输法规",
@@ -925,6 +1015,24 @@
     "title": "道路交通法施行令",
     "url": "https://laws.e-gov.go.jp/law/335CO0000000270",
     "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/335CO0000000270",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
+    "id": "jp-elaws-336CO0000000265",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "昭和三十六年政令第二百六十五号",
+    "title": "車両制限令",
+    "url": "https://laws.e-gov.go.jp/law/336CO0000000265",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/336CO0000000265",
     "source": "日本 e-Gov 法令检索",
     "kind": "page",
     "vehicles": [
@@ -990,6 +1098,24 @@
     "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
   },
   {
+    "id": "jp-elaws-341CO0000000103",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "昭和四十一年政令第百三号",
+    "title": "交通安全施設等整備事業の推進に関する法律施行令",
+    "url": "https://laws.e-gov.go.jp/law/341CO0000000103",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/341CO0000000103",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
     "id": "jp-elaws-342CO0000000363",
     "country": "日本",
     "topic": "汽车与道路运输法规",
@@ -997,6 +1123,24 @@
     "title": "土砂等を運搬する大型自動車による交通事故の防止等に関する特別措置法施行令",
     "url": "https://laws.e-gov.go.jp/law/342CO0000000363",
     "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/342CO0000000363",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
+    "id": "jp-elaws-345CO0000000175",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "昭和四十五年政令第百七十五号",
+    "title": "交通安全対策基本法施行令",
+    "url": "https://laws.e-gov.go.jp/law/345CO0000000175",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/345CO0000000175",
     "source": "日本 e-Gov 法令检索",
     "kind": "page",
     "vehicles": [
@@ -1062,6 +1206,24 @@
     "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
   },
   {
+    "id": "jp-elaws-358CO0000000104",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "昭和五十八年政令第百四号",
+    "title": "交通安全対策特別交付金等に関する政令",
+    "url": "https://laws.e-gov.go.jp/law/358CO0000000104",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/358CO0000000104",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
     "id": "jp-elaws-402CO0000000213",
     "country": "日本",
     "topic": "汽车与道路运输法规",
@@ -1069,6 +1231,24 @@
     "title": "貨物自動車運送事業法の施行に伴う経過措置に関する政令",
     "url": "https://laws.e-gov.go.jp/law/402CO0000000213",
     "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/402CO0000000213",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
+    "id": "jp-elaws-402CO0000000371",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "平成二年政令第三百七十一号",
+    "title": "スパイクタイヤ粉じんの発生の防止に関する法律施行令",
+    "url": "https://laws.e-gov.go.jp/law/402CO0000000371",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/402CO0000000371",
     "source": "日本 e-Gov 法令检索",
     "kind": "page",
     "vehicles": [
@@ -1213,24 +1393,6 @@
     "title": "特定特殊自動車排出ガスの規制等に関する法律施行令",
     "url": "https://laws.e-gov.go.jp/law/418CO0000000062",
     "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/418CO0000000062",
-    "source": "日本 e-Gov 法令检索",
-    "kind": "page",
-    "vehicles": [
-      "乘用车",
-      "商用车",
-      "摩托车"
-    ],
-    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
-    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
-  },
-  {
-    "id": "jp-elaws-419CO0000000287",
-    "country": "日本",
-    "topic": "汽车与道路运输法规",
-    "code": "平成十九年政令第二百八十七号",
-    "title": "自転車競技法及び小型自動車競走法の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令",
-    "url": "https://laws.e-gov.go.jp/law/419CO0000000287",
-    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/419CO0000000287",
     "source": "日本 e-Gov 法令检索",
     "kind": "page",
     "vehicles": [
@@ -1746,6 +1908,24 @@
     "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
   },
   {
+    "id": "jp-elaws-335M50000802001",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "昭和三十五年総理府・運輸省令第一号",
+    "title": "故障車両の整備確認の手続等に関する命令",
+    "url": "https://laws.e-gov.go.jp/law/335M50000802001",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/335M50000802001",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
     "id": "jp-elaws-337M50000800049",
     "country": "日本",
     "topic": "汽车与道路运输法规",
@@ -1843,6 +2023,24 @@
     "title": "道路交通に関する条約の実施に伴う道路運送車両法の特例等に関する法律施行規則",
     "url": "https://laws.e-gov.go.jp/law/339M50000800063",
     "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/339M50000800063",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
+    "id": "jp-elaws-341M50004002001",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "昭和四十一年総理府・建設省令第一号",
+    "title": "交通安全施設等整備事業の推進に関する法律施行規則",
+    "url": "https://laws.e-gov.go.jp/law/341M50004002001",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/341M50004002001",
     "source": "日本 e-Gov 法令检索",
     "kind": "page",
     "vehicles": [
@@ -2160,6 +2358,24 @@
     "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
   },
   {
+    "id": "jp-elaws-362M50000008013",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "昭和六十二年自治省令第十三号",
+    "title": "交通安全対策特別交付金の算定に関する省令",
+    "url": "https://laws.e-gov.go.jp/law/362M50000008013",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/362M50000008013",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
     "id": "jp-elaws-402M50000800021",
     "country": "日本",
     "topic": "汽车与道路运输法规",
@@ -2203,6 +2419,24 @@
     "title": "貨物自動車運送事業報告規則",
     "url": "https://laws.e-gov.go.jp/law/402M50000800033",
     "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/402M50000800033",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
+    "id": "jp-elaws-403M50000002006",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "平成三年総理府令第六号",
+    "title": "スパイクタイヤ粉じんの発生の防止に関する法律施行規則",
+    "url": "https://laws.e-gov.go.jp/law/403M50000002006",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/403M50000002006",
     "source": "日本 e-Gov 法令检索",
     "kind": "page",
     "vehicles": [
@@ -2293,6 +2527,24 @@
     "title": "騒音規制法第十七条第一項の規定に基づく指定地域内における自動車騒音の限度を定める省令",
     "url": "https://laws.e-gov.go.jp/law/412M50000002015",
     "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/412M50000002015",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
+    "id": "jp-elaws-412M50004800012",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "平成十二年運輸省・建設省令第十二号",
+    "title": "駐車場法施行規則",
+    "url": "https://laws.e-gov.go.jp/law/412M50004800012",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/412M50004800012",
     "source": "日本 e-Gov 法令检索",
     "kind": "page",
     "vehicles": [
@@ -2682,6 +2934,60 @@
     "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
   },
   {
+    "id": "jp-elaws-418M60000800111",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "平成十八年国土交通省令第百十一号",
+    "title": "移動等円滑化のために必要な旅客施設又は車両等の構造及び設備並びに旅客施設及び車両等を使用した役務の提供の方法に関する基準を定める省令",
+    "url": "https://laws.e-gov.go.jp/law/418M60000800111",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/418M60000800111",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
+    "id": "jp-elaws-418M60000800112",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "平成十八年国土交通省令第百十二号",
+    "title": "移動等円滑化のために必要な特定路外駐車場の構造及び設備に関する基準を定める省令",
+    "url": "https://laws.e-gov.go.jp/law/418M60000800112",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/418M60000800112",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
+    "id": "jp-elaws-418M60000800116",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "平成十八年国土交通省令第百十六号",
+    "title": "移動等円滑化のために必要な道路の構造及び旅客特定車両停留施設を使用した役務の提供の方法に関する基準を定める省令",
+    "url": "https://laws.e-gov.go.jp/law/418M60000800116",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/418M60000800116",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
     "id": "jp-elaws-419M60001FFA003",
     "country": "日本",
     "topic": "汽车与道路运输法规",
@@ -2725,6 +3031,24 @@
     "title": "総合特別区域法に基づく道路運送車両法の特例に関する省令",
     "url": "https://laws.e-gov.go.jp/law/426M60000800013",
     "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/426M60000800013",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
+    "id": "jp-elaws-426M60000008023",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "平成二十六年総務省令第二十三号",
+    "title": "特定駐車場における必要とされる防火安全性能を有する消防の用に供する設備等に関する省令",
+    "url": "https://laws.e-gov.go.jp/law/426M60000008023",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/426M60000008023",
     "source": "日本 e-Gov 法令检索",
     "kind": "page",
     "vehicles": [
@@ -2797,6 +3121,24 @@
     "title": "自動車の特定改造等の許可に関する省令",
     "url": "https://laws.e-gov.go.jp/law/502M60000800066",
     "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/502M60000800066",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
+    "id": "jp-elaws-502M60000800091",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "令和二年国土交通省令第九十一号",
+    "title": "特定車両停留施設の構造及び設備の基準を定める省令",
+    "url": "https://laws.e-gov.go.jp/law/502M60000800091",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/502M60000800091",
     "source": "日本 e-Gov 法令检索",
     "kind": "page",
     "vehicles": [
@@ -3042,6 +3384,24 @@
     "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
   },
   {
+    "id": "jp-elaws-402M50400000007",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "平成二年国家公安委員会規則第七号",
+    "title": "地域交通安全活動推進委員及び地域交通安全活動推進委員協議会に関する規則",
+    "url": "https://laws.e-gov.go.jp/law/402M50400000007",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/402M50400000007",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
     "id": "jp-elaws-403M50400000001",
     "country": "日本",
     "topic": "汽车与道路运输法规",
@@ -3078,6 +3438,42 @@
     "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
   },
   {
+    "id": "jp-elaws-406M50400000005",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "平成六年国家公安委員会規則第五号",
+    "title": "外国等の行政庁等の免許に係る運転免許証の日本語による翻訳文を作成する能力を有する法人の指定に関する規則",
+    "url": "https://laws.e-gov.go.jp/law/406M50400000005",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/406M50400000005",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
+    "id": "jp-elaws-406M50400000004",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "平成六年国家公安委員会規則第四号",
+    "title": "運転免許に係る講習等に関する規則",
+    "url": "https://laws.e-gov.go.jp/law/406M50400000004",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/406M50400000004",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
     "id": "jp-elaws-406M50400000027",
     "country": "日本",
     "topic": "汽车与道路运输法规",
@@ -3085,6 +3481,24 @@
     "title": "道路交通法の規定に基づく意見の聴取及び弁明の機会の付与に関する規則",
     "url": "https://laws.e-gov.go.jp/law/406M50400000027",
     "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/406M50400000027",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
+    "id": "jp-elaws-410M50400000003",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "平成十年国家公安委員会規則第三号",
+    "title": "交通安全活動推進センターに関する規則",
+    "url": "https://laws.e-gov.go.jp/law/410M50400000003",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/410M50400000003",
     "source": "日本 e-Gov 法令检索",
     "kind": "page",
     "vehicles": [
@@ -3114,6 +3528,24 @@
     "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
   },
   {
+    "id": "jp-elaws-412M50400000004",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "平成十二年国家公安委員会規則第四号",
+    "title": "運転免許取得者等教育の認定に関する規則",
+    "url": "https://laws.e-gov.go.jp/law/412M50400000004",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/412M50400000004",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
     "id": "jp-elaws-414M60400000011",
     "country": "日本",
     "topic": "汽车与道路运输法规",
@@ -3121,6 +3553,24 @@
     "title": "国家公安委員会関係自動車運転代行業の業務の適正化に関する法律施行規則",
     "url": "https://laws.e-gov.go.jp/law/414M60400000011",
     "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/414M60400000011",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
+    "id": "jp-elaws-414M60400000014",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "平成十四年国家公安委員会規則第十四号",
+    "title": "運転免許の拒否等の処分の基準に係る身体の障害の程度を定める規則",
+    "url": "https://laws.e-gov.go.jp/law/414M60400000014",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/414M60400000014",
     "source": "日本 e-Gov 法令检索",
     "kind": "page",
     "vehicles": [
@@ -3168,6 +3618,24 @@
     "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
   },
   {
+    "id": "jp-elaws-504M60400000008",
+    "country": "日本",
+    "topic": "汽车与道路运输法规",
+    "code": "令和四年国家公安委員会規則第八号",
+    "title": "運転免許取得者等検査の認定に関する規則",
+    "url": "https://laws.e-gov.go.jp/law/504M60400000008",
+    "apiTextUrl": "https://laws.e-gov.go.jp/api/1/lawdata/504M60400000008",
+    "source": "日本 e-Gov 法令检索",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方法令全文；车型适用性和施行日期以原文为准。",
+    "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
+  },
+  {
     "id": "jp-elaws-504M60400000004",
     "country": "日本",
     "topic": "汽车与道路运输法规",
@@ -3186,3 +3654,4 @@
     "catalogSource": "https://laws.e-gov.go.jp/api/1/lawlists/1"
   }
 ]
+
