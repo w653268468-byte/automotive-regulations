@@ -1,0 +1,230 @@
+[
+  {
+    "id": "cn-law-1",
+    "country": "中国",
+    "topic": "交通安全",
+    "code": "道路交通安全法",
+    "title": "中华人民共和国道路交通安全法",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_79dc72ea621f4a9b8adec327abf5d0e1.html",
+    "source": "国家市场监管总局官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方公开全文；修订和现行效力请以发布机关最新页面为准。"
+  },
+  {
+    "id": "cn-law-2",
+    "country": "中国",
+    "topic": "交通安全",
+    "code": "道路交通安全法实施条例",
+    "title": "中华人民共和国道路交通安全法实施条例",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_92d27a3736be4585af2357930349374c.html",
+    "source": "国家市场监管总局官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方公开全文；修订和现行效力请以发布机关最新页面为准。"
+  },
+  {
+    "id": "cn-law-3",
+    "country": "中国",
+    "topic": "车辆生产与准入",
+    "code": "工信部令第50号",
+    "title": "道路机动车辆生产企业及产品准入管理办法",
+    "url": "https://www.miit.gov.cn/gyhxxhb/jgsj/cyzcyfgs/bmgz/jdcjxl/art/2018/art_9672933044d04df983d08fdea4bddeac.html",
+    "source": "工业和信息化部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方公开全文；修订和现行效力请以发布机关最新页面为准。"
+  },
+  {
+    "id": "cn-law-4",
+    "country": "中国",
+    "topic": "新能源汽车准入",
+    "code": "工信部令第39号",
+    "title": "新能源汽车生产企业及产品准入管理规定",
+    "url": "https://www.miit.gov.cn/gyhxxhb/jgsj/cyzcyfgs/bmgz/jdcjxl/art/2020/art_530f18ac6d234b6fb178129b2c8bbdc2.html",
+    "source": "工业和信息化部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开全文；修订和现行效力请以发布机关最新页面为准。"
+  },
+  {
+    "id": "cn-law-5",
+    "country": "中国",
+    "topic": "燃料经济性",
+    "code": "工信部等令第44号",
+    "title": "乘用车企业平均燃料消耗量与新能源汽车积分并行管理办法",
+    "url": "https://www.miit.gov.cn/zcfg/jdcjxl/art/2023/art_6641aacdfd2041c692ecc06bcc93f5d2.html",
+    "source": "工业和信息化部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车"
+    ],
+    "note": "官方公开全文；修订和现行效力请以发布机关最新页面为准。"
+  },
+  {
+    "id": "cn-law-6",
+    "country": "中国",
+    "topic": "动力电池回收",
+    "code": "新能源汽车废旧动力电池回收和综合利用管理暂行办法",
+    "title": "新能源汽车废旧动力电池回收和综合利用管理暂行办法",
+    "url": "https://www.miit.gov.cn/zcfg/jdcjxl/art/2026/art_640a0abfac6549feb6ead9c591b7680d.html",
+    "source": "工业和信息化部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开全文；修订和现行效力请以发布机关最新页面为准。"
+  },
+  {
+    "id": "cn-law-7",
+    "country": "中国",
+    "topic": "车辆生产与准入",
+    "code": "新建纯电动乘用车企业管理规定",
+    "title": "新建纯电动乘用车企业管理规定",
+    "url": "https://www.miit.gov.cn/gyhxxhb/jgsj/cyzcyfgs/bmgz/jdcjxl/art/2015/art_62e1e0acfd2044c1b6c22e55de1f43c5.html",
+    "source": "工业和信息化部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车"
+    ],
+    "note": "官方公开全文；修订和现行效力请以发布机关最新页面为准。"
+  },
+  {
+    "id": "cn-law-8",
+    "country": "中国",
+    "topic": "产业政策",
+    "code": "汽车产业发展政策",
+    "title": "汽车产业发展政策",
+    "url": "https://wap.miit.gov.cn/zwgk/zcwj/flfg/art/2020/art_649622639e3a448aae22d70fa8cc2009.html",
+    "source": "工业和信息化部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方公开全文；修订和现行效力请以发布机关最新页面为准。"
+  },
+  {
+    "id": "cn-law-9",
+    "country": "中国",
+    "topic": "汽车数据与网络安全",
+    "code": "汽车数据安全管理若干规定（试行）",
+    "title": "汽车数据安全管理若干规定（试行）",
+    "url": "https://wap.miit.gov.cn/gyhxxhb/jgsj/cyzcyfgs/bmgz/xxtxl/art/2022/art_6c31c457291248cc9f95d1dd5f9979c3.html",
+    "source": "工业和信息化部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开全文；修订和现行效力请以发布机关最新页面为准。"
+  },
+  {
+    "id": "cn-law-10",
+    "country": "中国",
+    "topic": "车辆生产与准入",
+    "code": "乘用车生产企业及产品准入管理规则",
+    "title": "乘用车生产企业及产品准入管理规则",
+    "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2020/art_884c69a0ddba4d7f97180bda91bb1b3f.html",
+    "source": "工业和信息化部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车"
+    ],
+    "note": "官方公开全文；修订和现行效力请以发布机关最新页面为准。"
+  },
+  {
+    "id": "cn-law-11",
+    "country": "中国",
+    "topic": "车辆召回",
+    "code": "国务院令第626号",
+    "title": "缺陷汽车产品召回管理条例",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zlfzs/art/2023/art_564f8622288c4eb09f0b77df10c092f9.html",
+    "source": "国家市场监管总局官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开全文；修订和现行效力请以发布机关最新页面为准。"
+  },
+  {
+    "id": "cn-law-12",
+    "country": "中国",
+    "topic": "车辆召回",
+    "code": "质检总局令第176号",
+    "title": "缺陷汽车产品召回管理条例实施办法",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_e99c10ddbe3d489a935530e5caa8b264.html",
+    "source": "国家市场监管总局官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开全文；修订和现行效力请以发布机关最新页面为准。"
+  },
+  {
+    "id": "cn-law-13",
+    "country": "中国",
+    "topic": "排放与召回",
+    "code": "市场监管总局等令第40号",
+    "title": "机动车排放召回管理规定",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_c3eebf22eafe40a28964c200082f7d5b.html",
+    "source": "国家市场监管总局官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方公开全文；修订和现行效力请以发布机关最新页面为准。"
+  },
+  {
+    "id": "cn-law-14",
+    "country": "中国",
+    "topic": "售后与三包",
+    "code": "市场监管总局令第43号",
+    "title": "家用汽车产品修理更换退货责任规定",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_6be7658b4a754005b6c6c25f137076ee.html",
+    "source": "国家市场监管总局官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车"
+    ],
+    "note": "官方公开全文；修订和现行效力请以发布机关最新页面为准。"
+  },
+  {
+    "id": "cn-law-15",
+    "country": "中国",
+    "topic": "报废回收",
+    "code": "国务院令第715号",
+    "title": "报废机动车回收管理办法",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_b77eb0f24b084d0983ccba6a5b714d3c.html",
+    "source": "国家市场监管总局官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方公开全文；修订和现行效力请以发布机关最新页面为准。"
+  }
+]
+
