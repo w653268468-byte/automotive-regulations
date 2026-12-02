@@ -12,6 +12,7 @@ const selected=[
   'catalog-india-ais.json',
   'catalog-germany-laws.json',
   'catalog-us-fuels.json',
+  'catalog-china-fulltext.json',
   'catalog-us-agency-rules-1.json',
   'catalog-eu-cellar.json',
   'catalog-eu-eurovoc.json',
