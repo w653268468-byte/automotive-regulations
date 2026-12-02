@@ -22,7 +22,7 @@ jobs:
           for script in \
             sync_ecfr.mjs sync_epa.mjs sync_fmcsa.mjs sync_ecfr_extended.mjs sync_ecfr_fuels.mjs \
             sync_federal_register.mjs sync_brazil_contran.mjs \
-            sync_australia_adr.mjs sync_saudi_technical.mjs \
+            sync_australia_adr.mjs sync_australia_federal.mjs sync_saudi_technical.mjs \
             sync_japan_elaws.mjs sync_canada_laws.mjs sync_spain_boe.mjs \
             sync_eu_cellar.mjs sync_eu_eurovoc.mjs sync_eu_transport.mjs \
             sync_south_africa_traffic.mjs sync_vietnam_register.mjs; do
