@@ -15,6 +15,7 @@ const selected=[
   'catalog-australia-adr.json',
   'catalog-saudi-technical.json',
   'catalog-vietnam-fulltext.json',
+  'catalog-vietnam-register.json',
   'catalog-japan-elaws.json',
   'catalog-canada-laws.json',
   'catalog-spain-boe.json',
