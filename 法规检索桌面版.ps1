@@ -4,21 +4,6 @@ $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 $configPath = Join-Path $root 'cloud-config.json'
 $config = Get-Content -LiteralPath $configPath -Raw -Encoding UTF8 | ConvertFrom-Json
-$loading=New-Object System.Windows.Forms.Form
-$loading.Text='汽车法规检索 · 正在连接云端'
-$loading.Size=New-Object System.Drawing.Size(440,180)
-$loading.StartPosition='CenterScreen';$loading.FormBorderStyle='FixedDialog'
-$loading.MaximizeBox=$false;$loading.MinimizeBox=$false
-$loading.BackColor=[System.Drawing.Color]::FromArgb(18,57,64)
-$loadingTitle=New-Object System.Windows.Forms.Label
-$loadingTitle.Text='汽车行业法规库';$loadingTitle.ForeColor=[System.Drawing.Color]::White
-$loadingTitle.Font=New-Object System.Drawing.Font('Microsoft YaHei UI',16,[System.Drawing.FontStyle]::Bold)
-$loadingTitle.SetBounds(24,27,380,35);$loading.Controls.Add($loadingTitle)
-$loadingMessage=New-Object System.Windows.Forms.Label
-$loadingMessage.Text='正在读取云端官方原文目录，请稍候…'
-$loadingMessage.ForeColor=[System.Drawing.Color]::FromArgb(198,226,224)
-$loadingMessage.SetBounds(26,78,380,27);$loading.Controls.Add($loadingMessage)
-$loading.Show();[System.Windows.Forms.Application]::DoEvents()
 function Convert-JsonEntries($json) {
   $parsed = ConvertFrom-Json -InputObject $json
   foreach($entry in $parsed) { Write-Output $entry }
@@ -83,15 +68,19 @@ function Get-AllCatalog {
   $client.Dispose()
   if($seen.Count -eq 0){throw ('云端目录均无法读取：'+($script:catalogErrors -join '；'))}
 }
-if ($config.catalogUrl -or $config.catalogUrls) {
-  try { $items = @(Get-AllCatalog) }
-  catch { $loading.Close();[System.Windows.Forms.MessageBox]::Show("云端目录连接失败：$($_.Exception.Message)",'连接失败')|Out-Null; exit 1 }
-} else {
-  $items = @(Convert-JsonEntries (Get-Content -LiteralPath (Join-Path $root 'catalog.json') -Raw -Encoding UTF8))
+$snapshotPath=Join-Path $root 'catalog-snapshot.json.gz'
+if(-not (Test-Path -LiteralPath $snapshotPath)){
+  [System.Windows.Forms.MessageBox]::Show('缺少法规目录快照。请完整解压软件压缩包后再打开 EXE。','文件不完整')|Out-Null
+  exit 1
 }
-try { $sources = @(Get-CloudCatalog $config.sourcesUrl) }
-catch { $sources = @(Convert-JsonEntries (Get-Content -LiteralPath (Join-Path $root 'sources.json') -Raw -Encoding UTF8)) }
-$loading.Close();$loading.Dispose()
+$snapshotStream=[IO.File]::OpenRead($snapshotPath)
+try{
+  $gzip=New-Object IO.Compression.GZipStream($snapshotStream,[IO.Compression.CompressionMode]::Decompress)
+  $reader=New-Object IO.StreamReader($gzip,[Text.Encoding]::UTF8)
+  try{$items=@(Convert-JsonEntries $reader.ReadToEnd())}finally{$reader.Dispose()}
+}finally{$snapshotStream.Dispose()}
+$sources=@(Convert-JsonEntries (Get-Content -LiteralPath (Join-Path $root 'sources.json') -Raw -Encoding UTF8))
+$script:catalogErrors=@()
 
 $form = New-Object System.Windows.Forms.Form
 $form.Text = '汽车行业法规检索 · 桌面版'
@@ -460,7 +449,46 @@ $read.Add_Click({$item=Selected-Item;if($item){Show-Reader $item}})
 $download.Add_Click({$item=Selected-Item;if($item){Save-Pdf $item}})
 $source.Add_Click({$item=Selected-Item;if($item){Open-Url $item.url}})
 $online.Add_Click({Search-Official})
-$openDir.Add_Click({if($config.catalogUrl -or $config.catalogUrls){try{$script:items=@(Get-AllCatalog);$script:sources=@(Get-CloudCatalog $config.sourcesUrl);foreach($name in @((@($script:items|ForEach-Object country)+@($script:sources|ForEach-Object country))|Sort-Object -Unique)){if(-not $country.Items.Contains($name)){[void]$country.Items.Add($name)}};foreach($name in @($script:items|ForEach-Object topic|Sort-Object -Unique)){if(-not $topic.Items.Contains($name)){[void]$topic.Items.Add($name)}};Refresh-Grid}catch{[System.Windows.Forms.MessageBox]::Show($_.Exception.Message,'刷新失败')|Out-Null}}else{[System.Windows.Forms.MessageBox]::Show('尚未配置 GitHub 云端目录。','提示')|Out-Null}})
+$refreshTimer=New-Object System.Windows.Forms.Timer
+$refreshTimer.Interval=750
+$script:refreshJob=$null
+function Start-CloudRefresh {
+  if($script:refreshJob -and $script:refreshJob.State -eq 'Running'){return}
+  if(-not ($config.catalogUrl -or $config.catalogUrls)){return}
+  $openDir.Enabled=$false
+  $status.Text='已载入内置目录 · 正在后台检查云端更新，阅读和搜索可正常使用'
+  $catalogFunction=${function:Get-AllCatalog}.ToString()
+  $convertFunction=${function:Convert-JsonEntries}.ToString()
+  $script:refreshJob=Start-Job -ScriptBlock {
+    param($catalogConfig,$catalogFunction,$convertFunction)
+    $config=$catalogConfig
+    Set-Item function:\Get-AllCatalog ([ScriptBlock]::Create($catalogFunction))
+    Set-Item function:\Convert-JsonEntries ([ScriptBlock]::Create($convertFunction))
+    $entries=@(Get-AllCatalog)
+    [pscustomobject]@{Entries=$entries;Errors=@($script:catalogErrors)}
+  } -ArgumentList $config,$catalogFunction,$convertFunction
+  $refreshTimer.Start()
+}
+$refreshTimer.Add_Tick({
+  if(-not $script:refreshJob -or $script:refreshJob.State -eq 'Running'){return}
+  $refreshTimer.Stop();$openDir.Enabled=$true
+  try{
+    $payload=Receive-Job -Job $script:refreshJob -ErrorAction Stop
+    if(-not $payload -or @($payload.Errors).Count -gt 0){
+      $status.Text='云端更新暂时不完整，继续使用内置目录；可稍后点击刷新'
+    }else{
+      $script:items=@($payload.Entries)
+      foreach($name in @($script:items|Where-Object {Is-ReadableEntry $_}|ForEach-Object country|Sort-Object -Unique)){if(-not $country.Items.Contains($name)){[void]$country.Items.Add($name)}}
+      foreach($name in @($script:items|ForEach-Object topic|Sort-Object -Unique)){if(-not $topic.Items.Contains($name)){[void]$topic.Items.Add($name)}}
+      Refresh-Grid
+      $status.Text+=' · 云端已更新'
+    }
+  }catch{$status.Text='云端更新失败，继续使用内置目录；可稍后点击刷新'}
+  finally{Remove-Job -Job $script:refreshJob -Force -ErrorAction SilentlyContinue;$script:refreshJob=$null}
+})
+$openDir.Add_Click({Start-CloudRefresh})
+$form.Add_Shown({Start-CloudRefresh})
+$form.Add_FormClosing({$refreshTimer.Stop();if($script:refreshJob){Stop-Job -Job $script:refreshJob -ErrorAction SilentlyContinue;Remove-Job -Job $script:refreshJob -Force -ErrorAction SilentlyContinue}})
 Refresh-Grid
 [void]$form.ShowDialog()
 
