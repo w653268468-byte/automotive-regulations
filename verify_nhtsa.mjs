@@ -2,7 +2,7 @@ import fs from 'node:fs';
 const records=JSON.parse(fs.readFileSync('catalog-nhtsa-1.json'));
 const parts=[...new Set(records.map(x=>x.url.match(/part-(\d+)/)?.[1]))].filter(Boolean);
 let cursor=0;const failed=[],verified=new Set();
-async function worker(){while(cursor<parts.length){const part=parts[cursor++];const url=`https://www.ecfr.gov/api/versioner/v1/full/2026-11-30/title-49.xml?part=${part}`;try{
+async function worker(){while(cursor<parts.length){const part=parts[cursor++];const sample=records.find(x=>x.url.includes(`/part-${part}/`));const url=sample.apiTextUrl.replace(/&section=[^&]+/,'');try{
   const response=await fetch(url,{signal:AbortSignal.timeout(30000)});
   if(!response.ok){failed.push([part,response.status]);continue}
   const xml=await response.text();
