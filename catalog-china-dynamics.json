@@ -1,0 +1,18 @@
+[
+  {
+    "id": "cn-dynamics-ev-2023-32", "country": "中国", "topic": "动力性与整车性能", "code": "工信部等公告2023年第32号附件", "title": "新能源汽车产品技术要求（含纯电动乘用车30分钟最高车速要求）", "url": "https://wap.miit.gov.cn/cms_files/filemanager/1226211233/attach/202312/b78f1a68e62e45a59a14f6d6924c0fed.pdf", "source": "工业和信息化部官方附件 PDF", "kind": "pdf", "vehicles": ["乘用车", "商用车"], "note": "官方 PDF 已核验文件签名；适用范围和现行要求请结合发布公告核对。"
+  },
+  {
+    "id": "cn-dynamics-12544", "country": "中国", "topic": "动力性与整车性能", "code": "GB/T 12544-2012", "title": "汽车最高车速试验方法", "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=442FA2DAF82AB87E149EEF89FC2961A0", "source": "国家标准全文公开系统 · 在线预览", "kind": "preview", "vehicles": ["乘用车", "商用车"], "note": "官方页面提供在线预览入口；本站阅读可用性受官方服务限制，未计入已核验全文数。"
+  },
+  {
+    "id": "cn-dynamics-12539", "country": "中国", "topic": "动力性与整车性能", "code": "GB/T 12539-2018", "title": "汽车爬陡坡试验方法", "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2490654FA2B87349A14C3AB5877CDD1F", "source": "国家标准全文公开系统 · 在线预览", "kind": "preview", "vehicles": ["乘用车", "商用车"], "note": "官方页面提供在线预览入口；本站阅读可用性受官方服务限制，未计入已核验全文数。"
+  },
+  {
+    "id": "cn-dynamics-18276", "country": "中国", "topic": "动力性与整车性能", "code": "GB/T 18276-2017", "title": "汽车动力性台架试验方法和评价指标", "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FCEF94F8CFFE0A895E49363E3FE69FD1", "source": "国家标准全文公开系统 · 在线预览", "kind": "preview", "vehicles": ["乘用车", "商用车"], "note": "官方页面提供在线预览入口；本站阅读可用性受官方服务限制，未计入已核验全文数。"
+  },
+  {
+    "id": "cn-dynamics-12537", "country": "中国", "topic": "动力性与整车性能", "code": "GB/T 12537-1990", "title": "汽车牵引性能试验方法", "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=191EFE6A566A2F82926CAE1FEC36CDDB", "source": "国家标准全文公开系统 · 在线预览", "kind": "preview", "vehicles": ["乘用车", "商用车"], "note": "官方页面提供在线预览入口；本站阅读可用性受官方服务限制，未计入已核验全文数。"
+  }
+]
+
