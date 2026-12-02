@@ -7,6 +7,7 @@ on:
       - 'DesktopLauncher.cs'
       - '构建EXE.ps1'
       - '法规检索桌面版.ps1'
+      - 'build_desktop_snapshot.mjs'
       - '.github/workflows/build-desktop.yml'
   workflow_dispatch:
 
@@ -15,6 +16,11 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Build bundled catalog snapshot
+        run: node build_desktop_snapshot.mjs
       - name: Compile the Windows EXE launcher
         shell: pwsh
         run: ./构建EXE.ps1
@@ -27,5 +33,7 @@ jobs:
             法规检索桌面版.ps1
             cloud-config.json
             sources.json
+            catalog-snapshot.json.gz
+            发送给别人-使用说明.txt
           if-no-files-found: error
 
