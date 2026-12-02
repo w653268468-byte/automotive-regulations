@@ -1,4 +1,4 @@
-Add-Type -AssemblyName System.Windows.Forms
+﻿Add-Type -AssemblyName System.Windows.Forms
 Add-Type -AssemblyName System.Drawing
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
@@ -235,6 +235,23 @@ function Show-Reader($item) {
     catch {[System.Windows.Forms.MessageBox]::Show('内嵌阅读器初始化失败：'+$_.Exception.Message,'阅读')|Out-Null;return}
     $viewer=New-Object Microsoft.Web.WebView2.WinForms.WebView2
     $viewer.Dock='Fill';$reader.Controls.Add($viewer);$header.BringToFront()
+    if($item.attachments -and @($item.attachments).Count -gt 1){
+      $attachmentPicker=New-Object System.Windows.Forms.ComboBox
+      $attachmentPicker.Dock='Top';$attachmentPicker.Height=32
+      $attachmentPicker.DropDownStyle='DropDownList'
+      $attachmentPicker.Tag=@($item.attachments)
+      foreach($attachmentUrl in @($item.attachments)){
+        [void]$attachmentPicker.Items.Add(('附件 · '+([Uri]$attachmentUrl).Segments[-1]))
+      }
+      $attachmentPicker.Add_SelectedIndexChanged({
+        if($attachmentPicker.SelectedIndex -ge 0){
+          $script:readerTarget=[string]$attachmentPicker.Tag[$attachmentPicker.SelectedIndex]
+          if($script:readerView -and $script:readerView.CoreWebView2){$script:readerView.Source=[Uri]$script:readerTarget}
+        }
+      })
+      $reader.Controls.Add($attachmentPicker);$attachmentPicker.BringToFront();$header.BringToFront()
+      $attachmentPicker.SelectedIndex=0
+    }
     $viewer.Add_NavigationCompleted({if(-not $_.IsSuccess){$header.Text='官方页面加载失败；请检查网络或使用“官方链接”。'}})
     $script:readerView=$viewer;$script:readerForm=$reader;$script:readerTarget=[string]$item.url
     $script:readerEnvironmentTask=$null;$script:readerInitTask=$null
@@ -340,3 +357,4 @@ $online.Add_Click({Search-Official})
 $openDir.Add_Click({if($config.catalogUrl -or $config.catalogUrls){try{$script:items=@(Get-AllCatalog);$script:sources=@(Get-CloudCatalog $config.sourcesUrl);foreach($name in @((@($script:items|ForEach-Object country)+@($script:sources|ForEach-Object country))|Sort-Object -Unique)){if(-not $country.Items.Contains($name)){[void]$country.Items.Add($name)}};foreach($name in @($script:items|ForEach-Object topic|Sort-Object -Unique)){if(-not $topic.Items.Contains($name)){[void]$topic.Items.Add($name)}};Refresh-Grid}catch{[System.Windows.Forms.MessageBox]::Show($_.Exception.Message,'刷新失败')|Out-Null}}else{[System.Windows.Forms.MessageBox]::Show('尚未配置 GitHub 云端目录。','提示')|Out-Null}})
 Refresh-Grid
 [void]$form.ShowDialog()
+
