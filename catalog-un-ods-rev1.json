@@ -1,0 +1,460 @@
+[
+  {
+    "id": "un-ods-rev1-r13",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R13",
+    "title": "UN Regulation No. 13 — Braking of heavy vehicles and trailers",
+    "url": "https://documents.un.org/doc/undoc/gen/g69/120/94/pdf/g6912094.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.12&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r18",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R18",
+    "title": "UN Regulation No. 18 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/gl9/918/95/pdf/gl991895.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.17&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r30",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R30",
+    "title": "UN Regulation No. 30 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g75/250/43/pdf/g7525043.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.29&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r44",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R44",
+    "title": "UN Regulation No. 44 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g81/201/41/pdf/g8120141.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.43&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r46",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R46",
+    "title": "UN Regulation No. 46 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g81/235/90/pdf/g8123590.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.45&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r48",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R48",
+    "title": "UN Regulation No. 48 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g81/245/01/pdf/g8124501.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.47&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r50",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R50",
+    "title": "UN Regulation No. 50 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g83/200/31/pdf/g8320031.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.49&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r51",
+    "country": "联合国法规",
+    "topic": "车辆噪声",
+    "code": "UN R51",
+    "title": "UN Regulation No. 51 — Motor vehicle noise emissions",
+    "url": "https://documents.un.org/doc/undoc/gen/g83/200/34/pdf/g8320034.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.50&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r65",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R65",
+    "title": "UN Regulation No. 65 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/gl9/910/85/pdf/gl991085.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.64&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r66",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R66",
+    "title": "UN Regulation No. 66 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/gl9/916/03/pdf/gl991603.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.65&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r67",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R67",
+    "title": "UN Regulation No. 67 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g87/216/82/pdf/g8721682.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.66&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r83",
+    "country": "联合国法规",
+    "topic": "排放与能耗",
+    "code": "UN R83",
+    "title": "UN Regulation No. 83 — Light-duty vehicle pollutant emissions",
+    "url": "https://documents.un.org/doc/undoc/gen/g90/212/78/pdf/g9021278.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.82&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r84",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R84",
+    "title": "UN Regulation No. 84 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g91/227/80/pdf/g9122780.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.83&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r86",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R86",
+    "title": "UN Regulation No. 86 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g93/211/70/img/g9321170.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.85&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r87",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R87",
+    "title": "UN Regulation No. 87 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g93/211/15/img/g9321115.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.86&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r88",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R88",
+    "title": "UN Regulation No. 88 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g93/211/61/img/g9321161.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.87&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r89",
+    "country": "联合国法规",
+    "topic": "动力性与整车性能",
+    "code": "UN R89",
+    "title": "UN Regulation No. 89 — Speed limitation",
+    "url": "https://documents.un.org/doc/undoc/gen/g93/211/64/img/g9321164.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.88&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r90",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R90",
+    "title": "UN Regulation No. 90 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g93/211/67/img/g9321167.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.89&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r91",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R91",
+    "title": "UN Regulation No. 91 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g93/225/04/img/g9322504.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.90&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r92",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R92",
+    "title": "UN Regulation No. 92 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g93/231/35/img/g9323135.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.91&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r93",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R93",
+    "title": "UN Regulation No. 93 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g94/208/22/img/g9420822.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.92&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r94",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R94",
+    "title": "UN Regulation No. 94 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g95/210/56/pdf/g9521056.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.93&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r95",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R95",
+    "title": "UN Regulation No. 95 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g95/227/82/pdf/g9522782.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.94&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r96",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R96",
+    "title": "UN Regulation No. 96 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g95/252/42/pdf/g9525242.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.95&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r97",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R97",
+    "title": "UN Regulation No. 97 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g96/211/92/pdf/g9621192.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.96&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r98",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R98",
+    "title": "UN Regulation No. 98 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g96/214/63/img/g9621463.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.97&t=pdf"
+  },
+  {
+    "id": "un-ods-rev1-r99",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R99",
+    "title": "UN Regulation No. 99 — 1958 Agreement addendum",
+    "url": "https://documents.un.org/doc/undoc/gen/g96/214/66/img/g9621466.pdf",
+    "source": "联合国官方文件系统 · 1958 协定旧版增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方历史增编；并非现行合并文本。适用车型、修订与现行版本请核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.1%2FADD.98&t=pdf"
+  }
+]
+
