@@ -1,0 +1,59 @@
+[
+  {
+    "id": "cn-mee-noise-1",
+    "country": "中国",
+    "topic": "车辆噪声",
+    "code": "GB 16169-2005",
+    "title": "摩托车和轻便摩托车加速行驶噪声限值及测量方法",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/wlhj/hjzspfbz/200507/W020110127405630379609.pdf",
+    "source": "生态环境部公开噪声标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/wlhj/hjzspfbz/200507/t20050701_66138.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-noise-2",
+    "country": "中国",
+    "topic": "车辆噪声",
+    "code": "GB 19757-2005",
+    "title": "三轮汽车和低速货车加速行驶车外噪声限值及测量方法（中国I、II阶段）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/wlhj/hjzspfbz/200507/W020110127406189763574.pdf",
+    "source": "生态环境部公开噪声标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/wlhj/hjzspfbz/200507/t20050701_67491.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-noise-3",
+    "country": "中国",
+    "topic": "车辆噪声",
+    "code": "GB 4569-2005",
+    "title": "摩托车和轻便摩托车定置噪声排放限值及测量方法",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/wlhj/hjzspfbz/200507/W020111021405013010774.pdf",
+    "source": "生态环境部公开噪声标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/wlhj/hjzspfbz/200507/t20050701_66125.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-noise-4",
+    "country": "中国",
+    "topic": "车辆噪声",
+    "code": "GB 4569-2026",
+    "title": "摩托车噪声限值及测量方法（中国第三阶段）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/wlhj/hjzspfbz/202604/W020260420615332561758.pdf",
+    "source": "生态环境部公开噪声标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/wlhj/hjzspfbz/202604/t20260420_1149707.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  }
+]
+
