@@ -1,0 +1,422 @@
+[
+  {
+    "id": "cn-mee-1",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 11340-2005",
+    "title": "装用点燃式发动机重型汽车曲轴箱污染物排放限值及测量方法",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200507/W020111021406234058543.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200507/t20050701_66128.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-2",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 14621-2011",
+    "title": "摩托车和轻便摩托车排气污染物排放限值及测量方法（双怠速法）（部分修订）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201105/W020130206488440176642.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201105/t20110523_211035.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-3",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 14622-2007",
+    "title": "摩托车污染物排放限值及测量方法(工况法，中国第Ⅲ阶段)（已废止）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200704/W020120104512013466312.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200704/t20070420_102978.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-4",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 14622-2016",
+    "title": "摩托车污染物排放限值及测量方法（中国第四阶段）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201608/W020160902541545564919.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201608/t20160830_363269.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-5",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 14622-2026",
+    "title": "摩托车污染物排放限值及测量方法（中国第五阶段）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/202604/W020260420609313595741.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/202604/t20260420_1149703.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-6",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 14762-2008",
+    "title": "重型车用汽油发动机与汽车排气污染物排放限值及测量方法（中国III、IV阶段）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200804/W020111121354629553675.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200804/t20080415_121178.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-7",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 14763-2005",
+    "title": "装用点燃式发动机重型汽车燃油蒸发污染物排放限值及测量方法（收集法）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200507/W020110127399128861893.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200507/t20050701_66132.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-8",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 17691-2005",
+    "title": "车用压燃式、气体燃料点燃式发动机与汽车排气污染物排放限值及测量方法（中国Ⅲ、Ⅳ、Ⅴ阶段）（已废止）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200701/W020110127400649893698.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200701/t20070101_67495.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-9",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 17691-2018",
+    "title": "重型柴油车污染物排放限值及测量方法（中国第六阶段）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201807/W020180703397013304274.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201807/t20180703_445995.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-10",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 18176-2016",
+    "title": "轻便摩托车污染物排放限值及测量方法（中国第四阶段）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201608/W020160830369188651326.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201608/t20160830_363273.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-11",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 18285-2005",
+    "title": "点燃式发动机汽车排气污染物排放限值及测量方法（双怠速法及简易工况法）（已废止）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200507/W020110127401399710208.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200507/t20050701_67536.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-12",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 18285-2018",
+    "title": "汽油车污染物排放限值及测量方法（双怠速法及简易工况法）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201811/W020241107338593254695.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201811/t20181113_673593.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-13",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 18352.3-2005",
+    "title": "轻型汽车污染物排放限值及测量方法（中国Ⅲ、Ⅳ阶段）（已废止）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200707/W020110127402088768173.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200707/t20070701_66145.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-14",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 18352.5-2013",
+    "title": "轻型汽车污染物排放限值及测量方法（中国第五阶段）（已废止）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201309/W020131105534056881723.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201309/t20130917_260352.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-15",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 19755-2016",
+    "title": "轻型混合动力电动汽车污染物排放控制要求及测量方法",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201608/W020230801359207847203.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201608/t20160830_363268.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-16",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 19756-2005",
+    "title": "三轮汽车和低速货车用柴油机排气污染物排放限值及测量方法（中国I、II阶段）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200601/W020110127403616308220.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200601/t20060101_67487.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-17",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 19758-2005",
+    "title": "摩托车和轻便摩托车排气烟度排放限值及测量方法",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200507/W020110127404302550821.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200507/t20050701_67496.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-18",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 20998-2007",
+    "title": "摩托车和轻便摩托车燃油蒸发污染物排放限值及测量方法（已废止）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200708/W020120104530158792902.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200708/t20070808_107712.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-19",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 3847-2005",
+    "title": "车用压燃式发动机和压燃式发动机汽车排气烟度排放限值及测量方法（已废止）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200507/W020110127398146730663.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200507/t20050701_67493.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-20",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 3847-2018",
+    "title": "柴油车污染物排放限值及测量方法（自由加速法及加载减速法）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201811/W020220217366526475287.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201811/t20181113_673588.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-21",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB18176-2007",
+    "title": "轻便摩托车污染物排放限值及测量方法(工况法，中国第Ⅲ阶段)（已废止）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200704/W020120104514001226749.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "摩托车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/200704/t20070420_102979.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-22",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB18352.6-2016",
+    "title": "轻型汽车污染物排放限值及测量方法（中国第六阶段）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201612/W020171207355626647621.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201612/t20161223_369476.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-23",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "HJ 1137-2020",
+    "title": "甲醇燃料汽车非常规污染物排放测量方法",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/202011/W020201116540466220295.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/202011/t20201113_807830.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-24",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "HJ 1237-2021",
+    "title": "机动车排放定期检验规范",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/202201/W020220119540158837194.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/202201/t20220119_967584.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-25",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "HJ 1350-2024",
+    "title": "机动车环保信息公开技术规范",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/202401/W020240617335583376622.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/202401/t20240123_1064501.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-26",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "HJ 1477-2026",
+    "title": "轻型汽车实际道路行驶排放测试方法",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/202606/W020260611581368425689.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/202606/t20260611_1159122.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-27",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "HJ 180-2026",
+    "title": "汽车大气污染物和温室气体排放测算方法（交通量法）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/202609/W020260917345342317064.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/202609/t20260917_1166669.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-28",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "HJ 845-2017",
+    "title": "在用柴油车排气污染物测量方法及技术要求（遥感检测法）",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201708/W020220217357414718729.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201708/t20170802_419063.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  },
+  {
+    "id": "cn-mee-29",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "HJ 857-2017",
+    "title": "重型柴油车、气体燃料车排气污染物车载测量方法及技术要求",
+    "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201709/W020170921587147401788.pdf",
+    "source": "生态环境部公开标准 PDF",
+    "kind": "pdf",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方公开 PDF；栏目页：https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqydywrwpfbz/201709/t20170921_422035.shtml。旧版标准或修改单可能已被替代，现行效力与实施日期请在官方栏目核对。"
+  }
+]
+
