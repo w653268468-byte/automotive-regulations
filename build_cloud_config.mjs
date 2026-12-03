@@ -7,6 +7,8 @@ const selected=[
   'catalog-russia-southafrica-fulltext.json',
   'catalog-eaeu-vehicles.json',
   'catalog-un-ods.json',
+  'catalog-un-ods-rev1.json',
+  'catalog-un-ods-rev2.json',
   'catalog-un-amendments.json',
   'catalog-south-africa-traffic.json',
   'catalog-india-ais.json',
