@@ -1,0 +1,189 @@
+[
+  {
+    "id": "cn-mot-1",
+    "country": "中国",
+    "topic": "商用车辆技术管理",
+    "code": "MOT 2023 车辆技术管理",
+    "title": "道路运输车辆技术管理规定",
+    "url": "https://xxgk.mot.gov.cn/2020/gz/202305/t20230506_3822090.html",
+    "source": "交通运输部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方公开全文；具体适用范围及现行效力请以交通运输部页面为准。"
+  },
+  {
+    "id": "cn-mot-2",
+    "country": "中国",
+    "topic": "道路货运",
+    "code": "MOT 2026 道路货运",
+    "title": "道路货物运输及站场管理规定",
+    "url": "https://xxgk.mot.gov.cn/gz/202602/t20260213_4200294.html",
+    "source": "交通运输部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方公开全文；具体适用范围及现行效力请以交通运输部页面为准。"
+  },
+  {
+    "id": "cn-mot-3",
+    "country": "中国",
+    "topic": "道路客运",
+    "code": "MOT 2023 道路客运",
+    "title": "道路旅客运输及客运站管理规定",
+    "url": "https://xxgk.mot.gov.cn/2020/gz/202312/t20231208_3964373.html",
+    "source": "交通运输部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方公开全文；具体适用范围及现行效力请以交通运输部页面为准。"
+  },
+  {
+    "id": "cn-mot-4",
+    "country": "中国",
+    "topic": "危险货物运输",
+    "code": "MOT 2026 危险货运",
+    "title": "道路危险货物运输管理规定",
+    "url": "https://xxgk.mot.gov.cn/gz/202602/t20260213_4200295.html",
+    "source": "交通运输部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方公开全文；具体适用范围及现行效力请以交通运输部页面为准。"
+  },
+  {
+    "id": "cn-mot-5",
+    "country": "中国",
+    "topic": "危险货物运输",
+    "code": "MOT 2019 危险货运安全",
+    "title": "危险货物道路运输安全管理办法",
+    "url": "https://xxgk.mot.gov.cn/2020/gz/202112/t20211223_3632681.html",
+    "source": "交通运输部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方公开全文；具体适用范围及现行效力请以交通运输部页面为准。"
+  },
+  {
+    "id": "cn-mot-6",
+    "country": "中国",
+    "topic": "车辆维修与售后",
+    "code": "MOT 2023 机动车维修",
+    "title": "机动车维修管理规定",
+    "url": "https://xxgk.mot.gov.cn/2020/gz/202312/t20231208_3964331.html",
+    "source": "交通运输部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方公开全文；具体适用范围及现行效力请以交通运输部页面为准。"
+  },
+  {
+    "id": "cn-mot-7",
+    "country": "中国",
+    "topic": "驾驶培训",
+    "code": "MOT 2026 驾驶培训",
+    "title": "机动车驾驶员培训管理规定",
+    "url": "https://xxgk.mot.gov.cn/gz/202602/t20260213_4200279.html",
+    "source": "交通运输部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "官方公开全文；具体适用范围及现行效力请以交通运输部页面为准。"
+  },
+  {
+    "id": "cn-mot-8",
+    "country": "中国",
+    "topic": "道路运输从业",
+    "code": "MOT 2026 道路从业人员",
+    "title": "道路运输从业人员管理规定",
+    "url": "https://xxgk.mot.gov.cn/gz/202602/t20260213_4200291.html",
+    "source": "交通运输部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方公开全文；具体适用范围及现行效力请以交通运输部页面为准。"
+  },
+  {
+    "id": "cn-mot-9",
+    "country": "中国",
+    "topic": "城市公交",
+    "code": "MOT 2017 城市公交",
+    "title": "城市公共汽车和电车客运管理规定",
+    "url": "https://xxgk.mot.gov.cn/jigou/fgs/202006/t20200623_3307841.html",
+    "source": "交通运输部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方公开全文；具体适用范围及现行效力请以交通运输部页面为准。"
+  },
+  {
+    "id": "cn-mot-10",
+    "country": "中国",
+    "topic": "商用车辆安全",
+    "code": "MOT 2022 车辆动态监督",
+    "title": "道路运输车辆动态监督管理办法",
+    "url": "https://xxgk.mot.gov.cn/2020/gz/202202/t20220223_3642769.html",
+    "source": "交通运输部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方公开全文；具体适用范围及现行效力请以交通运输部页面为准。"
+  },
+  {
+    "id": "cn-mot-11",
+    "country": "中国",
+    "topic": "国际道路运输",
+    "code": "MOT 2023 国际道路运输",
+    "title": "国际道路运输管理规定",
+    "url": "https://xxgk.mot.gov.cn/2020/gz/202312/t20231208_3964348.html",
+    "source": "交通运输部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方公开全文；具体适用范围及现行效力请以交通运输部页面为准。"
+  },
+  {
+    "id": "cn-mot-12",
+    "country": "中国",
+    "topic": "出租汽车",
+    "code": "MOT 2022 网约车",
+    "title": "网络预约出租汽车经营服务管理暂行办法",
+    "url": "https://xxgk.mot.gov.cn/2020/gz/202212/t20221206_3719857.html",
+    "source": "交通运输部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "乘用车"
+    ],
+    "note": "官方公开全文；具体适用范围及现行效力请以交通运输部页面为准。"
+  },
+  {
+    "id": "cn-mot-13",
+    "country": "中国",
+    "topic": "道路货运",
+    "code": "国务院令第593号",
+    "title": "公路安全保护条例",
+    "url": "https://xxgk.mot.gov.cn/2020/jigou/fgs/202006/t20200623_3307992.html",
+    "source": "交通运输部官方法规全文",
+    "kind": "page",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "官方公开全文；具体适用范围及现行效力请以交通运输部页面为准。"
+  }
+]
+
