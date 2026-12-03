@@ -132,6 +132,13 @@ function Is-ReadableEntry($item) {
   $indexOnly='unece\.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-|gov\.br/inmetro/.*/tabelas-de-eficiencia-|openstd\.samr\.gov\.cn/bzgk/std/(newGbInfo|std_list|nd\?)|mlit\.go\.jp/jidosha/jidosha_(fr10|fr7|tk10)_'
   return ([string]$item.url -notmatch $indexOnly)
 }
+function Matches-Topic($item,$selectedTopic) {
+  if(-not $selectedTopic -or $selectedTopic -eq '全部主题'){return $true}
+  if($selectedTopic -eq '排放与能耗'){
+    return ([string]$item.topic -match '排放|能耗|燃料经济性|经济性|燃油|电耗|能源消耗|碳排放|CO2')
+  }
+  return ([string]$item.topic -eq $selectedTopic)
+}
 $country = New-Object System.Windows.Forms.ComboBox
 $country.SetBounds(450,36,180,33);$country.DropDownStyle='DropDownList'
 [void]$country.Items.Add('全部国家/地区')
@@ -221,7 +228,7 @@ function Refresh-Grid {
     if(-not (Is-ReadableEntry $item)){continue}
     if($country.SelectedIndex -gt 0 -and $item.country -ne $country.SelectedItem -and -not ($country.SelectedItem -in $euMembers -and $item.country -eq '欧盟')){continue}
     if($vehicle.SelectedIndex -gt 0 -and $vehicle.SelectedItem -notin @($item.vehicles)){continue}
-    if($topic.SelectedIndex -gt 0 -and $item.topic -ne $topic.SelectedItem){continue}
+    if($topic.SelectedIndex -gt 0 -and -not (Matches-Topic $item ([string]$topic.SelectedItem))){continue}
     $text=($item.code+' '+$item.title+' '+$item.country+' '+$item.topic+' '+$item.source).ToLowerInvariant()
     if($exactCodeMatch){if($item.code.ToLowerInvariant() -ne $query){continue}}
     elseif($query -and -not $text.Contains($query)){continue}
@@ -444,7 +451,22 @@ function Search-Official {
     $status.Text="官网索引结果：$found 条 · 搜索索引可能不完整，请打开后核对法规状态"
   } finally {$form.UseWaitCursor=$false}
 }
-$search.Add_TextChanged({$searchTimer.Stop();$searchTimer.Start()});$country.Add_SelectedIndexChanged({$searchTimer.Stop();Refresh-Grid});$vehicle.Add_SelectedIndexChanged({$searchTimer.Stop();Refresh-Grid});$topic.Add_SelectedIndexChanged({$searchTimer.Stop();Refresh-Grid})
+function Update-TopicOptions {
+  $previous=[string]$topic.SelectedItem
+  $script:updatingTopicOptions=$true
+  try{
+    $topic.Items.Clear();[void]$topic.Items.Add('全部主题')
+    $availableItems=@($items|Where-Object {
+      (Is-ReadableEntry $_) -and
+      ($country.SelectedIndex -eq 0 -or $_.country -eq $country.SelectedItem -or ($country.SelectedItem -in $euMembers -and $_.country -eq '欧盟')) -and
+      ($vehicle.SelectedIndex -eq 0 -or $vehicle.SelectedItem -in @($_.vehicles))
+    })
+    if(@($availableItems|Where-Object {Matches-Topic $_ '排放与能耗'}).Count -gt 0){[void]$topic.Items.Add('排放与能耗')}
+    @($availableItems|ForEach-Object topic|Where-Object {$_ -and $_ -ne '排放与能耗'}|Sort-Object -Unique)|ForEach-Object{[void]$topic.Items.Add($_)}
+    $topic.SelectedIndex=if($previous -and $topic.Items.Contains($previous)){$topic.Items.IndexOf($previous)}else{0}
+  }finally{$script:updatingTopicOptions=$false}
+}
+$search.Add_TextChanged({$searchTimer.Stop();$searchTimer.Start()});$country.Add_SelectedIndexChanged({$searchTimer.Stop();Update-TopicOptions;Refresh-Grid});$vehicle.Add_SelectedIndexChanged({$searchTimer.Stop();Update-TopicOptions;Refresh-Grid});$topic.Add_SelectedIndexChanged({if(-not $script:updatingTopicOptions){$searchTimer.Stop();Refresh-Grid}})
 $search.Add_KeyDown({if($_.KeyCode -eq [System.Windows.Forms.Keys]::Enter){$searchTimer.Stop();Refresh-Grid;$_.SuppressKeyPress=$true}})
 $grid.Add_CellDoubleClick({if($_.RowIndex -ge 0){$item=$grid.Rows[$_.RowIndex].Tag;if($item){Show-Reader $item}}})
 $read.Add_Click({$item=Selected-Item;if($item){Show-Reader $item}})
@@ -481,7 +503,7 @@ $refreshTimer.Add_Tick({
     }else{
       $script:items=@($payload.Entries)
       foreach($name in @($script:items|Where-Object {Is-ReadableEntry $_}|ForEach-Object country|Sort-Object -Unique)){if(-not $country.Items.Contains($name)){[void]$country.Items.Add($name)}}
-      foreach($name in @($script:items|ForEach-Object topic|Sort-Object -Unique)){if(-not $topic.Items.Contains($name)){[void]$topic.Items.Add($name)}}
+      Update-TopicOptions
       Refresh-Grid
       $status.Text+=' · 云端已更新'
     }
@@ -491,6 +513,7 @@ $refreshTimer.Add_Tick({
 $openDir.Add_Click({Start-CloudRefresh})
 $form.Add_Shown({Start-CloudRefresh})
 $form.Add_FormClosing({$refreshTimer.Stop();if($script:refreshJob){Stop-Job -Job $script:refreshJob -ErrorAction SilentlyContinue;Remove-Job -Job $script:refreshJob -Force -ErrorAction SilentlyContinue}})
+Update-TopicOptions
 Refresh-Grid
 [void]$form.ShowDialog()
 
