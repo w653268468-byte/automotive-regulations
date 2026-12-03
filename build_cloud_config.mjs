@@ -17,6 +17,7 @@ const selected=[
   'catalog-china-transport.json',
   'catalog-china-mot-archive.json',
   'catalog-china-powertrain.json',
+  'catalog-china-mee-standards.json',
   'catalog-us-agency-rules-1.json',
   'catalog-eu-cellar.json',
   'catalog-eu-eurovoc.json',
