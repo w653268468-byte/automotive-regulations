@@ -370,6 +370,11 @@ function Show-Reader($item) {
       if($script:readerInitTask -and $script:readerInitTask.IsCompleted){
         $timer.Stop()
         if($script:readerInitTask.IsFaulted){[System.Windows.Forms.MessageBox]::Show($script:readerInitTask.Exception.InnerException.Message,'内嵌阅读器')|Out-Null;$script:readerForm.Close();return}
+        $script:readerView.CoreWebView2.add_NewWindowRequested({
+          param($sender,$eventArgs)
+          $eventArgs.Handled=$true
+          if($eventArgs.Uri){$sender.Navigate($eventArgs.Uri)}
+        })
         $script:readerView.Source=[Uri]$script:readerTarget
       }
     })
