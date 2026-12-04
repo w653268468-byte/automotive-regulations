@@ -474,6 +474,18 @@
       "商用车"
     ],
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-B9F662A5B1E5FA3AAC7914AECA3152DA",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB 19578-2024",
+    "title": "乘用车燃料消耗量限值",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B9F662A5B1E5FA3AAC7914AECA3152DA",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": ["乘用车"],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击在线预览。下载权限和现行状态以官方页面为准。"
   }
 ]
 
