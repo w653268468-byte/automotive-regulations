@@ -6,6 +6,8 @@ const candidates=new Map(),failures=[];
 const output='catalog-china-openstd-previews.json';
 const existing=fs.existsSync(output)?JSON.parse(fs.readFileSync(output,'utf8')):[];
 const known=new Set(existing.map(x=>x.id));
+const progressPath='data/openstd-probed.json';
+const probed=new Set(fs.existsSync(progressPath)?JSON.parse(fs.readFileSync(progressPath,'utf8')):[]);
 for(const term of terms){
  let previous='';
  for(let page=1;page<=25;page++){
@@ -32,25 +34,29 @@ for(const term of terms){
  }
 }
 
-const pending=[...candidates.values()].filter(x=>!known.has(`cn-openstd-${x.hcno}`)),rows=[...existing];let cursor=0,networkFailures=0;
+const limit=Math.max(1,Number(process.env.OPENSTD_MAX_PROBES||250));
+const pending=[...candidates.values()].filter(x=>!known.has(`cn-openstd-${x.hcno}`)&&!probed.has(x.hcno)).slice(0,limit),rows=[...existing];let cursor=0,networkFailures=0;
 async function worker(){while(cursor<pending.length){const x=pending[cursor++];try{
  if(networkFailures>=12)break;
  const detail=`https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=${x.hcno}`;
  const r=await fetch(detail,{signal:AbortSignal.timeout(20000)});if(!r.ok)continue;
  const html=await r.text();
- if(!html.includes(x.code.replace(/\s+/g,' '))||!html.includes('在线预览'))continue;
+ if(!html.includes(x.code.replace(/\s+/g,' '))||!html.includes('在线预览')){probed.add(x.hcno);continue}
  const cookie=r.headers.get('set-cookie')?.split(';')[0]||'';
  const preview=`https://openstd.samr.gov.cn/bzgk/std/showGb?type=online&hcno=${x.hcno}&request_locale=zh_CN`;
  const v=await fetch(preview,{headers:{Cookie:cookie,Referer:detail},signal:AbortSignal.timeout(25000)});
- if(!v.ok||v.url.includes('/404.jsp')){await v.body?.cancel();continue}
+ if(!v.ok||v.url.includes('/404.jsp')){await v.body?.cancel();probed.add(x.hcno);continue}
  const view=await v.text();
- if(!view.includes('在线预览|')||!view.includes('pdfImg'))continue;
+ if(!view.includes('在线预览|')||!view.includes('pdfImg')){probed.add(x.hcno);continue}
  const vehicles=/摩托车|轻便摩/.test(x.title)?['摩托车']:/重型|货车|客车|商用车|挂车/.test(x.title)?['商用车']:/乘用车/.test(x.title)?['乘用车']:['乘用车','商用车'];
  const topic=/燃料消耗|能量消耗|排放|油耗|电耗|碳排放|CO2/.test(x.title)?'排放与能耗':/动力|最高车速|加速|爬坡|牵引/.test(x.title)?'动力性与整车性能':/制动|安全|碰撞/.test(x.title)?'车辆安全':/电池|充电/.test(x.title)?'电动汽车与电池':'车辆标准';
  rows.push({id:`cn-openstd-${x.hcno}`,country:'中国',topic,code:x.code,title:x.title,url:detail,source:'国家标准全文公开系统 · 已核验在线预览',kind:'preview',vehicles,note:'已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。'});
+ probed.add(x.hcno);
  }catch(error){failures.push({code:x.code,error:String(error)});networkFailures++}}}
 await Promise.all(Array.from({length:2},worker));
 rows.sort((a,b)=>a.code.localeCompare(b.code,'zh'));
 fs.writeFileSync(output,JSON.stringify(rows,null,2)+'\n');
-console.log(JSON.stringify({candidates:pending.length,verifiedOnline:rows.length,failures:failures.length,sample:failures.slice(0,5)},null,2));
+fs.mkdirSync('data',{recursive:true});
+fs.writeFileSync(progressPath,JSON.stringify([...probed].sort())+'\n');
+console.log(JSON.stringify({candidates:candidates.size,attempted:pending.length,verifiedOnline:rows.length,probed:probed.size,failures:failures.length,sample:failures.slice(0,5)},null,2));
 
