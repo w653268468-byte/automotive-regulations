@@ -1,0 +1,40 @@
+name: Verify China vehicle standard previews
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'sync_china_openstd_previews.mjs'
+      - '.github/workflows/expand-china-standards.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '29 2 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Verify next batch of official previews
+        run: node sync_china_openstd_previews.mjs
+        env:
+          OPENSTD_MAX_PROBES: 250
+      - name: Rebuild desktop index
+        run: node build_desktop_snapshot.mjs
+      - name: Commit verified previews and progress
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog-china-openstd-previews.json data/openstd-probed.json catalog-snapshot.json.gz
+          if ! git diff --cached --quiet; then
+            git commit -m "Verify more official China vehicle standard previews"
+            git push
+          fi
+
