@@ -21,6 +21,7 @@ const selected=[
   'catalog-china-powertrain.json',
   'catalog-china-mee-standards.json',
   'catalog-china-mee-noise.json',
+  'catalog-china-openstd-previews.json',
   'catalog-us-agency-rules-1.json',
   'catalog-eu-cellar.json',
   'catalog-eu-eurovoc.json',
