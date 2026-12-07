@@ -51,6 +51,23 @@
     "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.3%2FADD.144&t=pdf"
   },
   {
+    "id": "un-ods-r146",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R146",
+    "title": "UN Regulation No. 146 — 官方英文全文",
+    "url": "https://documents.un.org/doc/undoc/gen/g19/011/09/pdf/g1901109.pdf",
+    "source": "联合国官方文件系统 · 1958 协定增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方文件；该增编可能存在后续修订，现行合并版本及适用车型须核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.3%2FADD.145&t=pdf"
+  },
+  {
     "id": "un-ods-r148",
     "country": "联合国法规",
     "topic": "车辆技术法规",
@@ -272,6 +289,23 @@
     "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.3%2FADD.159&t=pdf"
   },
   {
+    "id": "un-ods-r161",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R161",
+    "title": "UN Regulation No. 161 — 官方英文全文",
+    "url": "https://documents.un.org/doc/undoc/gen/g21/292/76/pdf/g2129276.pdf",
+    "source": "联合国官方文件系统 · 1958 协定增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方文件；该增编可能存在后续修订，现行合并版本及适用车型须核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.3%2FADD.160&t=pdf"
+  },
+  {
     "id": "un-ods-r162",
     "country": "联合国法规",
     "topic": "车辆技术法规",
@@ -372,6 +406,23 @@
     ],
     "note": "联合国官方文件；该增编可能存在后续修订，现行合并版本及适用车型须核对 UNECE。",
     "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.3%2FADD.166&t=pdf"
+  },
+  {
+    "id": "un-ods-r168",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R168",
+    "title": "UN Regulation No. 168 — 官方英文全文",
+    "url": "https://documents.un.org/doc/undoc/gen/g24/046/74/pdf/g2404674.pdf",
+    "source": "联合国官方文件系统 · 1958 协定增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方文件；该增编可能存在后续修订，现行合并版本及适用车型须核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.3%2FADD.167&t=pdf"
   },
   {
     "id": "un-ods-r169",
@@ -476,6 +527,57 @@
     "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.3%2FADD.173&t=pdf"
   },
   {
+    "id": "un-ods-r175",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R175",
+    "title": "UN Regulation No. 175 — 官方英文全文",
+    "url": "https://documents.un.org/doc/undoc/gen/g26/022/55/pdf/g2602255.pdf",
+    "source": "联合国官方文件系统 · 1958 协定增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方文件；该增编可能存在后续修订，现行合并版本及适用车型须核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.3%2FADD.174&t=pdf"
+  },
+  {
+    "id": "un-ods-r176",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R176",
+    "title": "UN Regulation No. 176 — 官方英文全文",
+    "url": "https://documents.un.org/doc/undoc/gen/g26/023/37/pdf/g2602337.pdf",
+    "source": "联合国官方文件系统 · 1958 协定增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方文件；该增编可能存在后续修订，现行合并版本及适用车型须核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.3%2FADD.175&t=pdf"
+  },
+  {
+    "id": "un-ods-r177",
+    "country": "联合国法规",
+    "topic": "车辆技术法规",
+    "code": "UN R177",
+    "title": "UN Regulation No. 177 — 官方英文全文",
+    "url": "https://documents.un.org/doc/undoc/gen/g26/024/43/pdf/g2602443.pdf",
+    "source": "联合国官方文件系统 · 1958 协定增编",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "联合国官方文件；该增编可能存在后续修订，现行合并版本及适用车型须核对 UNECE。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.3%2FADD.176&t=pdf"
+  },
+  {
     "id": "un-ods-r178",
     "country": "联合国法规",
     "topic": "车辆技术法规",
@@ -493,4 +595,3 @@
     "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.3%2FADD.177&t=pdf"
   }
 ]
-

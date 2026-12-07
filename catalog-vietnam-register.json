@@ -1,21 +1,5 @@
 [
   {
-    "id": "vn-register-189",
-    "country": "越南",
-    "topic": "车辆技术法规",
-    "code": "116/2017/NĐ-CP",
-    "title": "Nghị định của Chính phủ quy định điều kiện sản xuất, lắp ráp, nhập khẩu và kinh doanh dịch vụ bảo hành, bảo dưỡng ô tô",
-    "url": "https://www.vr.org.vn/contents/document/PublishingImages/Lists/Document/EditForm/Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20116.pdf",
-    "attachments": [
-      "https://www.vr.org.vn/contents/document/PublishingImages/Lists/Document/EditForm/Ngh%E1%BB%8B%20%C4%91%E1%BB%8Bnh%20116.pdf"
-    ],
-    "source": "越南车辆登记局 · 官方法规",
-    "kind": "pdf",
-    "vehicles": [],
-    "note": "官方 PDF；修订和现行状态以原文为准。",
-    "catalogSource": "https://www.vr.org.vn/van-ban/Pages/chi-tiet-van-ban.aspx?ItemID=189"
-  },
-  {
     "id": "vn-register-164",
     "country": "越南",
     "topic": "排放与经济性",
@@ -249,4 +233,3 @@
     "catalogSource": "https://www.vr.org.vn/van-ban/Pages/chi-tiet-van-ban.aspx?ItemID=50"
   }
 ]
-

@@ -1054,6 +1054,74 @@
     "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.3%2FADD.159%2FAMEND.3&t=pdf"
   },
   {
+    "id": "un-ods-unr161-amend-1",
+    "country": "联合国法规",
+    "topic": "车辆技术法规修订",
+    "code": "UN R161/Amend.1",
+    "title": "UN Regulation No. 161 — 官方英文全文 — Amendment 1",
+    "url": "https://documents.un.org/doc/undoc/gen/g22/596/37/pdf/g2259637.pdf",
+    "source": "联合国官方文件系统 · 1958 协定修订",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "正式修订文件，仅载修订内容；完整现行要求须结合原法规及后续修订阅读。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.3%2FADD.160%2FAMEND.1&t=pdf"
+  },
+  {
+    "id": "un-ods-unr161-amend-2",
+    "country": "联合国法规",
+    "topic": "车辆技术法规修订",
+    "code": "UN R161/Amend.2",
+    "title": "UN Regulation No. 161 — 官方英文全文 — Amendment 2",
+    "url": "https://documents.un.org/doc/undoc/gen/g22/589/38/pdf/g2258938.pdf",
+    "source": "联合国官方文件系统 · 1958 协定修订",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "正式修订文件，仅载修订内容；完整现行要求须结合原法规及后续修订阅读。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.3%2FADD.160%2FAMEND.2&t=pdf"
+  },
+  {
+    "id": "un-ods-unr161-amend-3",
+    "country": "联合国法规",
+    "topic": "车辆技术法规修订",
+    "code": "UN R161/Amend.3",
+    "title": "UN Regulation No. 161 — 官方英文全文 — Amendment 3",
+    "url": "https://documents.un.org/doc/undoc/gen/g23/123/27/pdf/g2312327.pdf",
+    "source": "联合国官方文件系统 · 1958 协定修订",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "正式修订文件，仅载修订内容；完整现行要求须结合原法规及后续修订阅读。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.3%2FADD.160%2FAMEND.3&t=pdf"
+  },
+  {
+    "id": "un-ods-unr161-amend-4",
+    "country": "联合国法规",
+    "topic": "车辆技术法规修订",
+    "code": "UN R161/Amend.4",
+    "title": "UN Regulation No. 161 — 官方英文全文 — Amendment 4",
+    "url": "https://documents.un.org/doc/undoc/gen/g24/190/07/pdf/g2419007.pdf",
+    "source": "联合国官方文件系统 · 1958 协定修订",
+    "kind": "pdf",
+    "vehicles": [
+      "乘用车",
+      "商用车",
+      "摩托车"
+    ],
+    "note": "正式修订文件，仅载修订内容；完整现行要求须结合原法规及后续修订阅读。",
+    "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.3%2FADD.160%2FAMEND.4&t=pdf"
+  },
+  {
     "id": "un-ods-unr162-amend-1",
     "country": "联合国法规",
     "topic": "车辆技术法规修订",
@@ -1207,4 +1275,3 @@
     "catalogSource": "https://documents.un.org/api/symbol/access?l=en&s=E%2FECE%2FTRANS%2F505%2FREV.3%2FADD.166%2FAMEND.1&t=pdf"
   }
 ]
-

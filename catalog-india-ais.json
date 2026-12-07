@@ -2490,9 +2490,9 @@
     "id": "in-arai-ais-149",
     "country": "印度",
     "topic": "汽车行业标准",
-    "code": "AIS-149 and Amd 1",
+    "code": "AIS-149 &amp; Amd. 1 and 2 (CSFC-CoP)",
     "title": "Conformity of Production (CoP) Procedure for verifying compliance to Constant Speed Fuel Consumption Norms for Vehicles with GVW/GCW exceeding 3.5 tonnes",
-    "url": "https://hmr.araiindia.com/storage/ais-details/AIS _149 and Amd 1_7e6eb9e6-8f03-417c-9e4b-2f2d25edc4e5.pdf",
+    "url": "https://hmr.araiindia.com/storage/ais-details/1796378888_AIS _149_with_Amd_1_and_Amd_2.pdf",
     "source": "印度 ARAI · 已发布 AIS 标准",
     "kind": "pdf",
     "vehicles": [],
@@ -3273,4 +3273,3 @@
     "catalogSource": "https://www.araiindia.com/downloads/ais-downloads"
   }
 ]
-
