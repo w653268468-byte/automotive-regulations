@@ -45,12 +45,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-F8ACDA418C7734CC5BC15AD0E8CFF169",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB 11557-2026",
+    "title": "防止汽车转向机构对驾驶员伤害的规定",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F8ACDA418C7734CC5BC15AD0E8CFF169",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-2202195E3CA9A5E1594B623558C92102",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB 11562-2014",
     "title": "汽车驾驶员前方视野要求及测量方法",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2202195E3CA9A5E1594B623558C92102",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-AAFA506EEE5A99EF96C2417F824CB75F",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB 11562-2025",
+    "title": "轻型汽车驾驶员前方视野要求及测量方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=AAFA506EEE5A99EF96C2417F824CB75F",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -100,6 +130,20 @@
     "vehicles": [
       "乘用车",
       "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-50E3F70CC68D7B6257A7FDE71F7DC389",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB 15082-2026",
+    "title": "汽车、摩托车用车速表",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=50E3F70CC68D7B6257A7FDE71F7DC389",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "摩托车"
     ],
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
@@ -192,12 +236,71 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-4D3012CFBFC22E978490A99C72BFCE77",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB 1589-2026",
+    "title": "汽车、挂车及汽车列车外廓尺寸、轴荷及质量限值",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4D3012CFBFC22E978490A99C72BFCE77",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-31A8C8FEC38342D2FE8F3F2ECEDFB53F",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB 17675-2025",
+    "title": "汽车转向系 基本要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=31A8C8FEC38342D2FE8F3F2ECEDFB53F",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-59B313CF55802041057C66D68D76C26D",
     "country": "中国",
     "topic": "车辆安全",
     "code": "GB 18296-2019",
     "title": "汽车燃油箱及其安装的安全性能要求和试验方法",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=59B313CF55802041057C66D68D76C26D",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-AB40237C05089EA3A49AE48C8C20F21C",
+    "country": "中国",
+    "topic": "车辆安全",
+    "code": "GB 18320-2025",
+    "title": "三轮汽车 安全技术规范",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=AB40237C05089EA3A49AE48C8C20F21C",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-36F2726143479B33E76BACB6BD2AF4B0",
+    "country": "中国",
+    "topic": "车辆安全",
+    "code": "GB 18384-2025",
+    "title": "电动汽车安全要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=36F2726143479B33E76BACB6BD2AF4B0",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -341,12 +444,72 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-0362EC54F19F68E1A8426C2000BF3290",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB 29743.1-2022",
+    "title": "机动车冷却液 第1部分：燃油汽车发动机冷却液",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=0362EC54F19F68E1A8426C2000BF3290",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-909D7D656F148E8F0D6EF0A950DD84A9",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB 29743.2-2025",
     "title": "机动车冷却液 第2部分：电动汽车冷却液",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=909D7D656F148E8F0D6EF0A950DD84A9",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-5FF5397FBF7726DC118C61DBE58E5929",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB 29743.2-2025",
+    "title": "机动车冷却液 第2部分：电动汽车冷却液",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=5FF5397FBF7726DC118C61DBE58E5929",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-0A836CCEFEF4DC51E7270A90D3B6668E",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB 29743.3-2025",
+    "title": "机动车冷却液 第3部分：燃料电池汽车冷却液",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=0A836CCEFEF4DC51E7270A90D3B6668E",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-02B1827981F8FCADB3749D0844C81EF1",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB 30677-2026",
+    "title": "轻型汽车电子稳定性控制系统性能要求及试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=02B1827981F8FCADB3749D0844C81EF1",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -429,6 +592,35 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-282F76EA982A69B46595DB00702CC8C2",
+    "country": "中国",
+    "topic": "动力性与整车性能",
+    "code": "GB 38031-2025",
+    "title": "电动汽车用动力蓄电池安全要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=282F76EA982A69B46595DB00702CC8C2",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-D4677C6FE4319C823515F47BFBEFC2AE",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB 38185-2026",
+    "title": "重型汽车电子稳定性控制系统性能要求及试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D4677C6FE4319C823515F47BFBEFC2AE",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-CC68F6BFD3E104560914271598AFE8C8",
     "country": "中国",
     "topic": "车辆标准",
@@ -465,6 +657,21 @@
     "code": "GB 39800.9-2024",
     "title": "个体防护装备配备规范 第9部分：汽车",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=04EEF9187212955C80F912E375CD0D4B",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-DDE21A4549963A4DF9428F3D7DAB651D",
+    "country": "中国",
+    "topic": "车辆安全",
+    "code": "GB 39901-2025",
+    "title": "轻型汽车自动紧急制动系统技术要求及试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=DDE21A4549963A4DF9428F3D7DAB651D",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -563,12 +770,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-B86592BE40CD4694294CC5B254ACF651",
+    "country": "中国",
+    "topic": "车辆安全",
+    "code": "GB 44721-2026",
+    "title": "智能网联汽车 自动驾驶系统安全要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B86592BE40CD4694294CC5B254ACF651",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-D88797E512723F8CBF170A20E81F27AD",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB 4599-2024",
     "title": "汽车道路照明装置及系统",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D88797E512723F8CBF170A20E81F27AD",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-F594A2F350B2BC74B566C4FCCE7EB8C1",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB 46519-2025",
+    "title": "电动汽车供电设备能效限定值及能效等级",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F594A2F350B2BC74B566C4FCCE7EB8C1",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -587,6 +824,66 @@
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-A606486C4B8AFC2BE009FE3705E31B2E",
+    "country": "中国",
+    "topic": "车辆安全",
+    "code": "GB 47955-2026",
+    "title": "智能网联汽车 组合驾驶辅助系统安全要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=A606486C4B8AFC2BE009FE3705E31B2E",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-EB81F5A0707CB0422AF5FDB4CAA85174",
+    "country": "中国",
+    "topic": "车辆安全",
+    "code": "GB 48001-2026",
+    "title": "汽车车门把手安全技术要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=EB81F5A0707CB0422AF5FDB4CAA85174",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-7FCE058FE4D08E3398EE6D73FC2C7929",
+    "country": "中国",
+    "topic": "车辆安全",
+    "code": "GB 48319-2026",
+    "title": "智能网联汽车时空数据安全处理基本要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7FCE058FE4D08E3398EE6D73FC2C7929",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-62EEEB869B89A3B0A70510EC68F2BE98",
+    "country": "中国",
+    "topic": "车辆安全",
+    "code": "GB 48320-2026",
+    "title": "智能网联汽车时空数据传感系统安全基本要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=62EEEB869B89A3B0A70510EC68F2BE98",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
       "商用车"
     ],
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
@@ -950,6 +1247,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-915D4377B696BEC08E8AD3F73DFBABFC",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 13492-2025",
+    "title": "汽车用涂料",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=915D4377B696BEC08E8AD3F73DFBABFC",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-0A271A36D1AA32B2D6B8128496B9F9DD",
     "country": "中国",
     "topic": "车辆标准",
@@ -1015,6 +1327,21 @@
     "code": "GB/T 14951-2023",
     "title": "汽车节油技术评定方法",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F35A33E20415915A02D704C0FDFFC563",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-F3DB7EEE8CD4BA7644FA104D3680C0F0",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 15566.11-2012",
+    "title": "公共信息导向系统 设置原则与要求 第11部分：机动车停车场",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F3DB7EEE8CD4BA7644FA104D3680C0F0",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -1128,12 +1455,57 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-81F48C5D8C1987B323F94A24710B602C",
+    "country": "中国",
+    "topic": "车辆安全",
+    "code": "GB/T 17469-2024",
+    "title": "汽车制动器衬片摩擦性能评价 小样台架试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=81F48C5D8C1987B323F94A24710B602C",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-D7E055F722B9ECD40FD6D70375772710",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 17676-2025",
+    "title": "气体燃料汽车 标志",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D7E055F722B9ECD40FD6D70375772710",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-5EEE5A15DB8AF7403FF4BEC71A0A77DB",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB/T 17692-2024",
     "title": "汽车发动机及驱动电机净功率测试方法",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=5EEE5A15DB8AF7403FF4BEC71A0A77DB",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-18C65572993421E024828FFCD109E8DB",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 17895-2025",
+    "title": "气体燃料汽车 术语",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=18C65572993421E024828FFCD109E8DB",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -1263,12 +1635,41 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-7714C753F02BC0EEAE87D94E00680C1C",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB/T 18386.1-2021",
+    "title": "电动汽车能量消耗量和续驶里程试验方法 第1部分：轻型汽车",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7714C753F02BC0EEAE87D94E00680C1C",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-6714833D7FB0956DCFF91D4933EEF8BA",
     "country": "中国",
     "topic": "排放与能耗",
     "code": "GB/T 18386.2-2022",
     "title": "电动汽车能量消耗量和续驶里程试验方法 第2部分：重型商用车辆",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=6714833D7FB0956DCFF91D4933EEF8BA",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-1BA88D048180110DB2C38C8FDB5FDF29",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB/T 18386.2-2022",
+    "title": "电动汽车能量消耗量和续驶里程试验方法 第2部分：重型商用车辆",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=1BA88D048180110DB2C38C8FDB5FDF29",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -1292,12 +1693,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-B42AC15C3CB0083E81C93F2A53F51F80",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 18388-2005",
+    "title": "电动汽车 定型试验规程",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B42AC15C3CB0083E81C93F2A53F51F80",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-AEF144D5381E9FDBD265AFA5A87595A3",
     "country": "中国",
     "topic": "电动汽车与电池",
     "code": "GB/T 18487.1-2023",
     "title": "电动汽车传导充电系统 第1部分：通用要求",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=AEF144D5381E9FDBD265AFA5A87595A3",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-E07C55B512C4EBFF385B40E61BD71A56",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 18487.2-2026",
+    "title": "电动汽车传导充电系统 第2部分：非车载传导供电设备电磁兼容要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E07C55B512C4EBFF385B40E61BD71A56",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -1337,12 +1768,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-FD782423E75BD41FACF4CB586DFD07D4",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 18487.5-2024",
+    "title": "电动汽车传导充电系统 第5部分：用于GB/T 20234.3的直流充电系统",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FD782423E75BD41FACF4CB586DFD07D4",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-357BEAB88E0A32A0375FE08E07DA5648",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB/T 18488-2024",
     "title": "电动汽车用驱动电机系统",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=357BEAB88E0A32A0375FE08E07DA5648",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-97980E3D51AA6281B844F7D953071F27",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 18488-2024",
+    "title": "电动汽车用驱动电机系统",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=97980E3D51AA6281B844F7D953071F27",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -1711,6 +2172,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-C3F8E13221ED2F388DC7C6400076AF6D",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 19596-2017",
+    "title": "电动汽车术语",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C3F8E13221ED2F388DC7C6400076AF6D",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-10AA7F83265E3B87CB496F583E62DFFE",
     "country": "中国",
     "topic": "动力性与整车性能",
@@ -1726,12 +2202,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-59BA59F47084A27C10F21351B7E9B6FE",
+    "country": "中国",
+    "topic": "动力性与整车性能",
+    "code": "GB/T 19750-2005",
+    "title": "混合动力电动汽车 定型试验规程",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=59BA59F47084A27C10F21351B7E9B6FE",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-EE7C2B7135452623F98AE66E84FCFFDF",
     "country": "中国",
     "topic": "动力性与整车性能",
     "code": "GB/T 19752-2024",
     "title": "混合动力电动汽车 动力性能 试验方法",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=EE7C2B7135452623F98AE66E84FCFFDF",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-326949A346B4D281F04860B63B2275AD",
+    "country": "中国",
+    "topic": "动力性与整车性能",
+    "code": "GB/T 19752-2024",
+    "title": "混合动力电动汽车 动力性能 试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=326949A346B4D281F04860B63B2275AD",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -1762,6 +2268,20 @@
     "code": "GB/T 19754-2021",
     "title": "重型混合动力电动汽车能量消耗量试验方法",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=650562DD6B03008B131027E1CBA59C9C",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-2232C2130A83105A7DC80440F55AF75E",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB/T 19754-2021",
+    "title": "重型混合动力电动汽车能量消耗量试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2232C2130A83105A7DC80440F55AF75E",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -1845,12 +2365,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-3A4A72A4B3DB6B67C8F9E196AB856E88",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 20234.2-2015",
+    "title": "电动汽车传导充电用连接装置 第2部分：交流充电接口",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3A4A72A4B3DB6B67C8F9E196AB856E88",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-5928F89DE3DB6FD3FDDC06E709FCC4A2",
     "country": "中国",
     "topic": "电动汽车与电池",
     "code": "GB/T 20234.3-2023",
     "title": "电动汽车传导充电用连接装置 第3部分：直流充电接口",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=5928F89DE3DB6FD3FDDC06E709FCC4A2",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-044513F2A7EDC202467C1B5116BA7D1A",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 20234.3-2023",
+    "title": "电动汽车传导充电用连接装置 第3部分：直流充电接口",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=044513F2A7EDC202467C1B5116BA7D1A",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -1875,12 +2425,57 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-3E369683AFCEACE31EC1F59119EB1E73",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 20234.4-2023",
+    "title": "电动汽车传导充电用连接装置 第4部分：大功率直流充电接口",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3E369683AFCEACE31EC1F59119EB1E73",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-1D16B8BB8E41D8ECF3DC9A4C582FC15B",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 20561-2006",
+    "title": "机动车用液化石油气钢瓶定期检验与评定",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=1D16B8BB8E41D8ECF3DC9A4C582FC15B",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-8AD4D3212667F3622C3F95611EFE58E6",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB/T 20564.1-2017",
     "title": "汽车用高强度冷连轧钢板及钢带 第1部分：烘烤硬化钢",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8AD4D3212667F3622C3F95611EFE58E6",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-AC0C498FE5B6315EF4A7F829AF8FDCDF",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 20564.1-2017",
+    "title": "汽车用高强度冷连轧钢板及钢带 第1部分：烘烤硬化钢",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=AC0C498FE5B6315EF4A7F829AF8FDCDF",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -1905,12 +2500,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-7E586F045930EDFF83D5178FE78BBC84",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 20564.10-2017",
+    "title": "汽车用高强度冷连轧钢板及钢带 第10部分：孪晶诱导塑性钢",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7E586F045930EDFF83D5178FE78BBC84",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-015091FF8ED06D178F16A3A18B23EC7D",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB/T 20564.11-2017",
     "title": "汽车用高强度冷连轧钢板及钢带 第11部分：碳锰钢",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=015091FF8ED06D178F16A3A18B23EC7D",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-2E210845B697098DC89D3A57204748D6",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 20564.11-2017",
+    "title": "汽车用高强度冷连轧钢板及钢带 第11部分：碳锰钢",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2E210845B697098DC89D3A57204748D6",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -1950,12 +2575,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-E4CFEC35B56876BC4A1C3786708D1328",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 20564.13-2023",
+    "title": "汽车用高强度冷连轧钢板及钢带 第13部分：中锰钢",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E4CFEC35B56876BC4A1C3786708D1328",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-DBC7C82D499049D2D1787DEB03E06E45",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB/T 20564.14-2023",
     "title": "汽车用高强度冷连轧钢板及钢带 第14部分：低密度钢",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=DBC7C82D499049D2D1787DEB03E06E45",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-98BE7FD0D97F56F774EE207C09B1AEAB",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 20564.14-2023",
+    "title": "汽车用高强度冷连轧钢板及钢带 第14部分：低密度钢",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=98BE7FD0D97F56F774EE207C09B1AEAB",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -1980,12 +2635,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-80B0B741C6EF22D2E0279150494D8FCB",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 20564.2-2017",
+    "title": "汽车用高强度冷连轧钢板及钢带 第2部分：双相钢",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=80B0B741C6EF22D2E0279150494D8FCB",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-A8F9F6AD54D3D96CE37982BEC7E3039E",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB/T 20564.3-2017",
     "title": "汽车用高强度冷连轧钢板及钢带 第3部分: 高强度无间隙原子钢",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=A8F9F6AD54D3D96CE37982BEC7E3039E",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-A4A1B3C5F0723BAFFEC1DFF8308F08E7",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 20564.3-2017",
+    "title": "汽车用高强度冷连轧钢板及钢带 第3部分: 高强度无间隙原子钢",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=A4A1B3C5F0723BAFFEC1DFF8308F08E7",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -2070,6 +2755,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-A71FDF8833E42CAF7526AF1045D64B26",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 20564.8-2015",
+    "title": "汽车用高强度冷连轧钢板及钢带 第8部分：复相钢",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=A71FDF8833E42CAF7526AF1045D64B26",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-244859D25F90208062C47F6D571046CF",
     "country": "中国",
     "topic": "车辆标准",
@@ -2085,12 +2785,57 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-3C866D44A0DDC1378FC0699B31A85178",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 20564.9-2016",
+    "title": "汽车用高强度冷连轧钢板及钢带 第9部分：淬火配分钢",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3C866D44A0DDC1378FC0699B31A85178",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-2C09FD899CFEB71F4D84EE45A17F4B95",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 20735-2025",
+    "title": "汽车用压缩天然气减压调节器",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2C09FD899CFEB71F4D84EE45A17F4B95",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-93F5CB246F12CEA138F32812CCF9B6FE",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB/T 20887.1-2017",
     "title": "汽车用高强度热连轧钢板及钢带 第1部分：冷成形用高屈服强度钢",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=93F5CB246F12CEA138F32812CCF9B6FE",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-CDF5E7826B7B3EE7391C22FE1FF8EA62",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 20887.1-2017",
+    "title": "汽车用高强度热连轧钢板及钢带 第1部分：冷成形用高屈服强度钢",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=CDF5E7826B7B3EE7391C22FE1FF8EA62",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -2175,12 +2920,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-6B75DEFFD922A1CD05940D0323B8E426",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 20887.6-2017",
+    "title": "汽车用高强度热连轧钢板及钢带 第6部分：复相钢",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=6B75DEFFD922A1CD05940D0323B8E426",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-E66291CEE62FED58D062FCCE45B66360",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB/T 20887.7-2017",
     "title": "汽车用高强度热连轧钢板及钢带 第7部分：液压成形用钢",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E66291CEE62FED58D062FCCE45B66360",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-906727B394304E15CF6F2374AA95427D",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 20887.7-2017",
+    "title": "汽车用高强度热连轧钢板及钢带 第7部分：液压成形用钢",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=906727B394304E15CF6F2374AA95427D",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -2250,6 +3025,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-65DB9A44BC7BE17F34B1A450B6B275F1",
+    "country": "中国",
+    "topic": "车辆安全",
+    "code": "GB/T 21423-2025",
+    "title": "三轮汽车燃油箱 安全性能要求和试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=65DB9A44BC7BE17F34B1A450B6B275F1",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-6F1E5740CFBE1BDB8C83441548339519",
     "country": "中国",
     "topic": "车辆标准",
@@ -2271,6 +3061,21 @@
     "code": "GB/T 22038-2018",
     "title": "汽车轮胎静态接地压力分布试验方法",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=EA908B1357F0F224629A15030EC8498F",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-E07E643B3ECE4D3693D1CADEA81FBE2F",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 22068-2025",
+    "title": "汽车空调用电动压缩机总成",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E07E643B3ECE4D3693D1CADEA81FBE2F",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -2340,6 +3145,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-C26FC9BD664AE651B7F2982F14ACD782",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 23335-2025",
+    "title": "天然气汽车定型试验规程",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C26FC9BD664AE651B7F2982F14ACD782",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-158E765CA6EF47B9EFF674898C5AD818",
     "country": "中国",
     "topic": "车辆标准",
@@ -2355,12 +3175,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-4ECD78F1ABAB19DDFA6F643544B0A87A",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 23436-2025",
+    "title": "汽车风窗玻璃清洗液",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4ECD78F1ABAB19DDFA6F643544B0A87A",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-E9F018E2103535FC19042C2F1808EB40",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB/T 23663-2020",
     "title": "汽车轮胎纵向和横向刚性试验方法",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E9F018E2103535FC19042C2F1808EB40",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-19B0A7071C3270FCA2B2A9AA2EC29E9D",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 23663-2020",
+    "title": "汽车轮胎纵向和横向刚性试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=19B0A7071C3270FCA2B2A9AA2EC29E9D",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -2391,6 +3241,21 @@
     "code": "GB/T 23918-2009",
     "title": "三轮汽车 操纵机构的位置、最大操纵力和操纵方法",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4B709D0EC05CC9418541DCB3378B759D",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-E884267D5C31F63CA48B9CB92A603A46",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 23919-2025",
+    "title": "三轮汽车 减振器",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E884267D5C31F63CA48B9CB92A603A46",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -2650,6 +3515,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-10F2837D8DA4883BD68A9B0061CC67EE",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 24548-2009",
+    "title": "燃料电池电动汽车 术语",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=10F2837D8DA4883BD68A9B0061CC67EE",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-EB5445600F59AB45DC4710536828F491",
     "country": "中国",
     "topic": "车辆安全",
@@ -2686,6 +3566,21 @@
     "code": "GB/T 24552-2009",
     "title": "电动汽车风窗玻璃除霜除雾系统的性能要求及试验方法",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=15932F82925E1982E7DFB6E6186EFA83",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-6CF4133E153CCC7CBE6E64C83C782491",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 24552-2009",
+    "title": "电动汽车风窗玻璃除霜除雾系统的性能要求及试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=6CF4133E153CCC7CBE6E64C83C782491",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -2745,6 +3640,21 @@
     "code": "GB/T 24945-2021",
     "title": "三轮汽车 通用技术条件",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=53630E92B6D5F40C89BE422B1A2AA7ED",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-4E9A62E1609CE34BA943B6DDA2CD4D5E",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 24945-2021",
+    "title": "三轮汽车 通用技术条件",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4E9A62E1609CE34BA943B6DDA2CD4D5E",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -2904,6 +3814,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-BBCF7F64FCABD89BCC1CD4BBBF9F0039",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 26649-2025",
+    "title": "镁合金汽车车轮铸件",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=BBCF7F64FCABD89BCC1CD4BBBF9F0039",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-70AC3DC3EFFEDE544B89D1CFBC475EE4",
     "country": "中国",
     "topic": "车辆标准",
@@ -2964,6 +3889,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-22528F5B883EF03DB377D9BA970BF2B6",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 26779-2021",
+    "title": "燃料电池电动汽车加氢口",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=22528F5B883EF03DB377D9BA970BF2B6",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-FABF0AAB9FA6D5E3FBC62B86ACBBEDC3",
     "country": "中国",
     "topic": "车辆标准",
@@ -3000,6 +3940,21 @@
     "code": "GB/T 26990-2023",
     "title": "燃料电池电动汽车 车载氢系统技术条件",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=053E8570467C2269E878F0C9E376FD06",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-588A63276015CC1C8FA9B503E5748954",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 26990-2023",
+    "title": "燃料电池电动汽车 车载氢系统技术条件",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=588A63276015CC1C8FA9B503E5748954",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -3084,12 +4039,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-E727CE7E227DFE07E490BC8627B5981E",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 27930-2023",
+    "title": "非车载传导式充电机与电动汽车之间的数字通信协议",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E727CE7E227DFE07E490BC8627B5981E",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-10492C41A2017383A7C3BFD41C1CB19A",
     "country": "中国",
     "topic": "电动汽车与电池",
     "code": "GB/T 27930.2-2024",
     "title": "非车载传导式充电机与电动汽车之间的数字通信协议 第2部分：用于GB/T 20234.3的通信协议",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=10492C41A2017383A7C3BFD41C1CB19A",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-F026C93BFCF28C0E93B3C1A9F4474326",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 27930.2-2024",
+    "title": "非车载传导式充电机与电动汽车之间的数字通信协议 第2部分：用于GB/T 20234.3的通信协议",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F026C93BFCF28C0E93B3C1A9F4474326",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -3279,12 +4264,72 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-A1FBF66310D6292106F7137E023395CB",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 29041-2023",
+    "title": "汽车轮胎道路磨耗试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=A1FBF66310D6292106F7137E023395CB",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-D643E872CCE5AAC53BED984400A0EB3A",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB/T 29042-2020",
     "title": "汽车轮胎滚动阻力限值和等级",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D643E872CCE5AAC53BED984400A0EB3A",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-CBD4051B20E0C2C001AF375A8E7549DA",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 29042-2020",
+    "title": "汽车轮胎滚动阻力限值和等级",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=CBD4051B20E0C2C001AF375A8E7549DA",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-0CF89CC164CFE1CE865E9D1D3B5B995F",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 29123-2025",
+    "title": "燃料电池电动汽车运行和存放技术规范",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=0CF89CC164CFE1CE865E9D1D3B5B995F",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-B515BA8BCCD42BDC577D90C0622D14C6",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 29124-2025",
+    "title": "燃料电池电动汽车配套设施规范",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B515BA8BCCD42BDC577D90C0622D14C6",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -3315,6 +4360,21 @@
     "code": "GB/T 29307-2022",
     "title": "电动汽车用驱动电机系统可靠性试验方法",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=29788DCE80E3DDA8CE25584FDFEE1EE7",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-0207D07DA4E07E63335994B6D6FA8BE2",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 29307-2022",
+    "title": "电动汽车用驱动电机系统可靠性试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=0207D07DA4E07E63335994B6D6FA8BE2",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -3420,6 +4480,21 @@
     "code": "GB/T 29781-2013",
     "title": "电动汽车充电站通用要求",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F1B5F6A1387998F49AAD5C5CBB6EEA8C",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-6701330D46004C5D28E305A509A92821",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 29911-2025",
+    "title": "汽车租赁服务规范",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=6701330D46004C5D28E305A509A92821",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -3549,6 +4624,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-8499523825578E00067144AD22997974",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 31150-2025",
+    "title": "汽车零部件物流 塑料周转箱尺寸系列及技术要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8499523825578E00067144AD22997974",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-C76AFEC56FBCF91DC1CC3C44C99E0170",
     "country": "中国",
     "topic": "车辆标准",
@@ -3639,12 +4729,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-7CBE3A948C9065289585B6625A00FA35",
+    "country": "中国",
+    "topic": "动力性与整车性能",
+    "code": "GB/T 31486-2024",
+    "title": "电动汽车用动力蓄电池电性能要求及试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7CBE3A948C9065289585B6625A00FA35",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-3630CC50934F2FE79042CA0BAEA7BE3A",
     "country": "中国",
     "topic": "车辆安全",
     "code": "GB/T 31498-2021",
     "title": "电动汽车碰撞后安全要求",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3630CC50934F2FE79042CA0BAEA7BE3A",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-A75CA73004A2BE0B398F68A6223F9143",
+    "country": "中国",
+    "topic": "车辆安全",
+    "code": "GB/T 31498-2021",
+    "title": "电动汽车碰撞后安全要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=A75CA73004A2BE0B398F68A6223F9143",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -3705,6 +4825,21 @@
     "code": "GB/T 31881-2015",
     "title": "汽车非金属部件及材料紫外加速老化试验方法",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=34FF30E927B043D51649437EE30E1520",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-F63C94997B10234BA37368CBCB68A469",
+    "country": "中国",
+    "topic": "车辆安全",
+    "code": "GB/T 31970-2025",
+    "title": "汽车气压制动钳总成性能要求及台架试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F63C94997B10234BA37368CBCB68A469",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -3804,12 +4939,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-6C681EB8241AB4419DD39524D7397EF3",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 3273-2026",
+    "title": "汽车大梁用热轧钢板及钢带",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=6C681EB8241AB4419DD39524D7397EF3",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-13512DC4CDC9286C4E4C7C85A9E67CB0",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB/T 32796-2016",
     "title": "汽车排气系统用冷轧铁素体不锈钢钢板和钢带",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=13512DC4CDC9286C4E4C7C85A9E67CB0",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-64FC8E6EA8078536C33D559C8EC894DC",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 32796-2026",
+    "title": "汽车排气系统用冷轧铁素体不锈钢钢板及钢带",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=64FC8E6EA8078536C33D559C8EC894DC",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -3879,12 +5044,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-DBF8A32B8924AE688C0B33E904F0EAE0",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 32879-2025",
+    "title": "电动汽车更换用电池箱连接器",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=DBF8A32B8924AE688C0B33E904F0EAE0",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-F89312EB188D7611F2D3CEF003C7A9AC",
     "country": "中国",
     "topic": "电动汽车与电池",
     "code": "GB/T 32895-2025",
     "title": "电动汽车快换电池箱通信协议",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F89312EB188D7611F2D3CEF003C7A9AC",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-3B7B673FC5D494A78C45495A9ECBD3FB",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 32895-2025",
+    "title": "电动汽车快换电池箱通信协议",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3B7B673FC5D494A78C45495A9ECBD3FB",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -3915,6 +5110,21 @@
     "code": "GB/T 32960.1-2025",
     "title": "电动汽车远程服务与管理系统技术规范 第1部分：总则",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=67BCC8F6A51D4F19845F05BBFB7A63ED",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-86416884A36BBA4B20BEDBADE99CE4A1",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 32960.2-2025",
+    "title": "电动汽车远程服务与管理系统技术规范 第2部分：车载终端",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=86416884A36BBA4B20BEDBADE99CE4A1",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -3999,6 +5209,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-4A4A63D077E7113C9E77F6E98950EAFA",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 33206-2025",
+    "title": "汽车多楔带性能试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4A4A63D077E7113C9E77F6E98950EAFA",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-CFFD33165038CB5171645C1E9BA0F3CF",
     "country": "中国",
     "topic": "车辆标准",
@@ -4059,12 +5284,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-9F9F87D7E6407F28E1C010B81505E8CB",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 33341-2025",
+    "title": "电动汽车快换电池箱架",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=9F9F87D7E6407F28E1C010B81505E8CB",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-F3D39A7A46A49ECAF20B73F19AC08EA4",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB/T 33389-2016",
     "title": "汽车装饰用机织物及机织复合物",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F3D39A7A46A49ECAF20B73F19AC08EA4",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-077248FD151984378C530143C0BD55E6",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 33594-2025",
+    "title": "电动汽车充电用电缆",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=077248FD151984378C530143C0BD55E6",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -4149,12 +5404,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-55B57BFAFF751D7540F08DBA1B27E7F8",
+    "country": "中国",
+    "topic": "动力性与整车性能",
+    "code": "GB/T 34013-2026",
+    "title": "电动汽车用动力蓄电池产品规格尺寸",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=55B57BFAFF751D7540F08DBA1B27E7F8",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-60E981B01DE41613119F9C788AE3EAE4",
     "country": "中国",
     "topic": "动力性与整车性能",
     "code": "GB/T 34014-2017",
     "title": "汽车动力蓄电池编码规则",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=60E981B01DE41613119F9C788AE3EAE4",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-866A0537363BC00DD39A094F5A59EB8C",
+    "country": "中国",
+    "topic": "动力性与整车性能",
+    "code": "GB/T 34014-2017",
+    "title": "汽车动力蓄电池编码规则",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=866A0537363BC00DD39A094F5A59EB8C",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -4239,6 +5524,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-44A9FCB6D8BA2FA0F487F14F8B58278D",
+    "country": "中国",
+    "topic": "车辆安全",
+    "code": "GB/T 34402-2017",
+    "title": "汽车产品安全 风险评估与风险控制指南",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=44A9FCB6D8BA2FA0F487F14F8B58278D",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-4165C3EE93AB6AD818EA933285A0DA32",
     "country": "中国",
     "topic": "车辆安全",
@@ -4290,6 +5590,21 @@
     "code": "GB/T 34566-2017",
     "title": "汽车用热冲压钢板及钢带",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=A3C287260B8770AB83A1114ED1C5B796",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-2E941E15927A5FD27EC74A0335152DCD",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 34566-2017",
+    "title": "汽车用热冲压钢板及钢带",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2E941E15927A5FD27EC74A0335152DCD",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -4359,12 +5674,72 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-51EC022DDBACBF81A049E056B85D0B33",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 34657.1-2025",
+    "title": "电动汽车传导充电互操作性测试规范 第1部分：供电设备",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=51EC022DDBACBF81A049E056B85D0B33",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-F190A1B56E3011885265722D37A5448F",
     "country": "中国",
     "topic": "电动汽车与电池",
     "code": "GB/T 34657.2-2017",
     "title": "电动汽车传导充电互操作性测试规范 第2部分：车辆",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F190A1B56E3011885265722D37A5448F",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-93ADBF9DAAC38E8D3FF904286BD40954",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 34657.2-2017",
+    "title": "电动汽车传导充电互操作性测试规范 第2部分：车辆",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=93ADBF9DAAC38E8D3FF904286BD40954",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-566A2DE481E813D80D818B1E0D8AEDA6",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 34657.2-2026",
+    "title": "电动汽车传导充电互操作性测试规范 第2部分：车辆",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=566A2DE481E813D80D818B1E0D8AEDA6",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-975E9E715CEBF5E2C8E3EB8C17F675B4",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 34658-2025",
+    "title": "电动汽车非车载传导式充电机与电池管理系统之间的通信协议一致性测试",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=975E9E715CEBF5E2C8E3EB8C17F675B4",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -4395,6 +5770,21 @@
     "code": "GB/T 35178-2017",
     "title": "燃料电池电动汽车 氢气消耗量 测量方法",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3A1662657C271C4D07FA47D88A851F49",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-4574D058C7C30641D70A96783F70D968",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 35178-2017",
+    "title": "燃料电池电动汽车 氢气消耗量 测量方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4574D058C7C30641D70A96783F70D968",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -4644,6 +6034,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-7FBEEC280438076EB6A3726F1479E22F",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 36654-2026",
+    "title": "76GHz～79GHz汽车雷达射频指标技术要求及测试方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7FBEEC280438076EB6A3726F1479E22F",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-92CAA9603582FEE6400A0BEA61396CBE",
     "country": "中国",
     "topic": "车辆标准",
@@ -4719,6 +6124,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-B770E78A89497A13C07C57AC668133E6",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 36883-2026",
+    "title": "液化天然气（LNG）汽车技术要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B770E78A89497A13C07C57AC668133E6",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-FB0B0A17C1BE21CD49E08C6A3B61B28E",
     "country": "中国",
     "topic": "车辆安全",
@@ -4779,6 +6199,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-E28AC76FCDEB808AAA2AE7EAF6E9BDB2",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 37133-2025",
+    "title": "电动汽车用高压连接系统",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E28AC76FCDEB808AAA2AE7EAF6E9BDB2",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-D5354163BFA0139AD86C02204641C878",
     "country": "中国",
     "topic": "排放与能耗",
@@ -4794,12 +6229,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-8307744F141820E020E4AECBFCBED66F",
+    "country": "中国",
+    "topic": "排放与能耗",
+    "code": "GB/T 37154-2018",
+    "title": "燃料电池电动汽车 整车氢气排放测试方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8307744F141820E020E4AECBFCBED66F",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-49AF5410CDA18A821E9580FC8342BADC",
     "country": "中国",
     "topic": "车辆安全",
     "code": "GB/T 37224-2018",
     "title": "汽车用鼓式制动片",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=49AF5410CDA18A821E9580FC8342BADC",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-DA033847A62136D30A64A9242CE32157",
+    "country": "中国",
+    "topic": "车辆安全",
+    "code": "GB/T 37224-2018",
+    "title": "汽车用鼓式制动片",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=DA033847A62136D30A64A9242CE32157",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -4845,6 +6310,21 @@
     "code": "GB/T 37269-2018",
     "title": "汽车用盘式制动衬块总成",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=96D4347AA83F328C1212036273362C39",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-1B6F5D20C7FA703CF2778CA2BE9C0B92",
+    "country": "中国",
+    "topic": "车辆安全",
+    "code": "GB/T 37269-2018",
+    "title": "汽车用盘式制动衬块总成",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=1B6F5D20C7FA703CF2778CA2BE9C0B92",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -5078,12 +6558,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-47D245CAD75414B99E2E6A5F8DCCA2A7",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 38117-2019",
+    "title": "电动汽车产品使用说明 应急救援",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=47D245CAD75414B99E2E6A5F8DCCA2A7",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-83CCA04B91B9B5FC6F19BD54E23320B7",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB/T 38146.1-2019",
     "title": "中国汽车行驶工况 第1部分：轻型汽车",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=83CCA04B91B9B5FC6F19BD54E23320B7",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-13C42F23B1AC5343E7805233F024A0D4",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 38146.1-2019",
+    "title": "中国汽车行驶工况 第1部分：轻型汽车",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=13C42F23B1AC5343E7805233F024A0D4",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -5107,12 +6617,41 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-A25DE6D9FBB2DE240383B44FA3EC5225",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 38146.2-2019",
+    "title": "中国汽车行驶工况 第2部分：重型商用车辆",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=A25DE6D9FBB2DE240383B44FA3EC5225",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-FB6C160525F32409218F38D6B4F38AAA",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB/T 38146.3-2021",
     "title": "中国汽车行驶工况 第3部分：发动机",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FB6C160525F32409218F38D6B4F38AAA",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-B5B44A7A1AD15CFBFF75832DE76CA3E0",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 38146.3-2021",
+    "title": "中国汽车行驶工况 第3部分：发动机",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B5B44A7A1AD15CFBFF75832DE76CA3E0",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -5158,6 +6697,21 @@
     "code": "GB/T 38283-2019",
     "title": "电动汽车灾害事故应急救援指南",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=861D51DEB195AA8BC4E1B31C431EB590",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-165436288FA1F0E2D96003EEC51A84CA",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 38283-2019",
+    "title": "电动汽车灾害事故应急救援指南",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=165436288FA1F0E2D96003EEC51A84CA",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -5242,12 +6796,57 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-57077D261D49CC000D5BCBE8AA067B0E",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 38775.1-2020",
+    "title": "电动汽车无线充电系统 第1部分：通用要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=57077D261D49CC000D5BCBE8AA067B0E",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-276ECEC9F5611B4E6BAE40D2916B1946",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 38775.10-2025",
+    "title": "电动汽车无线充电系统 第10部分：通信协议一致性测试",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=276ECEC9F5611B4E6BAE40D2916B1946",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-3EF53449438ADD8B695BACF9D1C6A1F6",
     "country": "中国",
     "topic": "电动汽车与电池",
     "code": "GB/T 38775.2-2020",
     "title": "电动汽车无线充电系统 第2部分：车载充电机和无线充电设备之间的通信协议",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3EF53449438ADD8B695BACF9D1C6A1F6",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-3EEB34FC62DE8D177FBFAB84DCD311A3",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 38775.2-2020",
+    "title": "电动汽车无线充电系统 第2部分：车载充电机和无线充电设备之间的通信协议",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3EEB34FC62DE8D177FBFAB84DCD311A3",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -5272,12 +6871,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-C5E6B7BCCF1024FA5778206FCE5D8549",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 38775.3-2020",
+    "title": "电动汽车无线充电系统 第3部分：特殊要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C5E6B7BCCF1024FA5778206FCE5D8549",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-196ED791441E6281FCCDF006903806B4",
     "country": "中国",
     "topic": "电动汽车与电池",
     "code": "GB/T 38775.4-2020",
     "title": "电动汽车无线充电系统 第4部分：电磁环境限值与测试方法",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=196ED791441E6281FCCDF006903806B4",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-350C2D3A44027E918CE09F27276547AA",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 38775.4-2020",
+    "title": "电动汽车无线充电系统 第4部分：电磁环境限值与测试方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=350C2D3A44027E918CE09F27276547AA",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -5302,12 +6931,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-4A625F79CDA8DD79AC251E2E571728E1",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 38775.5-2021",
+    "title": "电动汽车无线充电系统 第5部分：电磁兼容性要求和试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4A625F79CDA8DD79AC251E2E571728E1",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-B2D335F345664C6D873F14F0481F3E3B",
     "country": "中国",
     "topic": "电动汽车与电池",
     "code": "GB/T 38775.6-2021",
     "title": "电动汽车无线充电系统 第6部分：互操作性要求及测试 地面端",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B2D335F345664C6D873F14F0481F3E3B",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-47A4903EA13B607BFDA665F887374B4E",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 38775.6-2021",
+    "title": "电动汽车无线充电系统 第6部分：互操作性要求及测试 地面端",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=47A4903EA13B607BFDA665F887374B4E",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -5332,6 +6991,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-E7445769C2BF817C3C4E6CB244A173D4",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 38775.7-2021",
+    "title": "电动汽车无线充电系统 第7部分：互操作性要求及测试 车辆端",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E7445769C2BF817C3C4E6CB244A173D4",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-43BEEC50A72954115B28F51A2DECE501",
     "country": "中国",
     "topic": "电动汽车与电池",
@@ -5341,6 +7015,35 @@
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-2B697666A3C02C53862BCF5277A20C79",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 38775.8-2023",
+    "title": "电动汽车无线充电系统 第8部分：商用车应用特殊要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2B697666A3C02C53862BCF5277A20C79",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-792B785BFA9192FFC8D0D0BE2CE51F7E",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 38775.9-2025",
+    "title": "电动汽车无线充电系统 第9部分：车载充电机和无线充电设备之间的通信协议 应用层及数据链路层",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=792B785BFA9192FFC8D0D0BE2CE51F7E",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
       "商用车"
     ],
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
@@ -5421,12 +7124,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-2F0259638FC6DD4037F9A8C8CC79283A",
+    "country": "中国",
+    "topic": "动力性与整车性能",
+    "code": "GB/T 39086-2026",
+    "title": "电动汽车用动力蓄电池管理系统功能安全要求及试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2F0259638FC6DD4037F9A8C8CC79283A",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-667FED7F07C1C55433F17674C1F7120C",
     "country": "中国",
     "topic": "电动汽车与电池",
     "code": "GB/T 39132-2020",
     "title": "燃料电池电动汽车定型试验规程",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=667FED7F07C1C55433F17674C1F7120C",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-81FD88C650F6C96F247DC561614118CB",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 39132-2020",
+    "title": "燃料电池电动汽车定型试验规程",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=81FD88C650F6C96F247DC561614118CB",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -5541,12 +7274,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-B22D927A2D57B68A28C1745E65BA5603",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 39631-2020",
+    "title": "新能源汽车空调压缩机用伺服电动机系统通用规范",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B22D927A2D57B68A28C1745E65BA5603",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-68B615301B6012B130FD230E836C6D11",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB/T 39702-2020",
     "title": "汽车轮胎力和力矩试验方法",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=68B615301B6012B130FD230E836C6D11",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-96B82C99F4BD55D55306B03BFD9DE5F3",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 39702-2020",
+    "title": "汽车轮胎力和力矩试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=96B82C99F4BD55D55306B03BFD9DE5F3",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -5646,6 +7409,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-7DB18DFFC27DB622C6912E483A8D6F2E",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 39970-2021",
+    "title": "汽车轮胎惯性滑行通过噪声限值和等级",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7DB18DFFC27DB622C6912E483A8D6F2E",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-8449E90DB19DACD7036DF9815806D7E3",
     "country": "中国",
     "topic": "车辆标准",
@@ -5661,12 +7439,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-29E2D283F328E525935D3F3AECC88770",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 39971-2021",
+    "title": "汽车轮胎湿路面相对抓着指数限值和等级",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=29E2D283F328E525935D3F3AECC88770",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-7F8FEA35CAE388B191FB39D5A4951B00",
     "country": "中国",
     "topic": "车辆安全",
     "code": "GB/T 40032-2021",
     "title": "电动汽车换电安全要求",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7F8FEA35CAE388B191FB39D5A4951B00",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-BCE196F1D8630CA24C1A747CEE99D811",
+    "country": "中国",
+    "topic": "车辆安全",
+    "code": "GB/T 40032-2021",
+    "title": "电动汽车换电安全要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=BCE196F1D8630CA24C1A747CEE99D811",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -5750,6 +7558,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-707514D484ED09E90A160BC833A460C1",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 40428-2021",
+    "title": "电动汽车传导充电电磁兼容性要求和试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=707514D484ED09E90A160BC833A460C1",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-4754CB1B7AD798F288C52D916BFECA34",
     "country": "中国",
     "topic": "车辆标准",
@@ -5780,12 +7603,42 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-DAA9C483ADAF46F5EED0F22A0A5470E0",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 40432-2021",
+    "title": "电动汽车用传导式车载充电机",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=DAA9C483ADAF46F5EED0F22A0A5470E0",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-119FAB20E6573278E20351FF20CEE1B5",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB/T 40433-2021",
     "title": "电动汽车用混合电源技术要求",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=119FAB20E6573278E20351FF20CEE1B5",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-6FB8E458A1DFD522F234C7BADCA7BBCD",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 40433-2021",
+    "title": "电动汽车用混合电源技术要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=6FB8E458A1DFD522F234C7BADCA7BBCD",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -5810,12 +7663,41 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-972FBF5F382663192BDF80EC5B39F591",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 40711.3-2026",
+    "title": "乘用车循环外技术/装置节能效果评价方法 第3部分：汽车空调",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=972FBF5F382663192BDF80EC5B39F591",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-E57BE8055BD34DF1BF2F3A3A18B33954",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB/T 40716-2021",
     "title": "汽车轮胎气密性试验方法",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E57BE8055BD34DF1BF2F3A3A18B33954",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-338C1E9C47CEC8DFA8FD1D54818F6BF3",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 40716-2021",
+    "title": "汽车轮胎气密性试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=338C1E9C47CEC8DFA8FD1D54818F6BF3",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -5891,6 +7773,21 @@
     "code": "GB/T 4094.2-2017",
     "title": "电动汽车 操纵件、指示器及信号装置的标志",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2D5B68D4522E7D9E824097E8CF79DAF7",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-3502000C644055F340D8261F33573367",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 4094.2-2017",
+    "title": "电动汽车 操纵件、指示器及信号装置的标志",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3502000C644055F340D8261F33573367",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -6379,6 +8276,66 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-AC04D4A73910F3F5088A3E8156743216",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 44130.2-2025",
+    "title": "电动汽车充换电服务信息交换 第2部分: 公共信息交换规范",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=AC04D4A73910F3F5088A3E8156743216",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-6D740F78158FAE2E452499E9E944F62A",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 44130.3-2025",
+    "title": "电动汽车充换电服务信息交换 第3部分：业务信息交换规范",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=6D740F78158FAE2E452499E9E944F62A",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-739EDAB57E577253C8DF06B18A801A46",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 44130.4-2025",
+    "title": "电动汽车充换电服务信息交换 第4部分：充换电设备与服务平台信息交换",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=739EDAB57E577253C8DF06B18A801A46",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-AE195ADC2C62F6D28DC091277A68C946",
+    "country": "中国",
+    "topic": "车辆安全",
+    "code": "GB/T 44130.5-2025",
+    "title": "电动汽车充换电服务信息交换 第5部分：数据传输及安全",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=AE195ADC2C62F6D28DC091277A68C946",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-1F29F3F930E9660CEFA7F54C57B6854F",
     "country": "中国",
     "topic": "车辆安全",
@@ -6709,6 +8666,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-71D637A05239513F721B45E31BFB1AAF",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 44993-2024",
+    "title": "电动汽车非车载充电机现场检测仪",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=71D637A05239513F721B45E31BFB1AAF",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-9CDE60099CD6AA11502C88BC3923F436",
     "country": "中国",
     "topic": "车辆标准",
@@ -6904,6 +8876,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-129C7B38DCA09477ACDF884143A94278",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 45677-2025",
+    "title": "新能源汽车电池包上盖复合材料成型模",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=129C7B38DCA09477ACDF884143A94278",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-33284E1909C3EF16C4AC5EFC24E468AE",
     "country": "中国",
     "topic": "车辆安全",
@@ -6964,12 +8951,477 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-E2AA40D45091139D07DEECE4986AC462",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 46023.3-2025",
+    "title": "汽车用智能变色玻璃 第3部分：悬浮粒子调光玻璃",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E2AA40D45091139D07DEECE4986AC462",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-100B3DA2FD2F5EF1B72D5F7A05D17A47",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 46098-2025",
+    "title": "汽车主动降噪系统性能要求和试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=100B3DA2FD2F5EF1B72D5F7A05D17A47",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-3A5CE50521D9EFA1259B7A0431D569EF",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 46148-2025",
+    "title": "电动汽车智能充放电设备技术规范",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3A5CE50521D9EFA1259B7A0431D569EF",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-DC6996276F3F94DEC6D440576A9D021D",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 46148-2025",
+    "title": "电动汽车智能充放电设备技术规范",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=DC6996276F3F94DEC6D440576A9D021D",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-ADD1FC636EB2647803C149141282E319",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 46439-2025",
+    "title": "氢能源汽车管路用不锈钢无缝钢管",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=ADD1FC636EB2647803C149141282E319",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-C3542018DF2BBDDDED2DC83E6BA00E72",
+    "country": "中国",
+    "topic": "动力性与整车性能",
+    "code": "GB/T 46481-2025",
+    "title": "混合动力电动汽车及多电机纯电动汽车动力系统功率测试方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C3542018DF2BBDDDED2DC83E6BA00E72",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-73D6306449D77ABC026168DE6BFA31D3",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 46926-2025",
+    "title": "轻型汽车视野辅助系统技术要求及试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=73D6306449D77ABC026168DE6BFA31D3",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-D0A1838047E3F5227AC4F7B5721B24FC",
+    "country": "中国",
+    "topic": "动力性与整车性能",
+    "code": "GB/T 46991.1-2025",
+    "title": "电动汽车车载动力电池耐久性要求及试验方法 第1部分:轻型汽车",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D0A1838047E3F5227AC4F7B5721B24FC",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-A67B9AB2C58C7A1B32DF48FC63B92E80",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 47001-2025",
+    "title": "智能网联汽车数字身份及认证通用规范",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=A67B9AB2C58C7A1B32DF48FC63B92E80",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-F1D96EE9F6E84D109F1AC57BDF7A1412",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 47025-2026",
+    "title": "智能网联汽车 自动驾驶功能仿真试验方法及要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F1D96EE9F6E84D109F1AC57BDF7A1412",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-43A26C0199B361FD9A93A9FD27BFAA5D",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 47031-2026",
+    "title": "智能网联汽车 自动泊车系统性能要求与试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=43A26C0199B361FD9A93A9FD27BFAA5D",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-F493E6BDCF7210EB024E71C0BE1BA911",
+    "country": "中国",
+    "topic": "动力性与整车性能",
+    "code": "GB/T 47136-2026",
+    "title": "纯电动汽车动力蓄电池健康与安全状态评估规范",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F493E6BDCF7210EB024E71C0BE1BA911",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-C59C18FDB4E4941F8F02188777DCEDE0",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 47315-2026",
+    "title": "汽车结构耐久性道路模拟台架试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C59C18FDB4E4941F8F02188777DCEDE0",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-FE51792C1A86F3C59470A27E7FD1C9B1",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 47341-2026",
+    "title": "智能网联汽车 车载操作系统技术要求及试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FE51792C1A86F3C59470A27E7FD1C9B1",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-7C0C8261A75B18FF591DD8AC07669375",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 47351-2026",
+    "title": "智能网联汽车 车控操作系统技术要求及试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7C0C8261A75B18FF591DD8AC07669375",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-AA03F21B25FACFF947C1FA707F31A3CC",
+    "country": "中国",
+    "topic": "车辆安全",
+    "code": "GB/T 47439-2026",
+    "title": "新能源汽车维修作业安全要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=AA03F21B25FACFF947C1FA707F31A3CC",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-7B2C99C3CD8D91391FD7E391606649DE",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 47503-2026",
+    "title": "电动汽车有序充电系统建设运行技术导则",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7B2C99C3CD8D91391FD7E391606649DE",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-0A8CD5FB4B4C00BB9F4ABBC30A37324A",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 47645-2026",
+    "title": "温室气体 产品碳足迹量化方法与要求 电动汽车充电设备",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=0A8CD5FB4B4C00BB9F4ABBC30A37324A",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-FFA385901C65324B1A556795AE66AEC7",
     "country": "中国",
     "topic": "车辆标准",
     "code": "GB/T 4780-2020",
     "title": "汽车车身术语",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FFA385901C65324B1A556795AE66AEC7",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-0ABE825DDD36CC20737782911F8139FB",
+    "country": "中国",
+    "topic": "动力性与整车性能",
+    "code": "GB/T 47971.1-2026",
+    "title": "电动汽车动力蓄电池安全评价指南 第1部分：单体及模块",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=0ABE825DDD36CC20737782911F8139FB",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-D71DB287564E8B608F943AECB18F5512",
+    "country": "中国",
+    "topic": "动力性与整车性能",
+    "code": "GB/T 47971.2-2026",
+    "title": "电动汽车动力蓄电池安全评价指南 第2部分：电池包及系统",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D71DB287564E8B608F943AECB18F5512",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-0DDCACACCCCB7818FBB76F0C42E022D3",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 48093.1-2026",
+    "title": "电动汽车用固态电池 第1部分：术语和分类",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=0DDCACACCCCB7818FBB76F0C42E022D3",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-4DA61813F007F464A8DD96748B4CC4F5",
+    "country": "中国",
+    "topic": "动力性与整车性能",
+    "code": "GB/T 48100-2026",
+    "title": "电动汽车动力蓄电池在役检测试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4DA61813F007F464A8DD96748B4CC4F5",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-35EE989A940F293F6075B80DD96BC72E",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 48140-2026",
+    "title": "汽车软件质量与缺陷管理规范",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=35EE989A940F293F6075B80DD96BC72E",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-D84896FA68D593B1656368C8153A3F03",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 48166-2026",
+    "title": "汽车用多芯片模组（MCM）应力试验要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D84896FA68D593B1656368C8153A3F03",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-C6BB64EA86A9ACE455F675C26F80956C",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 48217-2026",
+    "title": "温室气体 产品碳足迹量化方法与要求 电动汽车",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C6BB64EA86A9ACE455F675C26F80956C",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-57193F90C0F672744E1FC88D597323EF",
+    "country": "中国",
+    "topic": "动力性与整车性能",
+    "code": "GB/T 48266-2026",
+    "title": "温室气体 产品碳足迹量化方法与要求 汽车动力电池",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=57193F90C0F672744E1FC88D597323EF",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-DC9A7F3EA5EF8617E906B75261247FDB",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 48267-2026",
+    "title": "温室气体 产品碳足迹量化方法与要求 汽车驱动电机",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=DC9A7F3EA5EF8617E906B75261247FDB",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-A8868A3BC2DDE587FC3F06CA1FE4F5BB",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 48311-2026",
+    "title": "出租汽车无障碍运营服务规范",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=A8868A3BC2DDE587FC3F06CA1FE4F5BB",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-EAC38BFA2AB26E00B95D9C7051AB9571",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 48322-2026",
+    "title": "电动汽车用驱动电机系统效率试验方法",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=EAC38BFA2AB26E00B95D9C7051AB9571",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-68C870BD0DC77E0007B63CF31FAE8ED8",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 48413-2026",
+    "title": "汽车用分立器件应力试验要求",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=68C870BD0DC77E0007B63CF31FAE8ED8",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-6856F53642D7427AD177FA973F82C3E2",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/T 48467-2026",
+    "title": "智能实验室 仪器设备 电动汽车充电装置试验设备的数据接口",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=6856F53642D7427AD177FA973F82C3E2",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
@@ -7084,6 +9536,21 @@
     "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
   },
   {
+    "id": "cn-openstd-54E71EAEEBC7CCF51BAA81B912C01E08",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/T 5764-2023",
+    "title": "汽车用离合器面片",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=54E71EAEEBC7CCF51BAA81B912C01E08",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
     "id": "cn-openstd-DE7731930D514E82487ECD469B0A7E71",
     "country": "中国",
     "topic": "车辆标准",
@@ -7120,6 +9587,51 @@
     "code": "GB/T 7037-2025",
     "title": "载重汽车翻新轮胎",
     "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=418B1E2C688C22B2A4432B896623C4AC",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-366D3C67D55C649BEE6E69165178BC6D",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/Z 144-2025",
+    "title": "标准化教育课程建设指南 汽车标准化与应用",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=366D3C67D55C649BEE6E69165178BC6D",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-2241EB5DEA51166534FFF93960EB9369",
+    "country": "中国",
+    "topic": "车辆标准",
+    "code": "GB/Z 177.7-2026",
+    "title": "人工智能终端智能化分级 第7部分：汽车座舱",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2241EB5DEA51166534FFF93960EB9369",
+    "source": "国家标准全文公开系统 · 已核验在线预览",
+    "kind": "preview",
+    "vehicles": [
+      "乘用车",
+      "商用车"
+    ],
+    "note": "已核验官方在线预览页面可打开；请在内置阅读窗点击“在线预览”。下载权限、标准现行状态与适用范围以官方页面为准。"
+  },
+  {
+    "id": "cn-openstd-8A2DA03763F20E88705FFEAEAE420CE3",
+    "country": "中国",
+    "topic": "电动汽车与电池",
+    "code": "GB/Z 214-2026",
+    "title": "电动汽车固态电池用固体电解质技术规范",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8A2DA03763F20E88705FFEAEAE420CE3",
     "source": "国家标准全文公开系统 · 已核验在线预览",
     "kind": "preview",
     "vehicles": [
