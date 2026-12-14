@@ -4,8 +4,10 @@ const base='https://openstd.samr.gov.cn/bzgk/gb/';
 const terms=['汽车','机动车','摩托车','乘用车','商用车','电动汽车'];
 const candidates=new Map(),failures=[];
 const output='catalog-china-openstd-previews.json';
-const existing=fs.existsSync(output)?JSON.parse(fs.readFileSync(output,'utf8')):[];
+const existingRaw=fs.existsSync(output)?JSON.parse(fs.readFileSync(output,'utf8')):[];
+const existing=[...new Map(existingRaw.map(x=>[x.code,x])).values()];
 const known=new Set(existing.map(x=>x.id));
+const knownCodes=new Set(existing.map(x=>x.code));
 const progressPath='data/openstd-probed.json';
 const probed=new Set(fs.existsSync(progressPath)?JSON.parse(fs.readFileSync(progressPath,'utf8')):[]);
 for(const term of terms){
@@ -35,7 +37,7 @@ for(const term of terms){
 }
 
 const limit=Math.max(1,Number(process.env.OPENSTD_MAX_PROBES||250));
-const pending=[...candidates.values()].filter(x=>!known.has(`cn-openstd-${x.hcno}`)&&!probed.has(x.hcno)).slice(0,limit),rows=[...existing];let cursor=0,networkFailures=0;
+const pending=[...candidates.values()].filter(x=>!known.has(`cn-openstd-${x.hcno}`)&&!knownCodes.has(x.code)&&!probed.has(x.hcno)).slice(0,limit),rows=[...existing];let cursor=0,networkFailures=0;
 async function worker(){while(cursor<pending.length){const x=pending[cursor++];try{
  if(networkFailures>=12)break;
  const detail=`https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=${x.hcno}`;
@@ -54,9 +56,10 @@ async function worker(){while(cursor<pending.length){const x=pending[cursor++];t
  probed.add(x.hcno);
  }catch(error){failures.push({code:x.code,error:String(error)});networkFailures++}}}
 await Promise.all(Array.from({length:2},worker));
-rows.sort((a,b)=>a.code.localeCompare(b.code,'zh'));
-fs.writeFileSync(output,JSON.stringify(rows,null,2)+'\n');
+const unique=[...new Map(rows.map(x=>[x.code,x])).values()];
+unique.sort((a,b)=>a.code.localeCompare(b.code,'zh'));
+fs.writeFileSync(output,JSON.stringify(unique,null,2)+'\n');
 fs.mkdirSync('data',{recursive:true});
 fs.writeFileSync(progressPath,JSON.stringify([...probed].sort())+'\n');
-console.log(JSON.stringify({candidates:candidates.size,attempted:pending.length,verifiedOnline:rows.length,probed:probed.size,failures:failures.length,sample:failures.slice(0,5)},null,2));
+console.log(JSON.stringify({candidates:candidates.size,attempted:pending.length,verifiedOnline:unique.length,probed:probed.size,failures:failures.length,sample:failures.slice(0,5)},null,2));
 
