@@ -380,7 +380,18 @@ function Show-Reader($item) {
       $reader.Controls.Add($attachmentPicker);$attachmentPicker.BringToFront();$header.BringToFront()
       $attachmentPicker.SelectedIndex=0
     }
-    $viewer.Add_NavigationCompleted({if(-not $_.IsSuccess){$header.Text='官方页面加载失败；请检查网络或使用“官方链接”。'}})
+    $script:readerHeaderText=$header.Text
+    $script:readerAutoPreview=($item.kind -eq 'preview' -and $readerUrl -match 'openstd\.samr\.gov\.cn/bzgk/std/newGbInfo')
+    $viewer.Add_NavigationCompleted({
+      param($sender,$eventArgs)
+      if(-not $eventArgs.IsSuccess){$header.Text='官方页面暂时无法加载；可稍后重试或使用“官方链接”。';return}
+      if($sender.Source.AbsolutePath -match '/404\.jsp$'){$header.Text='官方预览当前不可用；请在标准详情页核对开放状态。';return}
+      $header.Text=$script:readerHeaderText
+      if($script:readerAutoPreview -and $sender.Source.AbsoluteUri -match '/newGbInfo\?'){
+        $script:readerAutoPreview=$false
+        [void]$sender.CoreWebView2.ExecuteScriptAsync("document.querySelector('.ck_btn')?.click();")
+      }
+    })
     $script:readerView=$viewer;$script:readerForm=$reader;$script:readerTarget=$readerUrl
     $script:readerEnvironmentTask=$null;$script:readerInitTask=$null
     $reader.Add_Shown({
