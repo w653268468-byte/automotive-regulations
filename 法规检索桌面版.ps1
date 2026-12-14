@@ -222,6 +222,11 @@ $searchTimer.Add_Tick({$searchTimer.Stop();Refresh-Grid})
 function Refresh-Grid {
   $grid.Rows.Clear()
   $query=$search.Text.Trim().ToLowerInvariant()
+  $queryVariants=@($query)
+  if($query){
+    $aliases=@{'混动'='混合动力';'插混'='插电式混合动力';'油耗'='燃料消耗';'电耗'='电能消耗';'新能源车'='新能源汽车'}
+    foreach($alias in $aliases.Keys){if($query.Contains($alias)){$queryVariants+= $query.Replace($alias,$aliases[$alias])}}
+  }
   $exactCodeMatch=$false
   if($query){foreach($candidate in $items){if([string]$candidate.code -and $candidate.code.ToLowerInvariant() -eq $query){$exactCodeMatch=$true;break}}}
   foreach($item in $items){
@@ -231,7 +236,7 @@ function Refresh-Grid {
     if($topic.SelectedIndex -gt 0 -and -not (Matches-Topic $item ([string]$topic.SelectedItem))){continue}
     $text=($item.code+' '+$item.title+' '+$item.country+' '+$item.topic+' '+$item.source).ToLowerInvariant()
     if($exactCodeMatch){if($item.code.ToLowerInvariant() -ne $query){continue}}
-    elseif($query -and -not $text.Contains($query)){continue}
+    elseif($query -and -not @($queryVariants|Where-Object {$text.Contains($_)}).Count){continue}
     $flag=if($item.recordType -eq '历史最终规则'){'历史规则 PDF'}elseif($item.kind -eq 'pdf'){'在线 PDF'}elseif($item.kind -eq 'preview'){'官方在线预览'}elseif($item.kind -eq 'catalog'){'目录题录'}else{'官方页面'}
     $index=$grid.Rows.Add($item.country,($item.vehicles -join '、'),$item.topic,$item.code,$item.title,$item.source,$flag)
     $grid.Rows[$index].Tag=$item
