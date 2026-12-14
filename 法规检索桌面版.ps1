@@ -164,6 +164,8 @@ $grid.SelectionMode='FullRowSelect';$grid.MultiSelect=$false;$grid.AutoSizeColum
 $grid.BackgroundColor=[System.Drawing.Color]::White
 $grid.BorderStyle='None';$grid.RowHeadersVisible=$false
 $grid.RowTemplate.Height=34;$grid.ColumnHeadersHeight=42
+$grid.ColumnHeadersHeightSizeMode='DisableResizing'
+$grid.AutoSizeRowsMode='None'
 $grid.ColumnHeadersBorderStyle='None';$grid.CellBorderStyle='SingleHorizontal'
 $grid.EnableHeadersVisualStyles=$false
 $grid.ColumnHeadersDefaultCellStyle.BackColor=[System.Drawing.Color]::FromArgb(19,77,82)
@@ -177,7 +179,23 @@ $grid.Columns[4].FillWeight=220
 $grid.Columns[0].FillWeight=85;$grid.Columns[1].FillWeight=110
 $grid.Columns[2].FillWeight=120;$grid.Columns[3].FillWeight=115
 $grid.Columns[5].FillWeight=135;$grid.Columns[6].FillWeight=85
+$grid.Add_CellFormatting({
+  param($sender,$eventArgs)
+  if($eventArgs.RowIndex -lt 0 -or $eventArgs.ColumnIndex -ne 6){return}
+  $value=[string]$eventArgs.Value
+  if($value -eq '在线 PDF'){$eventArgs.CellStyle.ForeColor=[System.Drawing.Color]::FromArgb(18,112,94)}
+  elseif($value -eq '官方在线预览'){$eventArgs.CellStyle.ForeColor=[System.Drawing.Color]::FromArgb(151,98,24)}
+  elseif($value -eq '历史规则 PDF'){$eventArgs.CellStyle.ForeColor=[System.Drawing.Color]::FromArgb(101,109,121)}
+})
 $form.Controls.Add($grid)
+$emptyState=New-Object System.Windows.Forms.Label
+$emptyState.Text='没有找到匹配的法规。试试清空关键词，或选择“全部主题”。'
+$emptyState.TextAlign='MiddleCenter'
+$emptyState.ForeColor=[System.Drawing.Color]::FromArgb(97,112,119)
+$emptyState.BackColor=[System.Drawing.Color]::White
+$emptyState.Font=New-Object System.Drawing.Font('Microsoft YaHei UI',11)
+$emptyState.Visible=$false
+$form.Controls.Add($emptyState)
 
 $status = New-Object System.Windows.Forms.Label
 $status.SetBounds(24,671,1232,28);$status.Anchor='Bottom,Left,Right'
@@ -210,6 +228,7 @@ function Update-WindowLayout {
   $country.Left=$vehicle.Left-200;$countryLabel.Left=$country.Left
   $search.Width=[Math]::Max(240,$country.Left-40);$searchLabel.Width=$search.Width
   $grid.SetBounds(24,194,[Math]::Max(600,$w-48),[Math]::Max(250,$h-322))
+  $emptyState.SetBounds($grid.Left+20,$grid.Top+58,$grid.Width-40,60)
   $status.SetBounds(24,$h-119,[Math]::Max(600,$w-48),28)
   $actionPanel.SetBounds(0,$h-68,$w,68)
 }
@@ -246,6 +265,8 @@ function Refresh-Grid {
   $countBadge.Text="$available 条全文 · $previewCount 条预览"
   $warning=if($script:catalogErrors.Count){' · 部分云端分片加载失败，请刷新'}else{''}
   $status.Text="匹配 $($grid.Rows.Count) / 全文 $available 条 / 官方预览 $previewCount 条 · 双击阅读$warning"
+  $emptyState.Visible=($grid.Rows.Count -eq 0)
+  if($emptyState.Visible){$emptyState.BringToFront()}
 }
 function Selected-Item {if($grid.SelectedRows.Count -eq 0){return $null};return $grid.SelectedRows[0].Tag}
 function Open-Url($url){[System.Diagnostics.Process]::Start([System.Diagnostics.ProcessStartInfo]@{FileName=$url;UseShellExecute=$true})|Out-Null}
